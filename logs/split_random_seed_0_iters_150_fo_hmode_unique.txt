@@ -1,0 +1,78 @@
+split=random K=30 corpus=1970 ratio=1.163 abstractions=150 stitch_s=350
+{
+ "fo": true,
+ "hmode": "unique",
+ "split": "random",
+ "K": 30,
+ "iters": 150,
+ "arity": 3,
+ "seed": 0,
+ "stitch_ratio": 1.1625790368689555,
+ "stitch_s": 349.8524498939514,
+ "stitch": {
+  "n": 150,
+  "recall": 27,
+  "recall_or_general": 27,
+  "status": {
+   "ok": 142,
+   "unify_fail": 8
+  },
+  "hits": [
+   "19.2",
+   "19.35",
+   "19.3v",
+   "3expa",
+   "3impb",
+   "3jao",
+   "3mix1",
+   "an32s",
+   "annim",
+   "biimtrrid",
+   "dfbi3",
+   "imbi2",
+   "imim1i",
+   "mpid",
+   "nanbi2",
+   "orbi1i",
+   "orcd",
+   "orim12d",
+   "pm2.01",
+   "pm2.18d",
+   "pm2.43i",
+   "pm3.2",
+   "pm4.71",
+   "simp1l",
+   "simpld",
+   "tru",
+   "xchbinx"
+  ],
+  "gen_hits": []
+ },
+ "baseline": {
+  "n": 133,
+  "recall": 16,
+  "recall_or_general": 16,
+  "status": {
+   "ok": 133
+  },
+  "hits": [
+   "19.2",
+   "19.35",
+   "19.3v",
+   "3jao",
+   "3mix1",
+   "annim",
+   "dfbi3",
+   "imbi2",
+   "merco1lem14",
+   "nanbi2",
+   "nottru",
+   "pm2.01",
+   "pm3.2",
+   "pm4.71",
+   "simp1l",
+   "tru"
+  ],
+  "gen_hits": []
+ }
+}
