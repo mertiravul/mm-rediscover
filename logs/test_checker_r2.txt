@@ -1,0 +1,3 @@
+corrupted proofs rejected: 299/299  (equivalent-label swaps skipped: 1)  accepted=[]
+real proofs accepted with explicit local frames: 2000/2000
+variable-swap corruptions rejected: 295/295  accepted=[]
