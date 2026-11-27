@@ -1,0 +1,7 @@
+runs/random_K30_i60_a3_s?_fo_hu.json: hits=56/90 with_visible_twin=2 only_single_step=0 CLEAN=54 (60.0%) | nohole CLEAN=26 (28.9%)
+runs/low_K30_i60_a3_s?_fo_hu.json: hits=51/90 with_visible_twin=5 only_single_step=0 CLEAN=46 (51.1%) | nohole CLEAN=25 (27.8%)
+runs/top_K30_i60_a3_s0_fo_hu.json: hits=30/30 with_visible_twin=3 only_single_step=0 CLEAN=27 (90.0%) | nohole CLEAN=8 (26.7%)
+runs/random_K30_i60_a3_s?_fo.json: hits=31/90 with_visible_twin=1 only_single_step=0 CLEAN=30 (33.3%) | nohole CLEAN=22 (24.4%)
+runs/low_K30_i60_a3_s?_fo.json: hits=17/90 with_visible_twin=3 only_single_step=0 CLEAN=14 (15.6%) | nohole CLEAN=18 (20.0%)
+runs/top_K30_i60_a3_s0_fo.json: hits=30/30 with_visible_twin=3 only_single_step=0 CLEAN=27 (90.0%) | nohole CLEAN=12 (40.0%)
+runs/random_K30_i150_a3_s?_fo.json: hits=56/90 with_visible_twin=2 only_single_step=0 CLEAN=54 (60.0%) | nohole CLEAN=42 (46.7%)

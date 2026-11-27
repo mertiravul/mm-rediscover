@@ -1,0 +1,52 @@
+indexed set.mm assertions: 50042
+188	in-set.mm(multi-step re-derivation)	mp2b	|- ph	|- ( ps -> ph ) ; |- ( ch -> ps ) ; |- ch	(ax-mp (ax-mp #2 #1) #0)
+82	trivial:single-step-wrapper	ax-mp	|- ph	|- ( ps -> ph ) ; |- ps	(ax-mp H0 #0)
+67	unify_fail	occurs			(ax-mp #0 #0)
+47	trivial:single-step-wrapper	syl	|- ( ph -> ps )	|- ( ch -> ps ) ; |- ( ph -> ch )	(syl H0 #0)
+43	trivial:single-step-wrapper	ex	|- ( ph -> ( ps -> ch ) )	|- ( ( ph /\ ps ) -> ch )	(ex H0)
+42	trivial:single-step-wrapper	a1i	|- ( ph -> ps )	|- ps	(a1i H0)
+42	in-set.mm(multi-step re-derivation)	e00,mp2	|- ph	|- ( ps -> ( ch -> ph ) ) ; |- ps ; |- ch	(ax-mp #2 (ax-mp #1 #0))
+26	specialization-of-visible-thm	biid,bitr4i,3bitr4ri	|- ( ph <-> ph )	|- ( ph <-> ps ) ; |- ( ps <-> ps )	(bitri #0 (bitr4i #1 #0))
+25	trivial:concl=hyp		|- ph	|- ph ; |- ( ph -> ph )	(ax-mp (ax-mp #0 #1) #1)
+23	specialization-of-visible-thm	mp2	|- ph	|- ( ps -> ( ps -> ph ) ) ; |- ps	(ax-mp #1 (ax-mp #1 #0))
+23	unify_fail	occurs			(ax-mp (ax-mp #0 #0) #1)
+20	trivial:single-step-wrapper	adantr	|- ( ( ph /\ ps ) -> ch )	|- ( ph -> ch )	(adantr H0)
+17	trivial:single-step-wrapper	3bitr4g	|- ( ph -> ( ps <-> ps ) )	|- ( ps <-> ch ) ; |- ( ph -> ( ch <-> ch ) )	(3bitr4g #1 #0 #0)
+16	trivial:single-step-wrapper	biimpi	|- ( ph -> ps )	|- ( ph <-> ps )	(biimpi H0)
+15	trivial:single-step-wrapper	rbsyl	|- ( -. ph \/ ph )		(rbsyl rb-ax4 rb-ax3)
+15	trivial:single-step-wrapper	mpd	|- ( ph -> ps )	|- ( ph -> ( ch -> ps ) ) ; |- ( ph -> ch )	(mpd H0 #0)
+14	trivial:single-step-wrapper	a1d	|- ( ph -> ( ps -> ch ) )	|- ( ph -> ch )	(a1d H0)
+14	trivial:single-step-wrapper	adantl	|- ( ( ph /\ ps ) -> ch )	|- ( ps -> ch )	(adantl H0)
+13	trivial:single-step-wrapper	syl6	|- ( ph -> ( ps -> ch ) )	|- ( th -> ch ) ; |- ( ph -> ( ps -> th ) )	(syl6 H0 #0)
+12	trivial:single-step-wrapper	jca	|- ( ph -> ( ps /\ ch ) )	|- ( ph -> ps ) ; |- ( ph -> ch )	(jca H0 H1)
+12	trivial:single-step-wrapper	biimpri	|- ( ph -> ps )	|- ( ps <-> ph )	(biimpri H0)
+11	trivial:single-step-wrapper	sylib	|- ( ph -> ps )	|- ( ch <-> ps ) ; |- ( ph -> ch )	(sylib H0 #0)
+11	trivial:single-step-wrapper	impbii	|- ( ph <-> ph )	|- ( ph -> ph )	(impbii #0 #0)
+10	trivial:single-step-wrapper	3jca	|- ( ph -> ( ps /\ ch /\ th ) )	|- ( ph -> ps ) ; |- ( ph -> ch ) ; |- ( ph -> th )	(3jca H0 H1 H2)
+10	trivial:single-step-wrapper	expd	|- ( ph -> ( ps -> ( ch -> th ) ) )	|- ( ph -> ( ( ps /\ ch ) -> th ) )	(expd H0)
+10	trivial:single-step-wrapper	mpbi	|- ph	|- ( ps <-> ph ) ; |- ps	(mpbi H0 #0)
+10	trivial:single-step-wrapper	sylan	|- ( ( ph /\ ps ) -> ch )	|- ( ph -> th ) ; |- ( ( th /\ ps ) -> ch )	(sylan #0 H1)
+10	trivial:single-step-wrapper	syl2anc	|- ( ph -> ps )	|- ( ( ch /\ th ) -> ps ) ; |- ( ph -> th ) ; |- ( ph -> ch )	(syl2anc H0 #1 #0)
+9	trivial:single-step-wrapper	com12	|- ( ph -> ( ps -> ch ) )	|- ( ps -> ( ph -> ch ) )	(com12 H0)
+9	trivial:single-step-wrapper	biimpd	|- ( ph -> ( ps -> ch ) )	|- ( ph -> ( ps <-> ch ) )	(biimpd H0)
+9	novel		|- ( A. x ph <-> ps )	|- ( A. x ch <-> ps ) ; |- ( ph <-> ch )	(bitri (albii #1) #0)
+9	trivial:single-step-wrapper	3expa	|- ( ( ( ph /\ ps ) /\ ch ) -> th )	|- ( ( ph /\ ps /\ ch ) -> th )	(3expa H0)
+9	trivial:single-step-wrapper	sylan2	|- ( ( ph /\ ps ) -> ch )	|- ( ps -> th ) ; |- ( ( ph /\ th ) -> ch )	(sylan2 #0 H0)
+8	trivial:one-step-axiom-instance	ax-mp	|- ph	|- ( ps -> ph ) ; |- ps ; |- ( ph -> ps )	(ax-mp (ax-mp (ax-mp #1 #0) #2) #0)
+8	trivial:single-step-wrapper	anbi12i	|- ( ( ph /\ ph ) <-> ( ps /\ ps ) )	|- ( ph <-> ps )	(anbi12i #0 #0)
+8	trivial:single-step-wrapper	biimprd	|- ( ph -> ( ps -> ch ) )	|- ( ph -> ( ch <-> ps ) )	(biimprd H0)
+8	trivial:single-step-wrapper	bicomi	|- ( ph <-> ps )	|- ( ps <-> ph )	(bicomi H1)
+8	trivial:single-step-wrapper	adantlr	|- ( ( ( ph /\ ps ) /\ ch ) -> th )	|- ( ( ph /\ ch ) -> th )	(adantlr H0)
+8	trivial:single-step-wrapper	syld	|- ( ph -> ( ps -> ch ) )	|- ( ph -> ( th -> ch ) ) ; |- ( ph -> ( ps -> th ) )	(syld H0 #0)
+8	unify_fail	occurs			(mp2 #0 #1 #0)
+
+POOL files=6 unique_nonmatching=70 top=40
+  trivial:single-step-wrapper: 30
+  unify_fail: 3
+  in-set.mm(multi-step re-derivation): 2
+  specialization-of-visible-thm: 2
+  trivial:concl=hyp: 1
+  novel: 1
+  trivial:one-step-axiom-instance: 1
+  verified non-trivial: 5/40 = 12%
+  strict (novel w/ structured concl + in-set.mm): 3/40 = 8%

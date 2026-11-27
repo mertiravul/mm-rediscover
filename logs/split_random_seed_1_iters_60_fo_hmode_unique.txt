@@ -1,0 +1,64 @@
+split=random K=30 corpus=1970 ratio=1.130 abstractions=60 stitch_s=102
+{
+ "fo": true,
+ "hmode": "unique",
+ "split": "random",
+ "K": 30,
+ "iters": 60,
+ "arity": 3,
+ "seed": 1,
+ "stitch_ratio": 1.1302219933443547,
+ "stitch_s": 102.29331684112549,
+ "stitch": {
+  "n": 60,
+  "recall": 18,
+  "recall_or_general": 18,
+  "status": {
+   "ok": 52,
+   "unify_fail": 8
+  },
+  "hits": [
+   "19.29r",
+   "3ad2ant3",
+   "3anbi123i",
+   "3bitr4i",
+   "a1d",
+   "a1i",
+   "ad2antrl",
+   "an12",
+   "anmp",
+   "bicom1",
+   "con2i",
+   "con3i",
+   "orc",
+   "peirce",
+   "pm2.27",
+   "pm5.32ri",
+   "simpll",
+   "sylbir"
+  ],
+  "gen_hits": []
+ },
+ "baseline": {
+  "n": 60,
+  "recall": 10,
+  "recall_or_general": 10,
+  "status": {
+   "ok": 59,
+   "unify_fail": 1
+  },
+  "hits": [
+   "19.29r",
+   "an12",
+   "bicom1",
+   "dfbi3",
+   "lukshefth2",
+   "orc",
+   "peirce",
+   "pm2.27",
+   "rb-ax4",
+   "simpll"
+  ],
+  "gen_hits": []
+ }
+}

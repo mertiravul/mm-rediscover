@@ -1,0 +1,53 @@
+indexed set.mm assertions: 50042
+188	in-set.mm(multi-step re-derivation)	mp2b	|- ph	|- ( ps -> ph ) ; |- ( ch -> ps ) ; |- ch	(ax-mp (ax-mp #2 #1) #0)
+67	unify_fail	occurs			(ax-mp #0 #0)
+45	in-set.mm(multi-step re-derivation)	e00,mp2	|- ph	|- ( ps -> ( ch -> ph ) ) ; |- ps ; |- ch	(ax-mp #2 (ax-mp #1 #0))
+26	specialization-of-visible-thm	biid,bitr4i,3bitr4ri	|- ( ph <-> ph )	|- ( ph <-> ps ) ; |- ( ps <-> ps )	(bitri #0 (bitr4i #1 #0))
+25	trivial:concl=hyp		|- ph	|- ph ; |- ( ph -> ph )	(ax-mp (ax-mp #0 #1) #1)
+23	specialization-of-visible-thm	mp2	|- ph	|- ( ps -> ( ps -> ph ) ) ; |- ps	(ax-mp #1 (ax-mp #1 #0))
+23	unify_fail	occurs			(ax-mp (ax-mp #0 #0) #1)
+17	trivial:single-step-wrapper	3bitr4g	|- ( ph -> ( ps <-> ps ) )	|- ( ps <-> ch ) ; |- ( ph -> ( ch <-> ch ) )	(3bitr4g #1 #0 #0)
+15	in-set.mm(multi-step re-derivation)	pm2.1	|- ( -. ph \/ ph )		(rbsyl rb-ax4 rb-ax3)
+11	trivial:single-step-wrapper	impbii	|- ( ph <-> ph )	|- ( ph -> ph )	(impbii #0 #0)
+9	novel		|- ( A. x ph <-> ps )	|- ( A. x ch <-> ps ) ; |- ( ph <-> ch )	(bitri (albii #1) #0)
+8	trivial:one-step-axiom-instance	ax-mp	|- ph	|- ( ps -> ph ) ; |- ps ; |- ( ph -> ps )	(ax-mp (ax-mp (ax-mp #1 #0) #2) #0)
+8	trivial:single-step-wrapper	anbi12i	|- ( ( ph /\ ph ) <-> ( ps /\ ps ) )	|- ( ph <-> ps )	(anbi12i #0 #0)
+8	in-set.mm(multi-step re-derivation)	nic-imp	|- ( ( ph -/\ ps ) -/\ ( ( ch -/\ ph ) -/\ ( ch -/\ ph ) ) )	|- ( ch -/\ ( ps -/\ th ) )	(nic-mp #0 lukshef-ax1)
+8	unify_fail	occurs			(mp2 #0 #1 #0)
+7	novel		|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ps -> th ) )	|- ( ps -> ch )	(mp2 minimp #0 minimp)
+7	specialization-of-visible-thm	mp2b	|- ph	|- ( ps -> ph ) ; |- ( ( ps -> ph ) -> ps )	(ax-mp (ax-mp #0 #1) #0)
+7	unify_fail	occurs			(ax-mp (ax-mp #0 #0) #0)
+7	novel		|- ( ( ph -> ps ) -> ( ch -> ps ) )	|- th ; |- ( th -> ( ( ( ( ps -> ta ) -> ( ch -> F. ) ) -> et ) -> ph ) )	(ax-mp (ax-mp #0 #1) merco1)
+7	unify_fail	occurs			(ax-mp (ax-mp #0 #1) (ax-mp #2 #2))
+6	in-set.mm(multi-step re-derivation)	exmid	|- ( ph \/ -. ph )		(anmp (rbsyl rb-ax4 rb-ax3) rb-ax2)
+6	trivial:single-step-wrapper	orbi12i	|- ( ( ph \/ ph ) <-> ( ps \/ ps ) )	|- ( ph <-> ps )	(orbi12i #0 #0)
+6	novel		|- ( ( ph -/\ ( ps -/\ ps ) ) -/\ ( ( ph -> ps ) -/\ ( ph -> ps ) ) )		(nic-bi1 nic-dfim)
+6	novel		|- ( ph <-> ( ps /\ ch /\ th ) )	|- ( ph <-> ta ) ; |- ( ta <-> ( ( ps /\ ch ) /\ th ) )	(3bitr4i #1 #0 df-3an)
+6	novel:schematic-concl		|- ph	|- ( ( ( ( ps -> ch ) -> ( th -> F. ) ) -> ta ) -> et ) ; |- ( ( ( et -> ps ) -> ( th -> ps ) ) -> ph )	(ax-mp (ax-mp #0 merco1) #1)
+6	novel		|- ( ph <-> ps )	|- ( ps <-> -. ch ) ; |- ( ph <-> -. th ) ; |- ( th <-> ch )	(bitr4i (bitri #1 (notbii #2)) #0)
+6	novel		|- ( ( ph -> ps ) -> ( ch -> ps ) )	|- ( ( ( ( ps -> th ) -> ( ch -> F. ) ) -> ta ) -> ph )	(ax-mp #0 merco1)
+6	novel		|- ( ( ph /\ ps /\ ch ) -> ( th /\ ps /\ ta ) )	|- ( ch -> ta ) ; |- ( ph -> th )	(3anim123i #1 id #0)
+5	trivial:single-step-wrapper	bibi12i	|- ( ( ph <-> ph ) <-> ( ps <-> ps ) )	|- ( ph <-> ps )	(bibi12i #0 #0)
+5	novel		|- ( -. ( ph \/ ps ) \/ ( ph \/ ch ) )	|- ( -. ps \/ ch )	(anmp #0 rb-ax1)
+5	unify_fail	occurs			(ax-mp #0 (ax-mp #1 #0))
+5	novel		|- ( ph -/\ ps )	|- ( ph -/\ ( ch -/\ th ) ) ; |- ( ps -/\ ch )	(nic-mp #1 (nic-imp #0))
+5	novel:schematic-concl		|- ph	|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> ( ( ( ( si -> rh ) -> ( ( F. -> mu ) -> la ) ) -> ( ( la -> si ) -> ( ka -> ( ph -> si ) ) ) ) -> ( ( ( ( ph -> ph ) -> ( ( F. -> ph ) -> ph ) ) -> ( ( ph -> ph ) -> ( ph -> ( ph -> ph ) ) ) ) -> ph ) ) )	(ax-mp merco2 (ax-mp merco2 (ax-mp merco2 #0)))
+4	unify_fail	occurs			(ax-mp #2 (ax-mp #0 (ax-mp #0 (ax-mp (ax-mp (ax-mp #1 #0) #0) #0))))
+4	novel		|- ( -. ( ph \/ ps ) \/ ( ch \/ th ) )	|- ( -. ( ps \/ ph ) \/ ( th \/ ch ) )	(rbsyl rb-ax2 (rbsyl #0 rb-ax2))
+4	novel		|- ( ( ph <-> ps ) <-> ch )	|- ( ch <-> ( ( ph -> ps ) /\ ( -. ph -> -. ps ) ) )	(3bitr4i (anbi2i con34b) dfbi2 #0)
+4	unify_fail	occurs			(ax-mp (ax-mp #0 #0) (ax-mp #0 #0))
+4	novel:schematic-concl		|- ph	|- ps ; |- ( ps -> ( ps -> ( ps -> ph ) ) )	(ax-mp #0 (ax-mp #0 (ax-mp #0 #1)))
+4	unify_fail	occurs			(nic-mp #0 (nic-mp #1 #0))
+4	trivial:single-step-wrapper	impbid21d	|- ( ph -> ( ph -> ( ps <-> ps ) ) )	|- ( ph -> ( ps -> ps ) )	(impbid21d #0 #0)
+
+POOL files=6 unique_nonmatching=74 top=40
+  novel: 12
+  unify_fail: 9
+  trivial:single-step-wrapper: 6
+  in-set.mm(multi-step re-derivation): 5
+  specialization-of-visible-thm: 3
+  novel:schematic-concl: 3
+  trivial:concl=hyp: 1
+  trivial:one-step-axiom-instance: 1
+  verified non-trivial: 23/40 = 57%
+  strict (novel w/ structured concl + in-set.mm): 17/40 = 42%

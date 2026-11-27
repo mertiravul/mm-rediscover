@@ -1,0 +1,13 @@
+--split random --seed 0 --iters 40
+--split random --seed 0 --iters 150 --fo
+--split random --seed 1 --iters 40
+--split random --seed 1 --iters 150 --fo
+--split random --seed 2 --iters 40
+--split random --seed 2 --iters 150 --fo
+--split low --seed 0 --iters 40
+--split low --seed 0 --iters 150 --fo
+--split low --seed 1 --iters 40
+--split low --seed 1 --iters 150 --fo
+--split low --seed 2 --iters 40
+--split low --seed 2 --iters 150 --fo
+--split top --seed 0 --iters 150 --fo
