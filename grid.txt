@@ -1,0 +1,28 @@
+--split top --seed 0 --iters 40 --fo
+--split random --seed 0 --iters 40 --fo
+--split random --seed 1 --iters 40 --fo
+--split random --seed 2 --iters 40 --fo
+--split low --seed 0 --iters 40 --fo
+--split low --seed 1 --iters 40 --fo
+--split low --seed 2 --iters 40 --fo
+--split top --seed 0 --iters 60 --fo
+--split random --seed 0 --iters 60 --fo
+--split random --seed 1 --iters 60 --fo
+--split random --seed 2 --iters 60 --fo
+--split low --seed 0 --iters 60 --fo
+--split low --seed 1 --iters 60 --fo
+--split low --seed 2 --iters 60 --fo
+--split top --seed 0 --iters 40 
+--split random --seed 0 --iters 40 
+--split random --seed 1 --iters 40 
+--split random --seed 2 --iters 40 
+--split low --seed 0 --iters 40 
+--split low --seed 1 --iters 40 
+--split low --seed 2 --iters 40 
+--split top --seed 0 --iters 60 
+--split random --seed 0 --iters 60 
+--split random --seed 1 --iters 60 
+--split random --seed 2 --iters 60 
+--split low --seed 0 --iters 60 
+--split low --seed 1 --iters 60 
+--split low --seed 2 --iters 60 

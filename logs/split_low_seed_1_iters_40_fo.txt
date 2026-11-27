@@ -1,0 +1,47 @@
+split=low K=30 corpus=1970 ratio=1.126 abstractions=40 stitch_s=46
+{
+ "fo": true,
+ "split": "low",
+ "K": 30,
+ "iters": 40,
+ "arity": 3,
+ "seed": 1,
+ "stitch_ratio": 1.1262532339455416,
+ "stitch_s": 46.05173110961914,
+ "stitch": {
+  "n": 40,
+  "recall": 4,
+  "recall_or_general": 4,
+  "status": {
+   "ok": 36,
+   "unify_fail": 4
+  },
+  "hits": [
+   "biimp",
+   "hadbi",
+   "jaob",
+   "rb-imdf"
+  ],
+  "gen_hits": []
+ },
+ "baseline": {
+  "n": 40,
+  "recall": 9,
+  "recall_or_general": 9,
+  "status": {
+   "ok": 40
+  },
+  "hits": [
+   "bicom1",
+   "biimp",
+   "hadbi",
+   "impsingle-step4",
+   "jaob",
+   "luk-2",
+   "nancom",
+   "rb-imdf",
+   "simplim"
+  ],
+  "gen_hits": []
+ }
+}

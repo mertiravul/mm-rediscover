@@ -1,0 +1,44 @@
+split=low K=30 corpus=1970 ratio=1.118 abstractions=40 stitch_s=58
+{
+ "fo": true,
+ "split": "low",
+ "K": 30,
+ "iters": 40,
+ "arity": 3,
+ "seed": 0,
+ "stitch_ratio": 1.11844075842776,
+ "stitch_s": 58.10591793060303,
+ "stitch": {
+  "n": 40,
+  "recall": 5,
+  "recall_or_general": 5,
+  "status": {
+   "unify_fail": 3,
+   "ok": 37
+  },
+  "hits": [
+   "3impa",
+   "luklem2",
+   "merco1lem4",
+   "retbwax2",
+   "syl2an"
+  ],
+  "gen_hits": []
+ },
+ "baseline": {
+  "n": 40,
+  "recall": 5,
+  "recall_or_general": 5,
+  "status": {
+   "ok": 40
+  },
+  "hits": [
+   "luklem2",
+   "merco1lem4",
+   "minimp-ax2",
+   "nanbi1",
+   "retbwax2"
+  ],
+  "gen_hits": []
+ }
+}

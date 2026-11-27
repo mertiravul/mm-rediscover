@@ -1,0 +1,47 @@
+split=low K=30 corpus=1970 ratio=1.151 abstractions=60 stitch_s=78
+{
+ "fo": true,
+ "split": "low",
+ "K": 30,
+ "iters": 60,
+ "arity": 3,
+ "seed": 2,
+ "stitch_ratio": 1.1506021081028392,
+ "stitch_s": 77.79319190979004,
+ "stitch": {
+  "n": 60,
+  "recall": 6,
+  "recall_or_general": 6,
+  "status": {
+   "ok": 55,
+   "unify_fail": 5
+  },
+  "hits": [
+   "19.38",
+   "bianbi",
+   "dfbi1",
+   "iman",
+   "merco1lem14",
+   "orbi1i"
+  ],
+  "gen_hits": []
+ },
+ "baseline": {
+  "n": 60,
+  "recall": 7,
+  "recall_or_general": 7,
+  "status": {
+   "ok": 60
+  },
+  "hits": [
+   "19.38",
+   "dfbi1",
+   "iman",
+   "impsingle-step4",
+   "merco1lem13",
+   "merco1lem14",
+   "merco1lem6"
+  ],
+  "gen_hits": []
+ }
+}
