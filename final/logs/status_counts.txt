@@ -1,0 +1,6 @@
+files: 12
+frag: items=1795 ok=1795
+nohole: items=1625 ok=1625
+repair_g: items=4533 ok=4533
+repair_p: items=1795 ok=1795
+stitch: items=1795 ok=1697 unify_fail=98
