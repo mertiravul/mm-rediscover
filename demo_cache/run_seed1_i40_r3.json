@@ -1,0 +1,261 @@
+{
+ "version": 1,
+ "seed": 1,
+ "iters": 40,
+ "hidden": [
+  "syl",
+  "ex",
+  "jca",
+  "bibi1i",
+  "3jca",
+  "impbi"
+ ],
+ "hidden_all": [
+  "syl",
+  "ex",
+  "jca",
+  "bibi1i",
+  "3jca",
+  "impbi",
+  "luklem1",
+  "tbwsyl"
+ ],
+ "recorded": "2026-11-28 00:00:09",
+ "host_threads": 6,
+ "lemmas": [
+  {
+   "name": "syl",
+   "uses": 71,
+   "goal": "|- ( ph -> ch )",
+   "hyps": [
+    "|- ( ph -> ps )",
+    "|- ( ps -> ch )"
+   ],
+   "copies": [
+    "luklem1",
+    "tbwsyl"
+   ]
+  },
+  {
+   "name": "ex",
+   "uses": 72,
+   "goal": "|- ( ph -> ( ps -> ch ) )",
+   "hyps": [
+    "|- ( ( ph /\\ ps ) -> ch )"
+   ],
+   "copies": []
+  },
+  {
+   "name": "jca",
+   "uses": 48,
+   "goal": "|- ( ph -> ( ps /\\ ch ) )",
+   "hyps": [
+    "|- ( ph -> ps )",
+    "|- ( ph -> ch )"
+   ],
+   "copies": []
+  },
+  {
+   "name": "bibi1i",
+   "uses": 8,
+   "goal": "|- ( ( ph <-> ch ) <-> ( ps <-> ch ) )",
+   "hyps": [
+    "|- ( ph <-> ps )"
+   ],
+   "copies": []
+  },
+  {
+   "name": "3jca",
+   "uses": 16,
+   "goal": "|- ( ph -> ( ps /\\ ch /\\ th ) )",
+   "hyps": [
+    "|- ( ph -> ps )",
+    "|- ( ph -> ch )",
+    "|- ( ph -> th )"
+   ],
+   "copies": []
+  },
+  {
+   "name": "impbi",
+   "uses": 5,
+   "goal": "|- ( ( ph -> ps ) -> ( ( ps -> ph ) -> ( ph <-> ps ) ) )",
+   "hyps": [],
+   "copies": []
+  }
+ ],
+ "corpus": 1992,
+ "copies_uses": 27,
+ "stitch": {
+  "secs": 14.294288158416748,
+  "ratio": 1.110897439093089,
+  "n": 40,
+  "verified": 34,
+  "verify_fail": 0,
+  "no_statement": 6
+ },
+ "stitch_hits": {
+  "syl": {
+   "idx": 3,
+   "uses": 71,
+   "tree": "(mpd #1 (a1i #0))",
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ( ch -> ps )",
+    "|- ( ph -> ch )"
+   ],
+   "proof_len": 11,
+   "steps": 2
+  },
+  "ex": {
+   "idx": 1,
+   "uses": 72,
+   "tree": "(expi (sylbir df-an #0))",
+   "goal": "|- ( ph -> ( ps -> ch ) )",
+   "hyps": [
+    "|- ( ( ph /\\ ps ) -> ch )"
+   ],
+   "proof_len": 18,
+   "steps": 3
+  },
+  "jca": {
+   "idx": 4,
+   "uses": 48,
+   "tree": "(sylc #1 #0 pm3.2)",
+   "goal": "|- ( ph -> ( ps /\\ ch ) )",
+   "hyps": [
+    "|- ( ph -> ch )",
+    "|- ( ph -> ps )"
+   ],
+   "proof_len": 12,
+   "steps": 2
+  },
+  "bibi1i": {
+   "idx": 10,
+   "uses": 8,
+   "tree": "(3bitri bicom (bibi2i #0) bicom)",
+   "goal": "|- ( ( ph <-> ps ) <-> ( ch <-> ps ) )",
+   "hyps": [
+    "|- ( ph <-> ch )"
+   ],
+   "proof_len": 24,
+   "steps": 4
+  },
+  "3jca": {
+   "idx": 7,
+   "uses": 16,
+   "tree": "(sylibr (jca31 #2 #1 #0) df-3an)",
+   "goal": "|- ( ph -> ( ps /\\ ch /\\ th ) )",
+   "hyps": [
+    "|- ( ph -> th )",
+    "|- ( ph -> ch )",
+    "|- ( ph -> ps )"
+   ],
+   "proof_len": 23,
+   "steps": 3
+  },
+  "impbi": {
+   "idx": 15,
+   "uses": 5,
+   "tree": "(expi (ax-mp df-bi simprim))",
+   "goal": "|- ( ( ph -> ps ) -> ( ( ps -> ph ) -> ( ph <-> ps ) ) )",
+   "hyps": [],
+   "proof_len": 83,
+   "steps": 4
+  }
+ },
+ "repair": {
+  "secs": 6.91556715965271,
+  "rules": 342,
+  "n": 40,
+  "verified_at_n": 40,
+  "first": {
+   "ex": 3,
+   "syl": 4,
+   "jca": 5,
+   "3jca": 10,
+   "bibi1i": 24,
+   "impbi": 49
+  }
+ },
+ "n_novel": 11,
+ "novel": [
+  {
+   "idx": 27,
+   "uses": 3,
+   "tree": "(ax-mp (ax-mp tbw-ax4 (ax-mp tbw-ax1 tbwlem1)) tbwlem1)",
+   "goal": "|- ( ph -> ( ( ph -> F. ) -> ps ) )",
+   "hyps": [],
+   "proof_len": 71,
+   "steps": 7,
+   "names": []
+  },
+  {
+   "idx": 28,
+   "uses": 3,
+   "tree": "(anmp (rbsyl #1 #0) (rblem7 rb-imdf))",
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ( -. ph \\/ ch )",
+    "|- ( -. ch \\/ ps )"
+   ],
+   "proof_len": 26,
+   "steps": 4,
+   "names": []
+  },
+  {
+   "idx": 25,
+   "uses": 9,
+   "tree": "(bitri (albii #1) #0)",
+   "goal": "|- ( A. x ph <-> ps )",
+   "hyps": [
+    "|- ( A. x ch <-> ps )",
+    "|- ( ph <-> ch )"
+   ],
+   "proof_len": 14,
+   "steps": 2,
+   "names": []
+  }
+ ],
+ "rederived": [
+  {
+   "idx": 9,
+   "uses": 15,
+   "tree": "(rbsyl rb-ax4 rb-ax3)",
+   "goal": "|- ( -. ph \\/ ph )",
+   "hyps": [],
+   "proof_len": 12,
+   "steps": 3,
+   "names": [
+    "pm2.1"
+   ]
+  },
+  {
+   "idx": 19,
+   "uses": 6,
+   "tree": "(anmp (rbsyl rb-ax4 rb-ax3) rb-ax2)",
+   "goal": "|- ( ph \\/ -. ph )",
+   "hyps": [],
+   "proof_len": 25,
+   "steps": 5,
+   "names": [
+    "exmid"
+   ]
+  },
+  {
+   "idx": 36,
+   "uses": 6,
+   "tree": "(nic-mp #0 lukshef-ax1)",
+   "goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ch -/\\ ph ) -/\\ ( ch -/\\ ph ) ) )",
+   "hyps": [
+    "|- ( ch -/\\ ( ps -/\\ th ) )"
+   ],
+   "proof_len": 28,
+   "steps": 2,
+   "names": [
+    "nic-imp"
+   ]
+  }
+ ],
+ "n_indexed": 50042,
+ "wall_secs": 20.553755044937134
+}
