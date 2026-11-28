@@ -1,0 +1,74 @@
+split=random K=30 corpus=1970 ratio=1.178 abstractions=150 stitch_s=53
+{
+ "fo": true,
+ "hmode": "unique",
+ "split": "random",
+ "K": 30,
+ "iters": 150,
+ "arity": 3,
+ "seed": 1,
+ "stitch_ratio": 1.1780105880098792,
+ "stitch_s": 53.106990814208984,
+ "stitch": {
+  "n": 150,
+  "recall": 26,
+  "recall_or_general": 26,
+  "status": {
+   "ok": 141,
+   "unify_fail": 9
+  },
+  "hits": [
+   "19.29r",
+   "3ad2ant3",
+   "3anbi123i",
+   "3bitr4i",
+   "a1d",
+   "a1dd",
+   "a1i",
+   "ad2antrl",
+   "an12",
+   "anmp",
+   "bicom1",
+   "con2i",
+   "con3i",
+   "dfbi3",
+   "exbidv",
+   "imp4b",
+   "impcom",
+   "nfxfr",
+   "orc",
+   "peirce",
+   "pm2.27",
+   "pm5.32ri",
+   "simp22",
+   "simp2l",
+   "simpll",
+   "sylbir"
+  ],
+  "gen_hits": []
+ },
+ "baseline": {
+  "n": 136,
+  "recall": 12,
+  "recall_or_general": 12,
+  "status": {
+   "ok": 136
+  },
+  "hits": [
+   "19.29r",
+   "an12",
+   "bicom1",
+   "dfbi3",
+   "lukshefth2",
+   "orc",
+   "peirce",
+   "pm2.27",
+   "rb-ax4",
+   "simp22",
+   "simp2l",
+   "simpll"
+  ],
+  "gen_hits": []
+ }
+}
+../../../.venv/bin/python rediscover.py --split random --seed 1 --iters 150    38.91s user 16.34s system 102% cpu 53.665 total
