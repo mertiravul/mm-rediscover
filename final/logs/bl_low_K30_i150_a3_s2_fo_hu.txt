@@ -1,0 +1,1 @@
+low_K30_i150_a3_s2_fo_hu rules=370 repair_s=10 frag_s=0 {'stitch': 24, 'nohole': 15, 'repair_g': 25, 'repair_p': 16, 'frag': 8}

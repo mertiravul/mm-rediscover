@@ -1,0 +1,9667 @@
+{
+"run": "runs/low_K30_i150_a3_s3_fo_hu.json",
+"summary": {
+"split": "low",
+"seed": 3,
+"K": 30,
+"iters": 150,
+"fo": true,
+"hmode": "unique",
+"hidden": [
+"orass",
+"com52l",
+"exim",
+"bitrdi",
+"dfifp3",
+"pm2.61d1",
+"bianass",
+"bitr3id",
+"imim2",
+"peirce",
+"pm2.01",
+"simprd",
+"impsingle-step25",
+"anbi1d",
+"simprl",
+"nfimd",
+"orcd",
+"bitr3d",
+"pm4.64",
+"rblem6",
+"19.40",
+"pm4.71ri",
+"alrimih",
+"bi2.04",
+"merco1lem13",
+"adantrr",
+"ad2antll",
+"pm5.5",
+"re1tbw3",
+"merlem6"
+]
+},
+"maxrank": 3,
+"allrules": true,
+"repair": {
+"rules": 374,
+"secs": 10.0
+},
+"frag_secs": 0.4,
+"systems": {
+"stitch": [
+{
+"status": "unify_fail",
+"match": [],
+"steps": 1,
+"goal": null,
+"hyps": null,
+"tree": "(ax-mp #0 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ps -> ph )",
+"|- ( ch -> ps )",
+"|- ch"
+],
+"tree": "(ax-mp (ax-mp #2 #1) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ps -> ( ps -> ( ps -> ph ) ) )",
+"|- ps"
+],
+"tree": "(ax-mp #1 (ax-mp #1 (ax-mp #1 #0)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 13,
+"goal": "|- ( -. ( ph -> ps ) \\/ ( -. ph \\/ ps ) )",
+"hyps": [],
+"tree": "(anmp rb-imdf (anmp (anmp (anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) rblem3) rb-ax2) rblem5))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ps -> ph )",
+"|- ps",
+"|- ( ph -> ps )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #1 #0) #2) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( -. ph \\/ ph )",
+"hyps": [],
+"tree": "(rbsyl rb-ax4 rb-ax3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ps -> ( ch -> ph ) )",
+"|- ps",
+"|- ch"
+],
+"tree": "(ax-mp #2 (ax-mp #1 #0))"
+},
+{
+"status": "ok",
+"match": [
+"nfimd"
+],
+"steps": 8,
+"goal": "|- ( ph -> F/ x ( ps -> ch ) )",
+"hyps": [
+"|- ( ph -> F/ x ch )",
+"|- ( ph -> F/ x ps )"
+],
+"tree": "(nfd (syl56 (biimpi 19.35) (imim12d (nfrd #1) (nfrd #0)) 19.38))"
+},
+{
+"status": "ok",
+"match": [
+"orass"
+],
+"steps": 5,
+"goal": "|- ( ( ( ph \\/ ps ) \\/ ch ) <-> ( ph \\/ ( ps \\/ ch ) ) )",
+"hyps": [],
+"tree": "(3bitri orcom or12 (orbi2i orcom))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ph -> ( ps <-> ps ) )",
+"hyps": [
+"|- ( ps <-> ch )",
+"|- ( ph -> ( ch <-> ch ) )"
+],
+"tree": "(3bitr4g #1 #0 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ph <-> ph )",
+"hyps": [
+"|- ( ph <-> ps )",
+"|- ( ps <-> ps )"
+],
+"tree": "(3bitr4i #1 #0 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ph",
+"|- ( ph -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) #1)"
+},
+{
+"status": "ok",
+"match": [
+"peirce",
+"re1tbw3"
+],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ph ) -> ph )",
+"hyps": [],
+"tree": "(ja simplim id)"
+},
+{
+"status": "ok",
+"match": [
+"dfifp3"
+],
+"steps": 5,
+"goal": "|- ( if- ( ph , ps , ch ) <-> ( ( ph -> ps ) /\\ ( ph \\/ ch ) ) )",
+"hyps": [],
+"tree": "(bitri dfifp2 (anbi2i (bicomi df-or)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ps -> th ) )",
+"hyps": [
+"|- ( ps -> ch )"
+],
+"tree": "(mp2 minimp #0 minimp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ph <-> ph )",
+"hyps": [
+"|- ( ph -> ph )"
+],
+"tree": "(impbii #0 #0)"
+},
+{
+"status": "ok",
+"match": [
+"simprd"
+],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ph -> ( ch /\\ ps ) )"
+],
+"tree": "(simpld (ancomd #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( ch \\/ th ) )",
+"hyps": [
+"|- ( -. ( ps \\/ ph ) \\/ ( th \\/ ch ) )"
+],
+"tree": "(rbsyl rb-ax2 (rbsyl #0 rb-ax2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ph \\/ -. ph )",
+"hyps": [],
+"tree": "(anmp (rbsyl rb-ax4 rb-ax3) rb-ax2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ( ph /\\ ph ) <-> ( ps /\\ ps ) )",
+"hyps": [
+"|- ( ph <-> ps )"
+],
+"tree": "(anbi12i #0 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( A. x ph <-> ps )",
+"hyps": [
+"|- ( A. x ch <-> ps )",
+"|- ( ph <-> ch )"
+],
+"tree": "(bitri (albii #1) #0)"
+},
+{
+"status": "unify_fail",
+"match": [],
+"steps": 6,
+"goal": null,
+"hyps": null,
+"tree": "(ax-mp #0 (ax-mp #0 (ax-mp #0 (ax-mp (ax-mp (ax-mp #1 #0) #0) #0))))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ( ps -> ph ) )"
+],
+"tree": "(ax-mp #0 (ax-mp #0 #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ps -> ph )",
+"|- ( ( ps -> ph ) -> ps )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) #0)"
+},
+{
+"status": "unify_fail",
+"match": [],
+"steps": 3,
+"goal": null,
+"hyps": null,
+"tree": "(ax-mp #0 (ax-mp (ax-mp #1 #1) #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ( ph -> ( ps -> ch ) ) -> ps ) -> ( ( ps -> th ) -> ( ta -> th ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp merco1 merco1lem4) merco1lem12)"
+},
+{
+"status": "ok",
+"match": [
+"19.40"
+],
+"steps": 3,
+"goal": "|- ( E. x ( ph /\\ ps ) -> ( E. x ph /\\ E. x ps ) )",
+"hyps": [],
+"tree": "(jca exsimpl exsimpr)"
+},
+{
+"status": "ok",
+"match": [
+"adantrr"
+],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> th )",
+"hyps": [
+"|- ( ( ph /\\ ps ) -> th )"
+],
+"tree": "(sylan2 simpl #0)"
+},
+{
+"status": "ok",
+"match": [
+"bianass"
+],
+"steps": 3,
+"goal": "|- ( ( ph /\\ ps ) <-> ( ( ph /\\ ch ) /\\ th ) )",
+"hyps": [
+"|- ( ps <-> ( ch /\\ th ) )"
+],
+"tree": "(bitr4i (anbi2i #0) anass)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ( ph \\/ ph ) <-> ( ps \\/ ps ) )",
+"hyps": [
+"|- ( ph <-> ps )"
+],
+"tree": "(orbi12i #0 #0)"
+},
+{
+"status": "ok",
+"match": [
+"bitrdi"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ch ) )",
+"hyps": [
+"|- ( th <-> ch )",
+"|- ( ph -> ( ps <-> th ) )"
+],
+"tree": "(bitrd #1 (a1i #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( -. ph \\/ ch )",
+"|- ( -. ch \\/ ps )"
+],
+"tree": "(anmp (rbsyl #1 #0) (rblem7 rb-imdf))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 15,
+"goal": "|- ( -. ( -. -. ph \\/ ps ) \\/ ch )",
+"hyps": [
+"|- ( -. ps \\/ th )",
+"|- ( -. ( ph \\/ th ) \\/ ch )"
+],
+"tree": "(rbsyl #1 (rblem1 (anmp (rbsyl rb-ax4 rb-ax3) (rblem1 (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) (rbsyl rb-ax4 rb-ax3))) #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ph",
+"|- ( ps -> ( ph -> ps ) )",
+"|- ps"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp #2 #1)) #1)"
+},
+{
+"status": "ok",
+"match": [
+"simprl"
+],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> ps )",
+"hyps": [],
+"tree": "(ad2antrl id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ps ) ) -/\\ ( ( ph -> ps ) -/\\ ( ph -> ps ) ) )",
+"hyps": [],
+"tree": "(nic-bi1 nic-dfim)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( -. ph <-> ( ph -> F. ) )",
+"hyps": [],
+"tree": "(impbii pm2.21 (pm2.43i (ja ax-1 falim)))"
+},
+{
+"status": "ok",
+"match": [
+"ad2antll"
+],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> th )",
+"hyps": [
+"|- ( ch -> th )"
+],
+"tree": "(adantl (adantl #0))"
+},
+{
+"status": "ok",
+"match": [
+"orcd"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps \\/ ch ) )",
+"hyps": [
+"|- ( ph -> ps )"
+],
+"tree": "(syl #0 orc)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ch -/\\ ph ) -/\\ ( ch -/\\ ph ) ) )",
+"hyps": [
+"|- ( ch -/\\ ( ps -/\\ th ) )"
+],
+"tree": "(nic-mp #0 lukshef-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ( ph <-> ph ) <-> ( ps <-> ps ) )",
+"hyps": [
+"|- ( ph <-> ps )"
+],
+"tree": "(bibi12i #0 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ph -> ( ph -> ( ps <-> ps ) ) )",
+"hyps": [
+"|- ( ph -> ( ps -> ps ) )"
+],
+"tree": "(impbid21d #0 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ ch /\\ th ) )",
+"hyps": [
+"|- ( ph <-> ta )",
+"|- ( ta <-> ( ( ps /\\ ch ) /\\ th ) )"
+],
+"tree": "(3bitr4i #1 #0 df-3an)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ( ( ( ps -> ta ) -> ( ch -> F. ) ) -> et ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) merco1)"
+},
+{
+"status": "ok",
+"match": [
+"bitr3d"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ch ) )",
+"hyps": [
+"|- ( ph -> ( th <-> ch ) )",
+"|- ( ph -> ( th <-> ps ) )"
+],
+"tree": "(bitrd (bicomd #1) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( th -> F. ) ) -> ta ) -> et )",
+"|- ( ( ( et -> ps ) -> ( th -> ps ) ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 9,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> ( si -> ph ) )",
+"|- ( ( ph -> rh ) -> ( ( F. -> mu ) -> si ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp merco2 (ax-mp (ax-mp merco2 #0) (ax-mp #1 merco2))))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ps )",
+"hyps": [
+"|- ( ps <-> -. ch )",
+"|- ( th <-> ch )",
+"|- ( ph <-> -. th )"
+],
+"tree": "(bitr4i (xchbinx #2 #1) #0)"
+},
+{
+"status": "unify_fail",
+"match": [],
+"steps": 2,
+"goal": null,
+"hyps": null,
+"tree": "(luklem1 #0 (ax-mp #1 #0))"
+},
+{
+"status": "ok",
+"match": [
+"pm2.01"
+],
+"steps": 3,
+"goal": "|- ( ( ph -> -. ph ) -> -. ph )",
+"hyps": [],
+"tree": "(ja id id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ( ph -> ps ) -> ( ch -> ps ) ) )",
+"hyps": [],
+"tree": "(tbwsyl tbw-ax2 tbw-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( ph \\/ ch ) )",
+"hyps": [
+"|- ( -. ps \\/ ch )"
+],
+"tree": "(anmp #0 rb-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( E. x ph <-> ( E. x ps /\\ ch ) )",
+"hyps": [
+"|- ( ph <-> ( ps /\\ ch ) )"
+],
+"tree": "(bitri (exbii #0) 19.41v)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -/\\ ps )",
+"hyps": [
+"|- ( ph -/\\ ( ch -/\\ th ) )",
+"|- ( ps -/\\ ch )"
+],
+"tree": "(nic-mp #1 (nic-imp #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ph <-> ( hadd ( ps , ch , th ) <-> ta ) )",
+"|- ( hadd ( ch , th , ps ) <-> ta )"
+],
+"tree": "(mpbir (bitri hadrot #1) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph <-> T. )",
+"hyps": [
+"|- ( ps <-> F. )",
+"|- ( ph <-> -. ps )"
+],
+"tree": "(bitri (xchbinx #1 #0) notfal)"
+},
+{
+"status": "unify_fail",
+"match": [],
+"steps": 1,
+"goal": null,
+"hyps": null,
+"tree": "(mp2 #1 #0 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ( ( ch -> ph ) -> ( ps -> th ) ) -> ( ph -> th ) ) )",
+"hyps": [],
+"tree": "(ax-mp minimp minimp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph -> ps ) -> ( ( ( ch -> th ) -> ( ( ( ta -> ch ) -> ( th -> et ) ) -> ( ch -> et ) ) ) -> ze ) ) -> ( ps -> ze ) )",
+"hyps": [],
+"tree": "(mp2 minimp minimp minimp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ph -> ( ( ph -> ps ) -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp impsingle-step22 impsingle-step20) impsingle-step8)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -/\\ ( ( ph -/\\ ( ps -/\\ ps ) ) -/\\ ( ph -/\\ ( ps -/\\ ps ) ) ) )",
+"hyps": [],
+"tree": "(nic-bi2 nic-dfim)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ph -> ( ( ph -> F. ) -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp tbw-ax4 (ax-mp tbw-ax1 tbwlem1)) tbwlem1)"
+},
+{
+"status": "ok",
+"match": [
+"exim"
+],
+"steps": 2,
+"goal": "|- ( A. x ( ph -> ps ) -> ( E. x ph -> E. x ps ) )",
+"hyps": [],
+"tree": "(aleximi id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph \\/ ps ) -> ph )",
+"hyps": [
+"|- ( ps -> ph )"
+],
+"tree": "(jaoi id #0)"
+},
+{
+"status": "ok",
+"match": [
+"anbi1d"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ps /\\ ch ) <-> ( th /\\ ch ) ) )",
+"hyps": [
+"|- ( ph -> ( ps <-> th ) )"
+],
+"tree": "(pm5.32rd (a1d #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ( ( th -> ta ) -> et ) -> ( ( et -> th ) -> ( ze -> th ) ) ) -> ( ( ps -> si ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp impsingle #0) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ( ( ps -> th ) -> ( ch -> F. ) ) -> ta ) -> ph )"
+],
+"tree": "(ax-mp #0 merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ch )",
+"hyps": [
+"|- ( ( ( ps -> th ) -> ( ph -> th ) ) -> ch )"
+],
+"tree": "(tbwsyl tbw-ax1 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( A. x ph <-> ( A. x ps /\\ A. x ch ) )",
+"hyps": [
+"|- ( ph <-> ( ps /\\ ch ) )"
+],
+"tree": "(bitri (albii #0) 19.26)"
+},
+{
+"status": "ok",
+"match": [
+"pm4.71ri"
+],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ ph ) )",
+"hyps": [
+"|- ( ph -> ps )"
+],
+"tree": "(biancomi (pm4.71i #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -/\\ ps )",
+"hyps": [
+"|- ( ps -/\\ ( ( ph -/\\ ph ) -/\\ ch ) )"
+],
+"tree": "(nic-iimp1 #0 nic-id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph <-> ps ) <-> ch )",
+"hyps": [
+"|- ( ch <-> ( ( ph -> ps ) /\\ ( -. ph -> -. ps ) ) )"
+],
+"tree": "(3bitr4i (anbi2i con34b) dfbi2 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph \\/_ ps ) <-> F. )",
+"hyps": [
+"|- ( ( ph <-> ps ) <-> T. )"
+],
+"tree": "(bitri (xchbinx df-xor #0) nottru)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ph <-> ( ( ph /\\ ps ) /\\ ps ) )",
+"hyps": [
+"|- ( ph <-> ( ph /\\ ps ) )"
+],
+"tree": "(bianbi #0 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ ch ) )",
+"hyps": [
+"|- ( ( ps /\\ ch ) -> ph )",
+"|- ( ph -> ch )",
+"|- ( ph -> ps )"
+],
+"tree": "(impbii (jca #2 #1) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ph )",
+"hyps": [
+"|- ( ph <-> -. ps )",
+"|- ( ps <-> ps )"
+],
+"tree": "(bitr4i (xchbinx #0 #1) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ps )",
+"hyps": [
+"|- ( ps <-> -. ch )",
+"|- ( ph <-> -. th )",
+"|- ( th <-> ch )"
+],
+"tree": "(3bitr4i (notbii #2) #1 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ph \\/ ph ) )",
+"hyps": [
+"|- ( ph <-> ps )",
+"|- ( ps <-> ( ps \\/ ps ) )"
+],
+"tree": "(3bitr4i #1 #0 (orbi12i #0 #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ph /\\ ph ) )",
+"hyps": [
+"|- ( ph <-> ps )",
+"|- ( ps <-> ( ps /\\ ps ) )"
+],
+"tree": "(3bitr4i #1 #0 (anbi12i #0 #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ph )",
+"hyps": [
+"|- ( ( ps /\\ ch ) <-> ph )",
+"|- ( ps <-> ps )"
+],
+"tree": "(3bitr3i (anbi1i #1) #0 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( A. x ph <-> ph )",
+"hyps": [
+"|- ( ph <-> ps )",
+"|- ( A. x ps <-> ps )"
+],
+"tree": "(3bitr4i #1 (albii #0) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ( ps -> ch ) )",
+"|- ( ch -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp #0 #1)) #2)"
+},
+{
+"status": "ok",
+"match": [
+"imim2"
+],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ( ch -> ph ) -> ( ch -> ps ) ) )",
+"hyps": [],
+"tree": "(imim2d id)"
+},
+{
+"status": "ok",
+"match": [
+"pm5.5"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ph -> ps ) <-> ps ) )",
+"hyps": [],
+"tree": "(bicomd biimt)"
+},
+{
+"status": "ok",
+"match": [
+"bi2.04"
+],
+"steps": 3,
+"goal": "|- ( ( ph -> ( ps -> ch ) ) <-> ( ps -> ( ph -> ch ) ) )",
+"hyps": [],
+"tree": "(impbii pm2.04 pm2.04)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ( ps /\\ ch ) ) -> ( ph -> ps ) )",
+"hyps": [],
+"tree": "(imim2i simpl)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ph /\\ ps ) <-> ps ) )",
+"hyps": [],
+"tree": "(bicomd ibar)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( -. ph -> ( ( ps \\/ ph ) <-> ps ) )",
+"hyps": [],
+"tree": "(impbid1 orel2 orc)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -/\\ ps ) <-> ( ph -> -. ps ) )",
+"hyps": [],
+"tree": "(bitr4i df-nan imnan)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ph -> ( ( ( ps -> ch ) -> ps ) -> ( th -> ps ) ) )",
+"hyps": [],
+"tree": "(ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( -. ph -> -. ps ) -> ( ps -> ph ) )",
+"hyps": [],
+"tree": "(luklem1 luklem2 luklem4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps -/\\ ch ) ) <-> ( ph /\\ -. ( ps /\\ ch ) ) )",
+"hyps": [],
+"tree": "(anbi2i df-nan)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ( ps -/\\ ps ) ) ) -/\\ ( ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) -/\\ ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) ) )",
+"hyps": [],
+"tree": "(nic-mp lukshef-ax1 lukshef-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ph -> ( ( ( ( ph -> F. ) -> ps ) -> F. ) -> ch ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp merco1lem5 merco1lem3) merco1lem5)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ( -. ph \\/ ps ) \\/ ( ph -> ps ) )",
+"hyps": [],
+"tree": "(rblem7 rb-imdf)"
+},
+{
+"status": "unify_fail",
+"match": [],
+"steps": 3,
+"goal": null,
+"hyps": null,
+"tree": "(ax-mp (ax-mp #0 #0) (ax-mp #0 #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph \\/ ps ) -> ps )",
+"hyps": [
+"|- ( ph -> ps )"
+],
+"tree": "(jaoi #0 id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ps ) <-> -. ch )",
+"hyps": [
+"|- ( ( ph /\\ ps ) <-> ch )"
+],
+"tree": "(xchbinx df-nan #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ph -/\\ ( ps -/\\ ps ) )"
+],
+"tree": "(nic-mp #0 (nic-bi1 nic-dfim))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ( ( ps -> th ) -> ( -. ta -> -. ch ) ) -> ta ) -> ph )"
+],
+"tree": "(ax-mp #0 meredith)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> ( ( ( ( si -> rh ) -> ( ( F. -> mu ) -> la ) ) -> ( ( la -> si ) -> ( ka -> ( ph -> si ) ) ) ) -> ( ( ( ( ph -> ph ) -> ( ( F. -> ph ) -> ph ) ) -> ( ( ph -> ph ) -> ( ph -> ( ph -> ph ) ) ) ) -> ph ) ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp merco2 (ax-mp merco2 #0)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ( ( ps -> ch ) -> ( -. th -> -. ta ) ) -> th ) -> et ) -> ( ( et -> ps ) -> ( ta -> ps ) ) ) -> ph )"
+],
+"tree": "(ax-mp meredith #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ( ch -> ph ) -> ps )"
+],
+"tree": "(ax-mp #0 minimp-syllsimp)"
+},
+{
+"status": "ok",
+"match": [
+"com52l"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps -> ( ch -> ( th -> ( ta -> et ) ) ) ) )",
+"hyps": [
+"|- ( th -> ( ta -> ( ph -> ( ps -> ( ch -> et ) ) ) ) )"
+],
+"tree": "(com5l (com5l #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph \\/ ps )",
+"hyps": [
+"|- ( -. ps -> ph )"
+],
+"tree": "(orri (con1i #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( ph -> th ) ) )",
+"hyps": [
+"|- ( ch -> ( ps -> th ) )"
+],
+"tree": "(tbwsyl tbw-ax1 (ax-mp #0 tbw-ax1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ph <-> ps )",
+"hyps": [
+"|- ( ph <-> -. ps )"
+],
+"tree": "(bicomi (con2bii #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph \\/ ( ps \\/ ch ) )",
+"hyps": [
+"|- ( ph \\/ ( ch \\/ ps ) )"
+],
+"tree": "(rbsyl rb-ax2 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ( ch \\/ ps ) ) )",
+"hyps": [
+"|- ( ph -> -. ch )"
+],
+"tree": "(syl #0 biorf)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ch -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1lem11) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ( ( -. th -> ( th -> F. ) ) -> ( ( ( th -> F. ) -> -. th ) -> F. ) ) -> F. ) -> ( ch -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp tbw-negdf #0) tbw-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( E. x ph <-> -. A. x ps )",
+"hyps": [
+"|- ( ps <-> -. ph )"
+],
+"tree": "(xchbinxr df-ex (albii #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( E. x ph /\\ A. x ps ) -> E. x ch )",
+"hyps": [
+"|- ( ( ph /\\ ps ) -> ch )"
+],
+"tree": "(syl 19.29r (eximi #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -\\/ ps ) <-> F. )",
+"hyps": [
+"|- ( ( ph \\/ ps ) <-> T. )"
+],
+"tree": "(bitr4i (xchbinx df-nor #0) df-fal)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ps )",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( ph -> ps ) -> F. ) ) -> th ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1) merco1lem9)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ph -/\\ ph ) -/\\ ( ps -/\\ ps ) ) )",
+"hyps": [
+"|- ( ps <-> ph )"
+],
+"tree": "(mpbi (bicomi #0) nanbi)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ( ps -> F. ) ) -> ( ph -> ch ) )",
+"hyps": [
+"|- ( -. ps -> ch )"
+],
+"tree": "(imim2i (ja #0 falim))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ( ( ( ch -> ps ) -> th ) -> ( ta -> th ) ) ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp merlem4 merlem3) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ph -> ( ps /\\ ps ) )",
+"hyps": [
+"|- ( ph -> ps )"
+],
+"tree": "(jca #0 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ( ph \\/ ph ) -> ( ps \\/ ps ) )",
+"hyps": [
+"|- ( ph -> ps )"
+],
+"tree": "(orim12i #0 #0)"
+},
+{
+"status": "ok",
+"match": [
+"pm2.61d1"
+],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( -. ch -> ps )",
+"|- ( ph -> ( ch -> ps ) )"
+],
+"tree": "(pm2.61d #1 (a1i #0))"
+},
+{
+"status": "ok",
+"match": [
+"bitr3id"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ch ) )",
+"hyps": [
+"|- ( ph -> ( th <-> ch ) )",
+"|- ( th <-> ps )"
+],
+"tree": "(bitrid (bicomi #1) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ( ch -> ps ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 ax-1) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps \\/ ch ) )",
+"hyps": [
+"|- ( th <-> ch )",
+"|- ( ph <-> ( ps \\/ th ) )"
+],
+"tree": "(bitri #1 (orbi2i #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps -> ch ) )",
+"hyps": [
+"|- ( ch <-> th )",
+"|- ( ph <-> ( ps -> th ) )"
+],
+"tree": "(bitr4i #1 (imbi2i #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph <-> ps ) <-> ch )",
+"hyps": [
+"|- ( -. th <-> ch )",
+"|- ( ( ( ph -> ps ) -> -. ( ps -> ph ) ) <-> th )"
+],
+"tree": "(3bitri dfbi1 (notbii #1) #0)"
+},
+{
+"status": "unify_fail",
+"match": [],
+"steps": 3,
+"goal": null,
+"hyps": null,
+"tree": "(ax-mp (ax-mp (ax-mp #1 #1) #0) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( A. x ( ph -> ps ) <-> ch )",
+"hyps": [
+"|- ( ch -> ( E. x ph -> A. x ps ) )",
+"|- ( A. x ( ph -> ps ) -> ch )"
+],
+"tree": "(impbii #1 (syl #0 19.38))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph /\\ ps ) -> ch )",
+"hyps": [
+"|- ( ( -. th /\\ ps ) -> ch )",
+"|- ( ( th /\\ ph ) -> ch )"
+],
+"tree": "(pm2.61ian (sylan2 simpl #1) (adantrl #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ch -/\\ th ) -/\\ ( ch -/\\ th ) ) )",
+"hyps": [
+"|- ( ch -/\\ ( ph -/\\ ta ) )",
+"|- ( th -/\\ ( ps -/\\ et ) )"
+],
+"tree": "(nic-ich (nic-imp #1) (nic-imp #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph -> ( F/ x ps <-> F/ y ch ) )",
+"hyps": [
+"|- ( ph -> ( A. x ps <-> A. y ch ) )",
+"|- ( ph -> ( E. x ps <-> E. y ch ) )"
+],
+"tree": "(3bitr4g (imbi12d #1 #0) df-nf df-nf)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps \\/ ch ) )",
+"hyps": [
+"|- ( th <-> ( ch \\/ ps ) )",
+"|- ( ph <-> th )"
+],
+"tree": "(3bitri #1 #0 orcom)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ( ph /\\ ps /\\ ps ) <-> ( ch /\\ th /\\ th ) )",
+"hyps": [
+"|- ( ps <-> th )",
+"|- ( ph <-> ch )"
+],
+"tree": "(3anbi123i #1 #0 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ph -> ( ps -> ps ) )",
+"hyps": [
+"|- ( ps <-> ch )",
+"|- ( ph -> ( ch -> ch ) )"
+],
+"tree": "(3imtr4g #1 #0 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ph -> ph )",
+"|- ph"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #1 #0) #0) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ps /\\ ch ) -> th )",
+"hyps": [
+"|- ( ( ta /\\ et /\\ ch ) -> th )",
+"|- ( ( ph /\\ ps /\\ ch ) -> et )",
+"|- ( ( ph /\\ ps /\\ ch ) -> ta )"
+],
+"tree": "(syl3anc #2 #1 simp3 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ps <-> ( ch \\/ th ) ) )",
+"hyps": [
+"|- ( ph -> ( th -> ps ) )",
+"|- ( ph -> ( ch -> ps ) )",
+"|- ( ( ps /\\ ph ) -> ( ch \\/ th ) )"
+],
+"tree": "(impbid (expcom #2) (jaod #1 #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ( ps -> ch ) -> ( ps -> th ) ) )",
+"hyps": [],
+"tree": "(a2d jarr)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph <-> ps ) -> ( -. ph <-> -. ps ) )",
+"hyps": [],
+"tree": "(notbid id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ( ph <-> ps ) <-> ch ) <-> ( ( ps <-> ph ) <-> ch ) )",
+"hyps": [],
+"tree": "(bibi1i bicom)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ( ps /\\ ch ) ) -> ( ph -> ch ) )",
+"hyps": [],
+"tree": "(imim2i simpr)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) <-> ( ph /\\ ( ch /\\ ps ) ) )",
+"hyps": [],
+"tree": "(anbi2i ancom)"
+},
+{
+"status": "ok",
+"match": [
+"pm4.64"
+],
+"steps": 2,
+"goal": "|- ( ( -. ph -> ps ) <-> ( ph \\/ ps ) )",
+"hyps": [],
+"tree": "(bicomi df-or)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ( ph \\/ ps ) -> ( ch \\/ -. ps ) )",
+"hyps": [],
+"tree": "(olcd pm2.46)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ph -> ( ( ph \\/ ps ) <-> ps ) )",
+"hyps": [],
+"tree": "(bicomd biorf)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ps /\\ ch ) -> ps ) )",
+"hyps": [],
+"tree": "(a1i simpl)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ( ph <-> ps ) <-> ch ) <-> ( -. ( ph \\/_ ps ) <-> ch ) )",
+"hyps": [],
+"tree": "(bibi1i xnor)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ph ) <-> T. )",
+"hyps": [],
+"tree": "(bitru id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph <-> ph ) <-> T. )",
+"hyps": [],
+"tree": "(bitru biid)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ( ( ( ph -> ps ) -> ch ) -> ( th -> ch ) ) -> ph ) -> ( ta -> ph ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp impsingle impsingle-step8) impsingle)"
+}
+],
+"nohole": [
+{
+"status": "ok",
+"match": [],
+"steps": 23,
+"goal": "|- ( ( ph -> ( ps -> ch ) ) -> ( ps -> ( ph -> ch ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp (ax-mp (ja simplim id) (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp ax-1 imim1)) (ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 13,
+"goal": "|- ( -. ( ph -> ps ) \\/ ( -. ph \\/ ps ) )",
+"hyps": [],
+"tree": "(anmp rb-imdf (anmp (anmp (anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) rblem3) rb-ax2) rblem5))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ( ph -> ps ) -> ( ch -> ps ) ) -> th ) -> ( ( ch -> ph ) -> th ) )",
+"hyps": [],
+"tree": "(ax-mp imim1 imim1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( -. ph \\/ ph )",
+"hyps": [],
+"tree": "(rbsyl rb-ax4 rb-ax3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ph \\/ -. ph )",
+"hyps": [],
+"tree": "(anmp (rbsyl rb-ax4 rb-ax3) rb-ax2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 11,
+"goal": "|- ( -. -. ( -. ph \\/ ps ) \\/ ph )",
+"hyps": [],
+"tree": "(anmp (anmp (anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) rblem3) rb-ax2) rblem5)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 15,
+"goal": "|- ( ph -> ( ( ph -> ps ) -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp (ja simplim id) (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp ax-1 imim1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 9,
+"goal": "|- ( -. ph \\/ ( ph \\/ ps ) )",
+"hyps": [],
+"tree": "(anmp (anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) rblem3) rb-ax2)"
+},
+{
+"status": "ok",
+"match": [
+"orass"
+],
+"steps": 5,
+"goal": "|- ( ( ( ph \\/ ps ) \\/ ch ) <-> ( ph \\/ ( ps \\/ ch ) ) )",
+"hyps": [],
+"tree": "(3bitri orcom or12 (orbi2i orcom))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 11,
+"goal": "|- ( ( ( ph -> ps ) -> ph ) -> ( ( ph -> ps ) -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ja simplim id) (ax-mp imim1 imim1)) (ax-mp imim1 imim1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ( ph -> ( ph -> ps ) ) -> ( ph -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp (ja simplim id) (ax-mp imim1 imim1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ( ph \\/ ps ) \\/ -. ph )",
+"hyps": [],
+"tree": "(anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) rblem3)"
+},
+{
+"status": "ok",
+"match": [
+"dfifp3"
+],
+"steps": 5,
+"goal": "|- ( if- ( ph , ps , ch ) <-> ( ( ph -> ps ) /\\ ( ph \\/ ch ) ) )",
+"hyps": [],
+"tree": "(bitri dfifp2 (anbi2i (bicomi df-or)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 9,
+"goal": "|- ( ph -> ph )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp mercolem2 (ax-mp mercolem2 mercolem6)) (ax-mp re1tbw2 re1tbw1))"
+},
+{
+"status": "ok",
+"match": [
+"peirce",
+"re1tbw3"
+],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ph ) -> ph )",
+"hyps": [],
+"tree": "(ja simplim id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 15,
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ( ( ps -> ta ) -> th ) -> ( ch -> th ) ) )",
+"hyps": [],
+"tree": "(ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp (ax-mp impsingle impsingle-step8) impsingle) impsingle) impsingle) impsingle)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 13,
+"goal": "|- ( ph -> ( ( ( ps -> ch ) -> ( th -> ta ) ) -> ( ( ( ch -> et ) -> ta ) -> ( th -> ta ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp (ax-mp impsingle impsingle-step8) impsingle) impsingle) impsingle) impsingle))"
+},
+{
+"status": "ok",
+"match": [
+"impsingle-step25"
+],
+"steps": 7,
+"goal": "|- ( ( ph -> ps ) -> ( ( ( ph -> ch ) -> ps ) -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp impsingle-step22 impsingle-step20) impsingle-step8) impsingle-step15)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ( ph -> ( ps -> ch ) ) -> ( ( th -> ps ) -> ( ph -> ( th -> ch ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ph -> ( ( ph -> F. ) -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp tbw-ax4 (ax-mp tbw-ax1 tbwlem1)) tbwlem1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ( ph -> ( F. -> ps ) ) -> ch ) -> ( th -> ch ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp merco1 merco1) merco1)"
+},
+{
+"status": "ok",
+"match": [
+"merco1lem13"
+],
+"steps": 7,
+"goal": "|- ( ( ( ( ph -> ps ) -> ( ch -> ps ) ) -> th ) -> ( ph -> th ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp merco1 merco1lem4) merco1lem12) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 13,
+"goal": "|- ( -. -. -. ph \\/ ph )",
+"hyps": [],
+"tree": "(anmp (rbsyl rb-ax4 rb-ax3) (rblem1 (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) (rbsyl rb-ax4 rb-ax3)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 11,
+"goal": "|- ( ( ( ph -> ( ps -> ch ) ) -> ( th -> ( ( ( ch -> ta ) -> et ) -> ( ze -> et ) ) ) ) -> ( si -> ( th -> ( ( ( ch -> ta ) -> et ) -> ( ze -> et ) ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp (ax-mp (ax-mp impsingle impsingle-step8) impsingle) impsingle) impsingle) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 11,
+"goal": "|- ( ph -> ( ps -> ( F. -> ch ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp merco1 merco1) merco1) (ax-mp (ax-mp merco1 merco1) merco1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ( ph -> ps ) -> ( ch -> ps ) ) -> ( ps -> th ) ) -> ( ta -> ( ps -> th ) ) )",
+"hyps": [],
+"tree": "(ax-mp merco1 merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph -> ps ) -> ( ( ( ch -> th ) -> ( ( ( ta -> ch ) -> ( th -> et ) ) -> ( ch -> et ) ) ) -> ze ) ) -> ( ps -> ze ) )",
+"hyps": [],
+"tree": "(mp2 minimp minimp minimp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph /\\ ( -. ps -> ch ) ) <-> ( ph /\\ ( ps \\/ ch ) ) )",
+"hyps": [],
+"tree": "(anbi2i (bicomi df-or))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 9,
+"goal": "|- ( ( ( ph -> ps ) -> ph ) -> ( ch -> ph ) )",
+"hyps": [],
+"tree": "(ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 9,
+"goal": "|- ( ( ( ph -> ( ( ( ps -> ch ) -> th ) -> ( ta -> th ) ) ) -> ( et -> ps ) ) -> ( ze -> ( et -> ps ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp (ax-mp impsingle impsingle-step8) impsingle) impsingle) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ph -> ( ( ph -> ps ) -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp impsingle-step22 impsingle-step20) impsingle-step8)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ph -> F. ) -> ( ph -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp tbw-ax4 (ax-mp tbw-ax1 tbwlem1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ( ph -> ( ps -> ch ) ) -> ps ) -> ( ( ps -> th ) -> ( ta -> th ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp merco1 merco1lem4) merco1lem12)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 9,
+"goal": "|- ( ( ph -> ps ) -> ( ( ( ph -> ch ) -> ph ) -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp merco1lem11 (ax-mp (ax-mp merco1lem7 merco1) merco1lem9)) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 9,
+"goal": "|- ( ( ph -> ( ps -> ( ph -> ch ) ) ) -> ( th -> ( ta -> ( ps -> ( ph -> ch ) ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp merco2 (ax-mp (ax-mp mercolem1 mercolem1) (ax-mp mercolem5 mercolem4)))"
+},
+{
+"status": "ok",
+"match": [
+"peirce",
+"re1tbw3"
+],
+"steps": 5,
+"goal": "|- ( ( ( ph -> ps ) -> ph ) -> ph )",
+"hyps": [],
+"tree": "(ax-mp mercolem2 (ax-mp mercolem2 mercolem6))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 9,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( -. -. ph \\/ ps ) )",
+"hyps": [],
+"tree": "(rblem1 (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) (rbsyl rb-ax4 rb-ax3))"
+},
+{
+"status": "ok",
+"match": [
+"pm4.64"
+],
+"steps": 2,
+"goal": "|- ( ( -. ph -> ps ) <-> ( ph \\/ ps ) )",
+"hyps": [],
+"tree": "(bicomi df-or)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph \\/ ( ps \\/ ch ) ) <-> ( ph \\/ ( ch \\/ ps ) ) )",
+"hyps": [],
+"tree": "(orbi2i orcom)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ( ( ch -> ph ) -> ( ps -> th ) ) -> ( ph -> th ) ) )",
+"hyps": [],
+"tree": "(ax-mp minimp minimp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ch -> ( ps -> th ) ) )",
+"hyps": [],
+"tree": "(mp2b minimp minimp (mp2 minimp minimp minimp))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ph -> ( ( ( ps -> ch ) -> ps ) -> ( th -> ps ) ) )",
+"hyps": [],
+"tree": "(ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ( ( ph -> ps ) -> ( ( ( ps -> ch ) -> th ) -> ( ta -> th ) ) ) -> ( et -> ( ( ( ps -> ch ) -> th ) -> ( ta -> th ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp impsingle impsingle-step8) impsingle) impsingle)"
+},
+{
+"status": "ok",
+"match": [
+"merlem6"
+],
+"steps": 3,
+"goal": "|- ( ph -> ( ( ( ps -> ph ) -> ch ) -> ( th -> ch ) ) )",
+"hyps": [],
+"tree": "(ax-mp merlem4 merlem3)"
+},
+{
+"status": "ok",
+"match": [
+"imim2"
+],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ( ch -> ph ) -> ( ch -> ps ) ) )",
+"hyps": [],
+"tree": "(ax-mp tbw-ax1 tbwlem1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ph -> ( ps -> ( ch -> ps ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp merco1lem1 merco1) (ax-mp merco1 merco1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ( ( ph -> ( ( ( ps -> ch ) -> ps ) -> th ) ) -> F. ) -> ps )",
+"hyps": [],
+"tree": "(ax-mp merco1lem11 (ax-mp (ax-mp merco1lem7 merco1) merco1lem9))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ( ( ph -> ( ps -> ( ch -> th ) ) ) -> ( ta -> ( th -> et ) ) ) -> ( ze -> ( si -> ( ta -> ( th -> et ) ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp merco2 merco2) merco2) merco2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ph -> ( ( ps -> ( ch -> ( ps -> th ) ) ) -> ( ta -> ( et -> ( ch -> ( ps -> th ) ) ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp mercolem1 mercolem1) (ax-mp mercolem5 mercolem4))"
+},
+{
+"status": "ok",
+"match": [
+"19.40"
+],
+"steps": 3,
+"goal": "|- ( E. x ( ph /\\ ps ) -> ( E. x ph /\\ E. x ps ) )",
+"hyps": [],
+"tree": "(jca exsimpl exsimpr)"
+},
+{
+"status": "ok",
+"match": [
+"simprl"
+],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> ps )",
+"hyps": [],
+"tree": "(ad2antrl id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ch ) ) <-> ( ph -> ( ps /\\ ch ) ) )",
+"hyps": [],
+"tree": "(3bitr4i (notbii (anbi2i df-nan)) df-nan iman)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ps ) ) -/\\ ( ( ph -> ps ) -/\\ ( ph -> ps ) ) )",
+"hyps": [],
+"tree": "(nic-bi1 nic-dfim)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( -. ph <-> ( ph -> F. ) )",
+"hyps": [],
+"tree": "(impbii pm2.21 (pm2.43i (ja ax-1 falim)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ( -. ph \\/ ps ) \\/ ( ph -> ps ) )",
+"hyps": [],
+"tree": "(rblem7 rb-imdf)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( E. x ( ph -> ps ) -> ( A. x ph -> E. x ps ) )",
+"hyps": [],
+"tree": "(biimpi 19.35)"
+},
+{
+"status": "ok",
+"match": [
+"pm2.01"
+],
+"steps": 3,
+"goal": "|- ( ( ph -> -. ph ) -> -. ph )",
+"hyps": [],
+"tree": "(ja id id)"
+},
+{
+"status": "ok",
+"match": [
+"bi2.04"
+],
+"steps": 3,
+"goal": "|- ( ( ph -> ( ps -> ch ) ) <-> ( ps -> ( ph -> ch ) ) )",
+"hyps": [],
+"tree": "(impbii pm2.04 pm2.04)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ( ph -> ( ps -> ch ) ) -> ( ( th -> ps ) -> ( ta -> ps ) ) ) -> ( et -> ( ( th -> ps ) -> ( ta -> ps ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp impsingle impsingle) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ( ( ( ph -> ps ) -> ch ) -> ( th -> ch ) ) -> ph ) -> ( ta -> ph ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp impsingle impsingle-step8) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ( ph -> ps ) -> ( ch -> ps ) ) )",
+"hyps": [],
+"tree": "(ax-mp impsingle impsingle-step8)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( ( ch -> ph ) -> ph ) )",
+"hyps": [],
+"tree": "(ax-mp impsingle-step22 impsingle-step20)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( ps -> ch ) )",
+"hyps": [],
+"tree": "(ax-mp ax-1 imim1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ( ps -/\\ ps ) ) ) -/\\ ( ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) -/\\ ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) ) )",
+"hyps": [],
+"tree": "(nic-mp lukshef-ax1 lukshef-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> F. ) -> ( ps -> -. ph ) )",
+"hyps": [],
+"tree": "(ja ax-1 falim)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ( ph -> ps ) -> ( ch -> ps ) ) )",
+"hyps": [],
+"tree": "(tbwsyl tbw-ax2 tbw-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ph -> ( ( ( ps -> ch ) -> ( th -> F. ) ) -> ( th -> ps ) ) )",
+"hyps": [],
+"tree": "(ax-mp merco1lem2 (ax-mp retbwax2 merco1lem2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ph -> ( ( ( ( ph -> F. ) -> ps ) -> F. ) -> ch ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp merco1lem5 merco1lem3) merco1lem5)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ( ph -> F. ) -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp merco1lem5 merco1lem3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ( ( ( ( ch -> th ) -> ( ta -> F. ) ) -> et ) -> F. ) ) -> ( ( ph -> ch ) -> ( ta -> ch ) ) )",
+"hyps": [],
+"tree": "(ax-mp merco1 merco1lem2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ( ph -> ps ) -> ( ch -> ps ) ) )",
+"hyps": [],
+"tree": "(ax-mp merco1 merco1lem4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ( ( ( ph -> ps ) -> ph ) -> ph ) -> ch ) -> ch )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp merco1lem7 merco1) merco1lem9)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ( ph -> ( ps -> ch ) ) -> ( th -> ( ta -> ps ) ) ) -> ( et -> ( ze -> ( th -> ( ta -> ps ) ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp merco2 merco2) merco2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ps -> ( ch -> ( th -> ph ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp mercolem1 mercolem1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> ( th -> ta ) ) ) -> ( et -> ( ( ph -> ta ) -> ( ch -> ( th -> ta ) ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp mercolem5 mercolem4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ( ( ps -> ch ) -> ps ) -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp mercolem2 mercolem6)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( ps -> ch ) )",
+"hyps": [],
+"tree": "(ax-mp re1tbw2 re1tbw1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ch ) ) -> ( ph -> ch ) )",
+"hyps": [],
+"tree": "(sylbi nannan (imim2i simpr))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -/\\ ( ( ph -/\\ ( ps -/\\ ps ) ) -/\\ ( ph -/\\ ( ps -/\\ ps ) ) ) )",
+"hyps": [],
+"tree": "(nic-bi2 nic-dfim)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> F. ) -> -. ph )",
+"hyps": [],
+"tree": "(pm2.43i (ja ax-1 falim))"
+},
+{
+"status": "ok",
+"match": [
+"exim"
+],
+"steps": 2,
+"goal": "|- ( A. x ( ph -> ps ) -> ( E. x ph -> E. x ps ) )",
+"hyps": [],
+"tree": "(aleximi id)"
+},
+{
+"status": "ok",
+"match": [
+"imim2"
+],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ( ch -> ph ) -> ( ch -> ps ) ) )",
+"hyps": [],
+"tree": "(imim2d id)"
+},
+{
+"status": "ok",
+"match": [
+"pm5.5"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ph -> ps ) <-> ps ) )",
+"hyps": [],
+"tree": "(bicomd biimt)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ( ps /\\ ch ) ) -> ( ph -> ps ) )",
+"hyps": [],
+"tree": "(imim2i simpl)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ( ps /\\ ch ) ) -> ( ph -> ch ) )",
+"hyps": [],
+"tree": "(imim2i simpr)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ph /\\ ps ) <-> ps ) )",
+"hyps": [],
+"tree": "(bicomd ibar)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) <-> ( ph /\\ ( ch /\\ ps ) ) )",
+"hyps": [],
+"tree": "(anbi2i ancom)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( -. ph -> ( ( ps \\/ ph ) <-> ps ) )",
+"hyps": [],
+"tree": "(impbid1 orel2 orc)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph /\\ ps ) \\/ ( ch /\\ th ) ) <-> ( ( ps /\\ ph ) \\/ ( th /\\ ch ) ) )",
+"hyps": [],
+"tree": "(orbi12i ancom ancom)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -/\\ ps ) <-> ( ph -> -. ps ) )",
+"hyps": [],
+"tree": "(bitr4i df-nan imnan)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( -. ( ph -/\\ ps ) -> ph )",
+"hyps": [],
+"tree": "(sylbir nanan simpl)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( hadd ( ph , ps , ch ) <-> ( ( ps <-> ch ) <-> ph ) )",
+"hyps": [],
+"tree": "(bitri hadrot hadbi)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ( ps -> ( ph -> ch ) ) -> ( ps -> ch ) ) )",
+"hyps": [],
+"tree": "(ax-mp minimp-ax2c minimp-syllsimp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ( ph -> ps ) -> ( ch -> ps ) ) -> ( ps -> th ) ) -> ( ta -> ( ps -> th ) ) )",
+"hyps": [],
+"tree": "(ax-mp impsingle impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( -. ph -> -. ps ) -> ( ps -> ph ) )",
+"hyps": [],
+"tree": "(luklem1 luklem2 luklem4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps -/\\ ch ) ) <-> ( ph /\\ -. ( ps /\\ ch ) ) )",
+"hyps": [],
+"tree": "(anbi2i df-nan)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( -. ( ph /\\ ( ps -/\\ ch ) ) <-> -. ( ph /\\ -. ( ps /\\ ch ) ) )",
+"hyps": [],
+"tree": "(notbii (anbi2i df-nan))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ( ph -> ps ) ) -> ( ph -> ps ) )",
+"hyps": [],
+"tree": "(tbwsyl tbw-ax1 tbw-ax3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( F. -> ph ) -> ps ) -> ( ch -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp merco1lem1 merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> F. ) ) -> ( th -> ( ch -> ph ) ) )",
+"hyps": [],
+"tree": "(ax-mp retbwax2 merco1lem2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ( ps -> ch ) ) -> ps ) -> ( th -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp merco1lem3 merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ( ( ph -> ps ) -> ph ) -> ph ) -> ch ) -> ( th -> ch ) )",
+"hyps": [],
+"tree": "(ax-mp merco1lem7 merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ( ps -> ch ) ) -> ( ch -> th ) ) -> ( ta -> ( et -> ( ch -> th ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp merco2 merco2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ( ps -> ch ) ) -> ( th -> ( ta -> ( ps -> ch ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp mercolem2 merco2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( F. -> ph ) -> ps ) -> ( ch -> ( ( ps -> th ) -> ( ta -> ( et -> th ) ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp merco2 mercolem1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ( ps -> ch ) ) -> ( ( ps -> ph ) -> ( th -> ( ps -> ch ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp mercolem8 mercolem6)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps -> ps ) )",
+"hyps": [],
+"tree": "(a1i id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ( ps -> ch ) -> ( ps -> th ) ) )",
+"hyps": [],
+"tree": "(a2d jarr)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph <-> ps ) -> ( -. ph <-> -. ps ) )",
+"hyps": [],
+"tree": "(notbid id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ( ph <-> ps ) <-> ch ) <-> ( ( ps <-> ph ) <-> ch ) )",
+"hyps": [],
+"tree": "(bibi1i bicom)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ps ) -> ps )",
+"hyps": [],
+"tree": "(adantl id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ( ph \\/ ps ) -> ( ch \\/ -. ps ) )",
+"hyps": [],
+"tree": "(olcd pm2.46)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ph -> ( ( ph \\/ ps ) <-> ps ) )",
+"hyps": [],
+"tree": "(bicomd biorf)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ph /\\ ( ph \\/ ps ) ) )",
+"hyps": [],
+"tree": "(pm4.71i orc)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ps /\\ ph ) <-> ps ) )",
+"hyps": [],
+"tree": "(bicomd iba)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ( ph /\\ ps ) -> ch )",
+"hyps": [
+"|- ( ps -> ch )"
+],
+"tree": "(adantl H2x1023)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ps /\\ ch ) -> ps ) )",
+"hyps": [],
+"tree": "(a1i simpl)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ph -> ps ) ) -> ( ph /\\ ps ) )",
+"hyps": [],
+"tree": "(imdistani pm2.27)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps -> ch ) ) <-> ( ph /\\ ( -. ch -> -. ps ) ) )",
+"hyps": [],
+"tree": "(anbi2i con34b)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ( ph <-> ps ) <-> ch ) <-> ( -. ( ph \\/_ ps ) <-> ch ) )",
+"hyps": [],
+"tree": "(bibi1i xnor)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ph ) <-> T. )",
+"hyps": [],
+"tree": "(bitru id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph <-> ph ) <-> T. )",
+"hyps": [],
+"tree": "(bitru biid)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ( ch -> -. ps ) -> ( ch -> -. ph ) ) )",
+"hyps": [],
+"tree": "(imim2d con3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ( ps -/\\ ps ) ) ) -/\\ ( ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) -/\\ ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) ) )",
+"hyps": [],
+"tree": "(nic-imp nic-ax)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ch -/\\ ph ) -/\\ ( ch -/\\ ph ) ) )",
+"hyps": [
+"|- ( ch -/\\ ( ps -/\\ th ) )"
+],
+"tree": "(nic-imp H0x1662)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( F/ x ph -> ( E. x ph -> A. x ph ) )",
+"hyps": [],
+"tree": "(nfrd id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( A. x ph -> ( E. x ps -> E. x ( ph /\\ ps ) ) )",
+"hyps": [],
+"tree": "(aleximi pm3.2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( A. x ph -> ( E. x ps -> E. x ( ps /\\ ph ) ) )",
+"hyps": [],
+"tree": "(aleximi pm3.21)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( A. x ph -> ( E. x ( ph -> ps ) -> E. x ps ) )",
+"hyps": [],
+"tree": "(aleximi pm2.27)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ph -> ( E. x ps -> A. x ps ) )",
+"hyps": [
+"|- ( ph -> F/ x ps )"
+],
+"tree": "(nfrd H0x1867)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 1,
+"goal": "|- ( ph -> ( E. x ps -> A. x ps ) )",
+"hyps": [
+"|- ( ph -> F/ x ps )"
+],
+"tree": "(nfrd H1x1867)"
+}
+],
+"repair_g": [
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- ( ch -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( ch -> ( ps -> ph ) )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph \\/ ps )",
+"hyps": [
+"|- ( ph \\/ ( ps \\/ ps ) )"
+],
+"tree": "(rbsyl rb-ax4 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( -. ph \\/ ph )",
+"hyps": [],
+"tree": "(rbsyl rb-ax4 rb-ax3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ch -> ph )"
+],
+"tree": "(ax-mp #0 imim1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ( ( ( ps -> ta ) -> ( ch -> F. ) ) -> et ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ( ph -> ps ) -> ( ch -> ps ) ) -> th ) -> ( ( ch -> ph ) -> th ) )",
+"hyps": [],
+"tree": "(ax-mp imim1 imim1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph \\/ ps )",
+"hyps": [
+"|- ( ps \\/ ph )"
+],
+"tree": "(anmp #0 rb-ax2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ps )",
+"hyps": [
+"|- ( -. ph -> ps )"
+],
+"tree": "(ja #0 id)"
+},
+{
+"status": "ok",
+"match": [
+"simprd"
+],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ph -> ( ch /\\ ps ) )"
+],
+"tree": "(simpld (ancomd #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( A. x ph <-> ps )",
+"hyps": [
+"|- ( ph <-> ch )",
+"|- ( A. x ch <-> ps )"
+],
+"tree": "(bitri (albii #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> ph )"
+],
+"tree": "(ax-mp merco2 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ps \\/ ch )",
+"|- ( -. ( ch \\/ ps ) \\/ ph )"
+],
+"tree": "(anmp (anmp #0 rb-ax2) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ( ps -> ta ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph \\/ ( ps \\/ ch ) )",
+"hyps": [
+"|- ( ph \\/ ( ch \\/ ps ) )"
+],
+"tree": "(rbsyl rb-ax2 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ( ch -> ( ( th -> ta ) -> ( ( ( et -> th ) -> ( ta -> ze ) ) -> ( th -> ze ) ) ) ) -> ( ps -> ph ) )"
+],
+"tree": "(mp2 minimp #0 #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ( ( ps -> ch ) -> ( th -> F. ) ) -> ta ) -> et ) -> ( ( et -> ps ) -> ( th -> ps ) ) ) -> ph )"
+],
+"tree": "(ax-mp merco1 #0)"
+},
+{
+"status": "ok",
+"match": [
+"peirce",
+"re1tbw3"
+],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ph ) -> ph )",
+"hyps": [],
+"tree": "(ja simplim id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ( ( ( ps -> ta ) -> ( -. et -> -. ch ) ) -> et ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) meredith)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( th -> F. ) ) -> ta ) -> et )",
+"|- ( ( ( et -> ps ) -> ( th -> ps ) ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ ch /\\ th ) )",
+"hyps": [
+"|- ( ta <-> ( ( ps /\\ ch ) /\\ th ) )",
+"|- ( ph <-> ta )"
+],
+"tree": "(3bitr4i #0 #1 df-3an)"
+},
+{
+"status": "ok",
+"match": [
+"adantrr"
+],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> th )",
+"hyps": [
+"|- ( ( ph /\\ ps ) -> th )"
+],
+"tree": "(sylan2 simpl #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph \\/ ( ps \\/ ch ) ) <-> ( ph \\/ ( ch \\/ ps ) ) )",
+"hyps": [],
+"tree": "(orbi2i orcom)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ ch ) )",
+"hyps": [
+"|- ( ph <-> ( ps /\\ th ) )",
+"|- ( th <-> ch )"
+],
+"tree": "(bitri #0 (anbi2i #1))"
+},
+{
+"status": "ok",
+"match": [
+"bitrdi"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ch ) )",
+"hyps": [
+"|- ( ph -> ( ps <-> th ) )",
+"|- ( th <-> ch )"
+],
+"tree": "(bitrd #0 (a1i #1))"
+},
+{
+"status": "ok",
+"match": [
+"pm4.64"
+],
+"steps": 2,
+"goal": "|- ( ( -. ph -> ps ) <-> ( ph \\/ ps ) )",
+"hyps": [],
+"tree": "(bicomi df-or)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ps -> th ) )",
+"hyps": [
+"|- ( ps -> ch )"
+],
+"tree": "(mp2 minimp #0 minimp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( th -> ch ) )",
+"hyps": [
+"|- ( ( ps -> ta ) -> ch )"
+],
+"tree": "(ax-mp (ax-mp #0 impsingle) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- ( ch -> ( ( ( ( th -> ta ) -> ( ( F. -> et ) -> ze ) ) -> ( ( ze -> th ) -> ( si -> ( rh -> th ) ) ) ) -> ph ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp (ax-mp #0 #1) #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ( ( ( ch -> th ) -> ( ( F. -> ta ) -> et ) ) -> ( ( et -> ch ) -> ( ze -> ( si -> ch ) ) ) ) -> ( ps -> ph ) )"
+],
+"tree": "(ax-mp #0 (ax-mp merco2 #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> ( ( ( ( si -> rh ) -> ( ( F. -> mu ) -> la ) ) -> ( ( la -> si ) -> ( ka -> ( ph -> si ) ) ) ) -> ph ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp merco2 #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ph -> ps ) -> ch )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ( ( ps -> ta ) -> ( ph -> ta ) ) -> ch ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) (ax-mp imim1 imim1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ps )",
+"hyps": [
+"|- ( ph <-> ( ch \\/ ( th \\/ ta ) ) )",
+"|- ( ( th \\/ ( ch \\/ ta ) ) <-> ps )"
+],
+"tree": "(3bitri #0 or12 #1)"
+},
+{
+"status": "ok",
+"match": [
+"orcd"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps \\/ ch ) )",
+"hyps": [
+"|- ( ph -> ps )"
+],
+"tree": "(syl #0 orc)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ( -. ph \\/ ps ) \\/ ( ph -> ps ) )",
+"hyps": [],
+"tree": "(rblem7 rb-imdf)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ch -/\\ ph ) -/\\ ( ch -/\\ ph ) ) )",
+"hyps": [
+"|- ( ch -/\\ ( ps -/\\ th ) )"
+],
+"tree": "(nic-mp #0 lukshef-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ps ) ) -/\\ ( ( ph -> ps ) -/\\ ( ph -> ps ) ) )",
+"hyps": [],
+"tree": "(nic-bi1 nic-dfim)"
+},
+{
+"status": "ok",
+"match": [
+"bitr3d"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ch ) )",
+"hyps": [
+"|- ( ph -> ( th <-> ps ) )",
+"|- ( ph -> ( th <-> ch ) )"
+],
+"tree": "(bitrd (bicomd #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ps )",
+"hyps": [
+"|- ( ph <-> -. ch )",
+"|- ( ch <-> th )",
+"|- ( ps <-> -. th )"
+],
+"tree": "(bitr4i (xchbinx #0 #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( E. x ( ph -> ps ) -> ( A. x ph -> E. x ps ) )",
+"hyps": [],
+"tree": "(biimpi 19.35)"
+},
+{
+"status": "ok",
+"match": [
+"ad2antll"
+],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> th )",
+"hyps": [
+"|- ( ch -> th )"
+],
+"tree": "(adantl (adantl #0))"
+},
+{
+"status": "ok",
+"match": [
+"simprl"
+],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> ps )",
+"hyps": [],
+"tree": "(ad2antrl id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( th -> ch ) )",
+"hyps": [
+"|- ( ( ( ( ps -> ta ) -> ( ph -> F. ) ) -> et ) -> ( ( ch -> ze ) -> ( th -> F. ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph <-> ( ps \\/ ( ch \\/ th ) ) )",
+"hyps": [
+"|- ( ph <-> ( th \\/ ( ps \\/ ch ) ) )"
+],
+"tree": "(3bitri #0 or12 (orbi2i orcom))"
+},
+{
+"status": "ok",
+"match": [
+"orass"
+],
+"steps": 5,
+"goal": "|- ( ( ( ph \\/ ps ) \\/ ch ) <-> ( ph \\/ ( ps \\/ ch ) ) )",
+"hyps": [],
+"tree": "(3bitri orcom or12 (orbi2i orcom))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -/\\ ps )",
+"hyps": [
+"|- ( ps -/\\ ch )",
+"|- ( ph -/\\ ( ch -/\\ th ) )"
+],
+"tree": "(nic-mp #0 (nic-imp #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ps )",
+"hyps": [
+"|- ( ph <-> -. ch )",
+"|- ( ch <-> th )",
+"|- ( -. th <-> ps )"
+],
+"tree": "(bitri (xchbinx #0 #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ( ch -> ph ) -> ps )"
+],
+"tree": "(ax-mp #0 minimp-syllsimp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> th ) -> ( ( th -> ps ) -> ( ta -> ps ) ) ) -> ph )"
+],
+"tree": "(ax-mp impsingle #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( ph \\/ ch ) )",
+"hyps": [
+"|- ( -. ps \\/ ch )"
+],
+"tree": "(anmp #0 rb-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 8,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- ( ch -> ( ( ( ( th -> ta ) -> ( ( F. -> et ) -> ze ) ) -> ( ( ze -> th ) -> ( si -> ( rh -> th ) ) ) ) -> ( ( ( ( mu -> la ) -> ( ( F. -> ka ) -> ph ) ) -> ( ( ph -> mu ) -> ( ph -> ( ph -> mu ) ) ) ) -> ( ( ( ( ph -> ph ) -> ( ( F. -> ph ) -> ph ) ) -> ( ( ph -> ph ) -> ( ph -> ( ph -> ph ) ) ) ) -> ph ) ) ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp merco2 (ax-mp merco2 (ax-mp (ax-mp #0 #1) #2))))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph <-> ( ps /\\ ( ch \\/ th ) ) )",
+"hyps": [
+"|- ( ph <-> ( ps /\\ ( -. ch -> th ) ) )"
+],
+"tree": "(bitri #0 (anbi2i (bicomi df-or)))"
+},
+{
+"status": "ok",
+"match": [
+"dfifp3"
+],
+"steps": 5,
+"goal": "|- ( if- ( ph , ps , ch ) <-> ( ( ph -> ps ) /\\ ( ph \\/ ch ) ) )",
+"hyps": [],
+"tree": "(bitri dfifp2 (anbi2i (bicomi df-or)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ph",
+"hyps": [
+"|- ( -. ( ps \\/ -. ps ) \\/ ph )"
+],
+"tree": "(anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ps -> ch ) -> ( th -> ch ) ) )",
+"hyps": [
+"|- ( ph -> ( th -> ps ) )"
+],
+"tree": "(tbwsyl #0 tbw-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ch )",
+"hyps": [
+"|- ( ( ( ps -> th ) -> ( ph -> th ) ) -> ch )"
+],
+"tree": "(tbwsyl tbw-ax1 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps -> A. x ( ch -> th ) ) )",
+"hyps": [
+"|- ( ps -> ta )",
+"|- ( ph -> ( ta -> ( E. x ch -> A. x th ) ) )"
+],
+"tree": "(syl56 #0 #1 19.38)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ch )",
+"hyps": [
+"|- ( -. ( ps \\/ ph ) \\/ ch )"
+],
+"tree": "(rbsyl #0 rb-ax2)"
+},
+{
+"status": "ok",
+"match": [
+"anbi1d"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ps /\\ ch ) <-> ( th /\\ ch ) ) )",
+"hyps": [
+"|- ( ph -> ( ps <-> th ) )"
+],
+"tree": "(pm5.32rd (a1d #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -/\\ ps )",
+"hyps": [
+"|- ( ps -/\\ ( ( ph -/\\ ph ) -/\\ ch ) )"
+],
+"tree": "(nic-iimp1 #0 nic-id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -/\\ ( ( ph -/\\ ( ps -/\\ ps ) ) -/\\ ( ph -/\\ ( ps -/\\ ps ) ) ) )",
+"hyps": [],
+"tree": "(nic-bi2 nic-dfim)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> F/ x ( ps -> ch ) )",
+"hyps": [
+"|- ( E. x ( ps -> ch ) -> th )",
+"|- ( ph -> ( th -> ( E. x ps -> A. x ch ) ) )"
+],
+"tree": "(nfd (syl56 #0 #1 19.38))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( E. x ( ph /\\ ps ) -> ( ch /\\ E. x ps ) )",
+"hyps": [
+"|- ( E. x ( ph /\\ ps ) -> ch )"
+],
+"tree": "(jca #0 exsimpr)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph \\/ ps ) -> ps )",
+"hyps": [
+"|- ( ph -> ps )"
+],
+"tree": "(jaoi #0 id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> F. ) -> ps )",
+"hyps": [
+"|- ( -. ph -> ps )"
+],
+"tree": "(ja #0 falim)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ ch ) )",
+"hyps": [
+"|- ( ph -> ps )",
+"|- ( ph -> ch )",
+"|- ( ( ps /\\ ch ) -> ph )"
+],
+"tree": "(impbii (jca #0 #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ps -> E. x ch ) -> ( th -> A. x ch ) ) )",
+"hyps": [
+"|- ( ph -> ( th -> ps ) )",
+"|- ( ph -> F/ x ch )"
+],
+"tree": "(imim12d #0 (nfrd #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( E. x ps /\\ ch ) )",
+"hyps": [
+"|- ( ph <-> E. x ( ps /\\ ch ) )"
+],
+"tree": "(bitri #0 19.41v)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ( ps /\\ ch ) /\\ th ) )",
+"hyps": [
+"|- ( ph <-> ( ps /\\ ( ch /\\ th ) ) )"
+],
+"tree": "(bitr4i #0 anass)"
+},
+{
+"status": "ok",
+"match": [
+"pm4.71ri"
+],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ ph ) )",
+"hyps": [
+"|- ( ph -> ps )"
+],
+"tree": "(biancomi (pm4.71i #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ( ( ch -> ph ) -> ( ps -> th ) ) -> ( ph -> th ) ) )",
+"hyps": [
+"|- ta"
+],
+"tree": "(ax-mp #0 minimp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ( ch -> ph ) -> ps )"
+],
+"tree": "(ax-mp #0 merlem3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( th -> ph ) )",
+"hyps": [
+"|- ( ( ( ch -> ph ) -> ph ) -> ( th -> ph ) )"
+],
+"tree": "(ax-mp #0 impsingle-step20)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ch \\/ th )",
+"|- ( -. ( th \\/ ch ) \\/ ( -. ps \\/ ph ) )"
+],
+"tree": "(anmp #0 (anmp (anmp #1 rb-ax2) #2))"
+},
+{
+"status": "ok",
+"match": [
+"exim"
+],
+"steps": 2,
+"goal": "|- ( A. x ( ph -> ps ) -> ( E. x ph -> E. x ps ) )",
+"hyps": [],
+"tree": "(aleximi id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ph",
+"hyps": [
+"|- -. ps",
+"|- ( ps \\/ -. -. ph )"
+],
+"tree": "(anmp #0 (anmp (anmp #1 rb-ax2) rblem5))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 11,
+"goal": "|- ph",
+"hyps": [
+"|- -. ps",
+"|- ( -. ( ch \\/ -. ch ) \\/ ( ps \\/ -. -. ph ) )"
+],
+"tree": "(anmp #0 (anmp (anmp (anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) #1) rb-ax2) rblem5))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 12,
+"goal": "|- ph",
+"hyps": [
+"|- -. ( -. ph \\/ ps )"
+],
+"tree": "(anmp #0 (anmp (anmp (anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) rblem3) rb-ax2) rblem5))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 13,
+"goal": "|- ( -. ( ph -> ps ) \\/ ( -. ph \\/ ps ) )",
+"hyps": [],
+"tree": "(anmp rb-imdf (anmp (anmp (anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) rblem3) rb-ax2) rblem5))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ( ( ch -> ph ) -> ( ps -> th ) ) -> ( ph -> th ) ) )",
+"hyps": [],
+"tree": "(ax-mp minimp minimp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ph \\/ -. ph )",
+"hyps": [],
+"tree": "(anmp (rbsyl rb-ax4 rb-ax3) rb-ax2)"
+},
+{
+"status": "ok",
+"match": [
+"bianass"
+],
+"steps": 3,
+"goal": "|- ( ( ph /\\ ps ) <-> ( ( ph /\\ ch ) /\\ th ) )",
+"hyps": [
+"|- ( ps <-> ( ch /\\ th ) )"
+],
+"tree": "(bitr4i (anbi2i #0) anass)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ( A. x ps -> E. y ch ) -> ( E. x ps -> A. y ch ) ) )",
+"hyps": [
+"|- ( ph -> F/ x ps )",
+"|- ( ph -> F/ y ch )"
+],
+"tree": "(imim12d (nfrd #0) (nfrd #1))"
+},
+{
+"status": "ok",
+"match": [
+"19.40"
+],
+"steps": 3,
+"goal": "|- ( E. x ( ph /\\ ps ) -> ( E. x ph /\\ E. x ps ) )",
+"hyps": [],
+"tree": "(jca exsimpl exsimpr)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( ph -> F/ x ( ps -> ch ) )",
+"hyps": [
+"|- ( E. x ( ps -> ch ) -> ( A. x ps -> E. x ch ) )",
+"|- ( ph -> F/ x ps )",
+"|- ( ph -> F/ x ch )"
+],
+"tree": "(nfd (syl56 #0 (imim12d (nfrd #1) (nfrd #2)) 19.38))"
+},
+{
+"status": "ok",
+"match": [
+"nfimd"
+],
+"steps": 8,
+"goal": "|- ( ph -> F/ x ( ps -> ch ) )",
+"hyps": [
+"|- ( ph -> F/ x ps )",
+"|- ( ph -> F/ x ch )"
+],
+"tree": "(nfd (syl56 (biimpi 19.35) (imim12d (nfrd #0) (nfrd #1)) 19.38))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 9,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) )",
+"hyps": [
+"|- ta",
+"|- ( ta -> ( ( ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) ) -> et ) -> ( ( F. -> ze ) -> ( ( ps -> si ) -> ( ( F. -> rh ) -> ph ) ) ) ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp merco2 (ax-mp merco2 (ax-mp (ax-mp #0 #1) merco2))))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 8,
+"goal": "|- ( ( ph -> ps ) -> ch )",
+"hyps": [
+"|- ( ( ( ( ph -> th ) -> ta ) -> ( ( ps -> th ) -> ta ) ) -> ch )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp imim1 imim1)) (ax-mp imim1 imim1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph -> ps ) -> ( ( ( ch -> th ) -> ( ( ( ta -> ch ) -> ( th -> et ) ) -> ( ch -> et ) ) ) -> ze ) ) -> ( ps -> ze ) )",
+"hyps": [],
+"tree": "(mp2 minimp minimp minimp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ps )",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( ph -> ps ) -> F. ) ) -> th ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1) merco1lem9)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( th -> ch ) )",
+"hyps": [
+"|- ( ( ( ( ps -> ta ) -> ( -. et -> -. ph ) ) -> et ) -> ( ( ch -> ze ) -> ( -. ps -> -. th ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 meredith) meredith)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( ch \\/ th ) )",
+"hyps": [
+"|- ( -. ( ps \\/ ph ) \\/ ( th \\/ ch ) )"
+],
+"tree": "(rbsyl rb-ax2 (rbsyl #0 rb-ax2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( A. x ph <-> ( A. x ps /\\ A. x ch ) )",
+"hyps": [
+"|- ( ph <-> ( ps /\\ ch ) )"
+],
+"tree": "(bitri (albii #0) 19.26)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ( ( ( ch -> th ) -> ta ) -> ( ( ta -> ch ) -> ( et -> ch ) ) ) -> ( ps -> ph ) )"
+],
+"tree": "(ax-mp #0 (ax-mp impsingle #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ( ph -> ta ) -> ( ch -> ps ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) impsingle-step15)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( th -> ( ph -> ta ) ) -> ( ch -> ps ) )"
+],
+"tree": "(ax-mp (ax-mp #0 impsingle-step8) impsingle-step15)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 10,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> th ) -> ( ( ta -> ch ) -> th ) ) -> et )",
+"|- ( ( ( ps -> ta ) -> et ) -> ze )",
+"|- ( ze -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp (ax-mp #0 (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph \\/ ps ) <-> ch )",
+"hyps": [
+"|- ( ( -. ph -> ps ) <-> th )",
+"|- ( ch <-> th )"
+],
+"tree": "(3bitr4i #0 df-or #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ps )",
+"hyps": [
+"|- ( ch <-> th )",
+"|- ( ph <-> -. ch )",
+"|- ( ps <-> -. th )"
+],
+"tree": "(3bitr4i (notbii #0) #1 #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ps ) <-> -. ch )",
+"hyps": [
+"|- ( ( ph /\\ ps ) <-> ch )"
+],
+"tree": "(xchbinx df-nan #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ps /\\ ch ) -> th )",
+"hyps": [
+"|- ( ( ph /\\ ps /\\ ch ) -> ta )",
+"|- ( ( ph /\\ ps /\\ ch ) -> et )",
+"|- ( ( ta /\\ et /\\ ch ) -> th )"
+],
+"tree": "(syl3anc #0 #1 simp3 #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ( ch \\/ ps ) ) )",
+"hyps": [
+"|- ( ph -> -. ch )"
+],
+"tree": "(syl #0 biorf)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( ch \\/ ps ) )",
+"hyps": [
+"|- ( -. ph \\/ ch )"
+],
+"tree": "(rblem1 #0 (rbsyl rb-ax4 rb-ax3))"
+},
+{
+"status": "ok",
+"match": [
+"pm2.61d1"
+],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ph -> ( ch -> ps ) )",
+"|- ( -. ch -> ps )"
+],
+"tree": "(pm2.61d #0 (a1i #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph \\/ ps )",
+"hyps": [
+"|- ( -. ps -> ph )"
+],
+"tree": "(orri (con1i #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ( ph /\\ ps ) \\/ ch ) <-> ( ( ps /\\ ph ) \\/ th ) )",
+"hyps": [
+"|- ( ch <-> th )"
+],
+"tree": "(orbi12i ancom #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ph -/\\ ( ps -/\\ ps ) )"
+],
+"tree": "(nic-mp #0 (nic-bi1 nic-dfim))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -/\\ ps )",
+"hyps": [
+"|- ( ps -/\\ ch )",
+"|- ( ph -/\\ ( ch -/\\ th ) )"
+],
+"tree": "(nic-mp #0 (nic-mp #1 lukshef-ax1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ps <-> ch )",
+"|- ( ch <-> th )",
+"|- ( ph <-> ( ps <-> th ) )"
+],
+"tree": "(mpbir (bitri #0 #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ch",
+"|- ( ch -> ( ( th -> ph ) -> ( ( ( ta -> et ) -> ( ( ( ze -> ta ) -> ( et -> si ) ) -> ( ta -> si ) ) ) -> ps ) ) )"
+],
+"tree": "(mp2b #0 #1 (mp2 minimp minimp minimp))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ph -> ( ( ( -. ch -> ch ) -> ch ) -> ps ) )"
+],
+"tree": "(luklem1 #0 luklem4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ph -> ch )",
+"|- th",
+"|- ( th -> ( ch -> ps ) )"
+],
+"tree": "(luklem1 #0 (ax-mp #1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph \\/ ps ) -> ph )",
+"hyps": [
+"|- ( ps -> ph )"
+],
+"tree": "(jaoi id #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ( ps -> ch ) ) <-> ( ps -> ( ph -> ch ) ) )",
+"hyps": [
+"|- ( ( ph -> ( ps -> ch ) ) -> ( ps -> ( ph -> ch ) ) )"
+],
+"tree": "(impbii #0 pm2.04)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ( ps /\\ ch ) ) -> ( ph -> ch ) )",
+"hyps": [],
+"tree": "(imim2i simpr)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ( ps /\\ ch ) ) -> ( ph -> ps ) )",
+"hyps": [],
+"tree": "(imim2i simpl)"
+},
+{
+"status": "ok",
+"match": [
+"imim2"
+],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ( ch -> ph ) -> ( ch -> ps ) ) )",
+"hyps": [],
+"tree": "(imim2d id)"
+},
+{
+"status": "ok",
+"match": [
+"com52l"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps -> ( ch -> ( th -> ( ta -> et ) ) ) ) )",
+"hyps": [
+"|- ( th -> ( ta -> ( ph -> ( ps -> ( ch -> et ) ) ) ) )"
+],
+"tree": "(com5l (com5l #0))"
+},
+{
+"status": "ok",
+"match": [
+"bitr3id"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ch ) )",
+"hyps": [
+"|- ( th <-> ps )",
+"|- ( ph -> ( th <-> ch ) )"
+],
+"tree": "(bitrid (bicomi #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps -> ch ) )",
+"hyps": [
+"|- ( ph <-> ( ps -> th ) )",
+"|- ( ch <-> th )"
+],
+"tree": "(bitr4i #0 (imbi2i #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ph <-> ps )",
+"hyps": [
+"|- ( ph <-> -. ps )"
+],
+"tree": "(bicomi (con2bii #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ph /\\ ps ) <-> ps ) )",
+"hyps": [],
+"tree": "(bicomd ibar)"
+},
+{
+"status": "ok",
+"match": [
+"pm5.5"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ph -> ps ) <-> ps ) )",
+"hyps": [],
+"tree": "(bicomd biimt)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ch -> ph )"
+],
+"tree": "(ax-mp #0 re1tbw1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( th -> ( ta -> ch ) ) )",
+"hyps": [
+"|- ( ph -> ( ta -> ch ) )"
+],
+"tree": "(ax-mp #0 mercolem4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) )",
+"hyps": [
+"|- ( ( ps -> ta ) -> ( ( F. -> et ) -> ph ) )"
+],
+"tree": "(ax-mp #0 merco2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ( ( ps -> th ) -> ( ch -> F. ) ) -> ta ) -> ph )"
+],
+"tree": "(ax-mp #0 merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( -. ph \\/ ps )"
+],
+"tree": "(anmp #0 (rblem7 rb-imdf))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps -/\\ ch ) ) <-> ( ph /\\ -. ( ps /\\ ch ) ) )",
+"hyps": [],
+"tree": "(anbi2i df-nan)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph <-> ( ps -> ch ) )",
+"hyps": [
+"|- ( th <-> ( ps /\\ -. ch ) )",
+"|- ( ph <-> -. th )"
+],
+"tree": "(3bitr4i (notbii #0) #1 iman)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 12,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> th ) -> ( ( ta -> ch ) -> th ) ) -> et )",
+"|- ( ze -> ( ps -> ta ) )",
+"|- ( ( ze -> et ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp (ax-mp #0 (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp #1 imim1)) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ( ( ph -> th ) -> ps ) -> ps ) -> ( ch -> ps ) )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 impsingle-step20) impsingle-step8) impsingle-step15)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> th ) -> ( ( th -> ps ) -> ( ta -> ps ) ) ) -> ( ( ( ( et -> ze ) -> si ) -> ( ( si -> et ) -> ( rh -> et ) ) ) -> ph ) )"
+],
+"tree": "(ax-mp impsingle (ax-mp impsingle #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 10,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) )",
+"hyps": [
+"|- ( ( ( ( F. -> ta ) -> ph ) -> et ) -> ( ( F. -> ze ) -> ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) ) ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp merco2 (ax-mp merco2 (ax-mp (ax-mp #0 merco2) merco2))))"
+},
+{
+"status": "ok",
+"match": [
+"pm2.01"
+],
+"steps": 3,
+"goal": "|- ( ( ph -> -. ph ) -> -. ph )",
+"hyps": [],
+"tree": "(ja id id)"
+},
+{
+"status": "ok",
+"match": [
+"merlem6"
+],
+"steps": 3,
+"goal": "|- ( ph -> ( ( ( ps -> ph ) -> ch ) -> ( th -> ch ) ) )",
+"hyps": [],
+"tree": "(ax-mp merlem4 merlem3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( E. x ph <-> ( E. x ps /\\ ch ) )",
+"hyps": [
+"|- ( ph <-> ( ps /\\ ch ) )"
+],
+"tree": "(bitri (exbii #0) 19.41v)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> F. ) -> ( ps -> -. ph ) )",
+"hyps": [],
+"tree": "(ja ax-1 falim)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ( ph -> ps ) -> ( ch -> ps ) ) )",
+"hyps": [],
+"tree": "(tbwsyl tbw-ax2 tbw-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ch -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1lem12) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ch -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1lem11) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( ph -> ( ( ps -> ch ) -> ( th -> ch ) ) )",
+"hyps": [
+"|- ( ( ps -> ta ) -> ( ( ps -> ch ) -> ( th -> ch ) ) )"
+],
+"tree": "(ax-mp impsingle (ax-mp (ax-mp #0 impsingle) impsingle))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph <-> T. )",
+"hyps": [
+"|- ( ph <-> -. ps )",
+"|- ( ps <-> F. )"
+],
+"tree": "(bitri (xchbinx #0 #1) notfal)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ( ph -> ( F. -> ps ) ) -> ch ) -> ( th -> ch ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp merco1 merco1) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -\\/ ps ) <-> ch )",
+"hyps": [
+"|- ( ( ph \\/ ps ) <-> th )",
+"|- ( ch <-> -. th )"
+],
+"tree": "(bitr4i (xchbinx df-nor #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( ph -> th ) ) )",
+"hyps": [
+"|- ( ch -> ( ps -> th ) )"
+],
+"tree": "(ax-mp (ax-mp #0 imim1) (ax-mp imim1 imim1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ( ph -> ps ) -> ( ch -> ps ) ) -> ( ps -> th ) ) -> ( ta -> ( ps -> th ) ) )",
+"hyps": [],
+"tree": "(ax-mp merco1 merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ( ph -> ( ps -> ch ) ) -> ( ( th -> ps ) -> ( ph -> ( th -> ch ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1))"
+},
+{
+"status": "ok",
+"match": [
+"impsingle-step25"
+],
+"steps": 7,
+"goal": "|- ( ( ph -> ps ) -> ( ( ( ph -> ch ) -> ps ) -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp impsingle-step22 impsingle-step20) impsingle-step8) impsingle-step15)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 19,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( ph -> th ) ) )",
+"hyps": [
+"|- ( ( ( ( ta -> et ) -> ze ) -> ( ( si -> et ) -> ze ) ) -> ( ps -> th ) )",
+"|- ( ch -> ( ta -> si ) )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp (ax-mp #0 (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp #1 imim1)) (ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 20,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( ph -> th ) ) )",
+"hyps": [
+"|- ( ( ( ( ta -> et ) -> ze ) -> ( ( ch -> et ) -> ze ) ) -> ( ps -> th ) )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp (ax-mp #0 (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp ax-1 imim1)) (ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 23,
+"goal": "|- ( ( ph -> ( ps -> ch ) ) -> ( ps -> ( ph -> ch ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp (ax-mp (ja simplim id) (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp ax-1 imim1)) (ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -/\\ ps ) <-> ( ch -> th ) )",
+"hyps": [
+"|- ( ( ph /\\ ps ) <-> ( ch /\\ -. th ) )"
+],
+"tree": "(3bitr4i (notbii #0) df-nan iman)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( -. ch \\/ ps )",
+"|- ( -. ph \\/ ch )"
+],
+"tree": "(anmp (rbsyl #0 #1) (rblem7 rb-imdf))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> ( th -> ta ) ) ) -> ( et -> ( ( ph -> ta ) -> ( ch -> ( th -> ta ) ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp mercolem5 mercolem4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( ps -> ch ) )",
+"hyps": [],
+"tree": "(ax-mp re1tbw2 re1tbw1)"
+},
+{
+"status": "ok",
+"match": [
+"bi2.04"
+],
+"steps": 3,
+"goal": "|- ( ( ph -> ( ps -> ch ) ) <-> ( ps -> ( ph -> ch ) ) )",
+"hyps": [],
+"tree": "(impbii pm2.04 pm2.04)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ( ch -> ( ( th -> ta ) -> ( ( ( et -> th ) -> ( ta -> ze ) ) -> ( th -> ze ) ) ) ) -> ( ( si -> ph ) -> ( ( ( rh -> mu ) -> ( ( ( la -> rh ) -> ( mu -> ka ) ) -> ( rh -> ka ) ) ) -> ps ) ) )"
+],
+"tree": "(mp2b minimp #0 (mp2 minimp minimp minimp))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( hadd ( ps , ch , th ) <-> ta )",
+"|- ( ph <-> ( hadd ( th , ps , ch ) <-> ta ) )"
+],
+"tree": "(mpbir (bitri hadrot #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ch",
+"|- ( ph -> ( ch -> ( ph -> ps ) ) )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 mercolem6))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph -> ps ) -> ph ) -> ph )",
+"hyps": [
+"|- ch"
+],
+"tree": "(ax-mp #0 (ax-mp mercolem2 mercolem6))"
+},
+{
+"status": "ok",
+"match": [
+"peirce",
+"re1tbw3"
+],
+"steps": 5,
+"goal": "|- ( ( ( ph -> ps ) -> ph ) -> ph )",
+"hyps": [],
+"tree": "(ax-mp mercolem2 (ax-mp mercolem2 mercolem6))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ( ( ( ( ( ( ch -> th ) -> ( -. ta -> -. et ) ) -> ta ) -> ze ) -> ( ( ze -> ch ) -> ( et -> ch ) ) ) -> ph ) )"
+],
+"tree": "(ax-mp meredith (ax-mp #0 #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ch -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) tbw-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ch",
+"|- ( ch -> ( ph -> ( ph -> ps ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) merlem11)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) )",
+"hyps": [
+"|- ta",
+"|- ( ta -> ( ( ps -> et ) -> ( ( F. -> ze ) -> ph ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) merco2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ch ) -> th )",
+"|- ( ( ch -> th ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1lem4) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ch ) -> th )",
+"|- ( ( ch -> th ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp re1tbw2 re1tbw1)) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 10,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ps ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp mercolem2 (ax-mp mercolem2 mercolem6)) (ax-mp re1tbw2 re1tbw1)) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps \\/ ch \\/ th ) )",
+"hyps": [
+"|- ( ta <-> ( ( ps \\/ ch ) \\/ th ) )",
+"|- ( ph <-> ta )"
+],
+"tree": "(3bitr4i #0 #1 df-3or)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> -. A. x ps )",
+"hyps": [
+"|- ( ph <-> -. A. x ch )",
+"|- ( ps <-> ch )"
+],
+"tree": "(xchbinxr #0 (albii #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> -. ps )",
+"hyps": [
+"|- ( -. ph <-> ps )"
+],
+"tree": "(xchbinx notnotb #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ -. ps ) <-> -. ch )",
+"hyps": [
+"|- ( ( ph -> ps ) <-> ch )"
+],
+"tree": "(xchbinx annim #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> E. x ( ps -> ch ) )",
+"hyps": [
+"|- ( ph -> ( A. x ps -> E. x ch ) )"
+],
+"tree": "(sylibr #0 19.35)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ps <-> ( ph \\/ ch ) )"
+],
+"tree": "(sylibr orc #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( -. ps /\\ -. ch ) )",
+"hyps": [
+"|- ( ph -> -. ( ps \\/ ch ) )"
+],
+"tree": "(sylib #0 ioran)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ( ps /\\ ch ) <-> ph )"
+],
+"tree": "(sylbir #0 simpl)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ph <-> ( ch \\/ th ) )",
+"|- ( ch -> ps )",
+"|- ( th -> ps )"
+],
+"tree": "(sylbi #0 (jaoi #1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- ( ph <-> ( ps -> ( th /\\ ch ) ) )"
+],
+"tree": "(sylbi #0 (imim2i simpr))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> -. ( ps \\/ ch ) )",
+"hyps": [
+"|- ( ph -> -. ps )",
+"|- ( ph -> -. ch )"
+],
+"tree": "(sylanbrc #0 #1 ioran)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) )",
+"hyps": [
+"|- ( ch -> ( th -> ph ) )"
+],
+"tree": "(syl9r #0 id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- ( ph -> ( ps -> E. x ch ) )"
+],
+"tree": "(syl6 #0 ax5e)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ( ps -> ch ) -> th ) )",
+"hyps": [
+"|- ( ( ph -> ch ) -> th )"
+],
+"tree": "(syl6 imim1 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( -. -. ps -> ch ) )",
+"hyps": [
+"|- ( ph -> ( ps -> ch ) )"
+],
+"tree": "(syl5 notnotr #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- ( ph -> ( A. x ps -> ch ) )"
+],
+"tree": "(syl5 ax-5 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ps ) -> ch )",
+"hyps": [
+"|- ( ( ph /\\ ps ) -> th )",
+"|- ( ( ph /\\ ps ) -> ta )",
+"|- ( ( ( th /\\ ta ) /\\ ps ) -> ch )"
+],
+"tree": "(syl21anc #0 #1 simpr #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> E. x ps )",
+"hyps": [
+"|- ( ph -> E. x ch )",
+"|- ( ch -> ps )"
+],
+"tree": "(syl #0 (eximi #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> A. x ( ps -> ch ) )",
+"hyps": [
+"|- ( ph -> ( E. x ps -> A. x ch ) )"
+],
+"tree": "(syl #0 19.38)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ( if- ( ph , ch , th ) <-> ch ) -> ps )"
+],
+"tree": "(syl ifptru #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( E. x ph -> ps )",
+"hyps": [
+"|- ( ph -> ch )",
+"|- ( E. x ch -> ps )"
+],
+"tree": "(syl (eximi #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph \\/ ( ps \\/ ch ) )",
+"hyps": [
+"|- ( -. th \\/ ps )",
+"|- ( -. ta \\/ ch )",
+"|- ( ph \\/ ( th \\/ ta ) )"
+],
+"tree": "(rbsyl (rblem1 #0 #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( ch \\/ -. -. ps ) )",
+"hyps": [
+"|- ( -. ph \\/ ch )"
+],
+"tree": "(rblem1 #0 (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ps ) -> ch )",
+"hyps": [
+"|- ( ( th /\\ ( ph /\\ ps ) ) -> ch )",
+"|- ( ( -. th /\\ ps ) -> ch )"
+],
+"tree": "(pm2.61ian #0 (adantrl #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> F. ) -> -. ph )",
+"hyps": [],
+"tree": "(pm2.43i (ja ax-1 falim))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph \\/ ps )",
+"hyps": [
+"|- ( -. ph <-> ps )"
+],
+"tree": "(orri (biimpi #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph \\/ ps ) <-> ( ph \\/ ch ) )",
+"hyps": [
+"|- ( ps <-> th )",
+"|- ( th <-> ch )"
+],
+"tree": "(orbi2i (bitri #0 #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ( ph \\/ ps ) -> ( ch \\/ -. ps ) )",
+"hyps": [],
+"tree": "(olcd pm2.46)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph <-> ps ) -> ( -. ph <-> -. ps ) )",
+"hyps": [],
+"tree": "(notbid id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ch -/\\ ph ) -/\\ ( ch -/\\ ph ) ) )",
+"hyps": [
+"|- ( ch -/\\ ( ps -/\\ th ) )"
+],
+"tree": "(nic-mp #0 nic-ax)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -/\\ ps )",
+"hyps": [
+"|- ( ps -/\\ ph )"
+],
+"tree": "(nic-mp #0 lukshefth2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -/\\ ( ps -/\\ ch ) )",
+"hyps": [
+"|- ( ( ch -/\\ ps ) -/\\ ( ( ph -/\\ ph ) -/\\ th ) )"
+],
+"tree": "(nic-isw2 (nic-iimp1 #0 nic-id))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -/\\ ps )",
+"hyps": [
+"|- ( ph -/\\ ch )",
+"|- ( ps -/\\ ( ch -/\\ th ) )"
+],
+"tree": "(nic-isw1 (nic-mp #0 (nic-imp #1)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ( ps -/\\ ps ) ) ) -/\\ ( ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) -/\\ ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) ) )",
+"hyps": [],
+"tree": "(nic-imp nic-ax)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -/\\ ( ( ps -/\\ ch ) -/\\ ( ps -/\\ ch ) ) )",
+"hyps": [
+"|- ( ph -/\\ ( ( ch -/\\ th ) -/\\ ( ch -/\\ th ) ) )",
+"|- ( ps -/\\ ( th -/\\ ta ) )"
+],
+"tree": "(nic-ich #0 (nic-imp #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -/\\ ( ch -/\\ ch ) )",
+"hyps": [
+"|- ( ( ph -/\\ ( ps -/\\ ps ) ) -/\\ ( ch -/\\ ch ) )"
+],
+"tree": "(nic-ich (nic-bi2 nic-dfim) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> F/ x ps )",
+"hyps": [
+"|- ( ps <-> ( ch /\\ th ) )",
+"|- ( ph -> F/ x ch )",
+"|- ( ph -> F/ x th )"
+],
+"tree": "(nfxfrd #0 (nfand #1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( F/ x ph -> ( E. x ph -> A. x ph ) )",
+"hyps": [],
+"tree": "(nfrd id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ph -> ( E. x x = y -> ps ) )"
+],
+"tree": "(mpi ax6ev #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -/\\ ( ps -/\\ ch ) )",
+"hyps": [
+"|- ( ph -> ( ps /\\ ch ) )"
+],
+"tree": "(mpbir #0 nannan)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ph -/\\ ph ) -/\\ ( ps -/\\ ps ) ) )",
+"hyps": [
+"|- ( ph <-> ps )"
+],
+"tree": "(mpbi #0 nanbi)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- -. ( ph /\\ ps )",
+"hyps": [
+"|- ( ph -> -. ps )"
+],
+"tree": "(mpbi #0 imnan)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ( ch -> th ) -> ta )",
+"|- ( ps -> ( ( th -> ta ) -> ph ) )"
+],
+"tree": "(mp2 #0 (ax-mp #1 minimp-syllsimp) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ps -> ch ) -> ( th -> ch ) ) )",
+"hyps": [
+"|- ( ph -> ( th -> ps ) )"
+],
+"tree": "(luklem1 #0 luk-1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ps \\/ ch ) -> ch ) )",
+"hyps": [
+"|- ( ph -> ( ps -> ch ) )"
+],
+"tree": "(jaod #0 idd)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ps \\/ ch ) -> ps ) )",
+"hyps": [
+"|- ( ph -> ( ch -> ps ) )"
+],
+"tree": "(jaod idd #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ps -> ch ) -> ch ) )",
+"hyps": [
+"|- ( ph -> ( -. ps -> ch ) )"
+],
+"tree": "(jad #0 idd)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ch )",
+"hyps": [
+"|- ( th <-> -. ph )",
+"|- ( th -> ch )",
+"|- ( ps -> ch )"
+],
+"tree": "(ja (sylbir #0 #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps <-> ch ) )",
+"hyps": [
+"|- ( ph -> ( ps <-> ch ) )",
+"|- ( ps -> ( ch -> ph ) )",
+"|- ( -. ps -> ( -. ch -> ph ) )"
+],
+"tree": "(impbii #0 (bija #1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) <-> ps )",
+"hyps": [
+"|- ( ( ph -> ps ) -> ps )"
+],
+"tree": "(impbii #0 ax-1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( -. ph <-> ( ph -> F. ) )",
+"hyps": [
+"|- ( -. ph -> ( ph -> F. ) )"
+],
+"tree": "(impbii #0 (pm2.43i (ja ax-1 falim)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( A. x ( ph -> ps ) <-> ch )",
+"hyps": [
+"|- ( A. x ( ph -> ps ) -> ch )",
+"|- ( ch -> ( E. x ph -> A. x ps ) )"
+],
+"tree": "(impbii #0 (syl #1 19.38))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ( ch \\/ ps ) ) )",
+"hyps": [
+"|- ( ph -> ( ( ch \\/ ps ) -> ps ) )"
+],
+"tree": "(impbid2 olc #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( E. x ps -> A. x ch ) <-> A. x ( ps -> ch ) ) )",
+"hyps": [
+"|- ( ph -> ( A. x ( ps -> ch ) -> ( E. x ps -> A. x ch ) ) )"
+],
+"tree": "(impbid2 19.38 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ps \\/ ch ) <-> ps ) )",
+"hyps": [
+"|- ( ph -> ( ( ps \\/ ch ) -> ps ) )"
+],
+"tree": "(impbid1 #0 orc)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ( ch \\/ th ) ) )",
+"hyps": [
+"|- ( ph -> ( ps -> ( ch \\/ th ) ) )",
+"|- ( ph -> ( ch -> ps ) )",
+"|- ( ph -> ( th -> ps ) )"
+],
+"tree": "(impbid #0 (jaod #1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ch ) )",
+"hyps": [
+"|- ( ph -> ( ps -> ch ) )",
+"|- ( ch -> ( ph -> ps ) )"
+],
+"tree": "(impbid #0 (com12 #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ( ch -> -. ps ) -> ( ch -> -. ph ) ) )",
+"hyps": [],
+"tree": "(imim2d con3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( -. ph -> th ) )",
+"hyps": [
+"|- ( ch -> th )"
+],
+"tree": "(imim12i pm2.21 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ph -> ps ) ) -> ( ph /\\ ps ) )",
+"hyps": [],
+"tree": "(imdistani pm2.27)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ph ) <-> T. )",
+"hyps": [],
+"tree": "(bitru id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph <-> ph ) <-> T. )",
+"hyps": [],
+"tree": "(bitru biid)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ( ch <-> th ) ) )",
+"hyps": [
+"|- ( ps <-> ( ta <-> et ) )",
+"|- ( ph -> ( ta <-> ch ) )",
+"|- ( ph -> ( et <-> th ) )"
+],
+"tree": "(bitrid #0 (bibi12d #1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps \\/ ch ) )",
+"hyps": [
+"|- ( ph <-> ( th \\/ ch ) )",
+"|- ( th <-> ps )"
+],
+"tree": "(bitri #0 (orbi1i #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( -. ps -> ch ) )",
+"hyps": [
+"|- ( ph <-> ( ps \\/ ch ) )"
+],
+"tree": "(bitri #0 df-or)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps -> -. ch ) )",
+"hyps": [
+"|- ( ph <-> ( ch -> -. ps ) )"
+],
+"tree": "(bitri #0 con2b)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ps )",
+"hyps": [
+"|- ( ph <-> ch )",
+"|- ( ch <-> th )",
+"|- ( th <-> ps )"
+],
+"tree": "(bitri #0 (bitri #1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps <-> ch ) )",
+"hyps": [
+"|- ( ph <-> ( th <-> ch ) )",
+"|- ( th <-> ps )"
+],
+"tree": "(bitri #0 (bibi1i #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps <-> ( ch <-> th ) ) )",
+"hyps": [
+"|- ( ph <-> ( ( ps <-> ch ) <-> th ) )"
+],
+"tree": "(bitri #0 biass)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ ( ch /\\ th ) ) )",
+"hyps": [
+"|- ( ph <-> ( ( ps /\\ ch ) /\\ th ) )"
+],
+"tree": "(bitri #0 anass)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ ( ch /\\ th ) ) )",
+"hyps": [
+"|- ( ph <-> ( ps /\\ ch /\\ th ) )"
+],
+"tree": "(bitri #0 3anass)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ E. x ch ) )",
+"hyps": [
+"|- ( ph <-> E. x ( ps /\\ ch ) )"
+],
+"tree": "(bitri #0 19.42v)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph \\/_ ps ) <-> ch )",
+"hyps": [
+"|- ( ( ps \\/_ ph ) <-> ch )"
+],
+"tree": "(bitri xorcom #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( if- ( ph , ps , ch ) <-> th )",
+"hyps": [
+"|- ( ( ( ph /\\ ps ) \\/ ( -. ph /\\ ch ) ) <-> th )"
+],
+"tree": "(bitri df-ifp #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ( ph /\\ ps ) /\\ ch ) <-> th )",
+"hyps": [
+"|- ( ( ph /\\ ( ps /\\ ch ) ) <-> th )"
+],
+"tree": "(bitri anass #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ps /\\ ch ) <-> th )",
+"hyps": [
+"|- ( ( ph /\\ ( ps /\\ ch ) ) <-> th )"
+],
+"tree": "(bitri 3anass #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( E. x ( ph -> ps ) <-> ch )",
+"hyps": [
+"|- ( ( A. x ph -> E. x ps ) <-> ch )"
+],
+"tree": "(bitri 19.35 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps -> -. ch ) )",
+"hyps": [
+"|- ( ph <-> -. ( ps /\\ ch ) )"
+],
+"tree": "(bitr4i #0 imnan)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps \\/ ch ) )",
+"hyps": [
+"|- ( ph <-> ( -. ps -> ch ) )"
+],
+"tree": "(bitr4i #0 df-or)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> if- ( ps , ch , th ) )",
+"hyps": [
+"|- ( ph <-> ( ( ps /\\ ch ) \\/ ( -. ps /\\ th ) ) )"
+],
+"tree": "(bitr4i #0 df-ifp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ( ps \\/ ch ) \\/ ( th \\/ ta ) ) )",
+"hyps": [
+"|- ( ( ( ps \\/ th ) \\/ ( ch \\/ ta ) ) <-> ph )"
+],
+"tree": "(bitr3i #0 or4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ( ps /\\ ch ) /\\ ( th /\\ ta ) ) )",
+"hyps": [
+"|- ( ( ( ps /\\ th ) /\\ ( ch /\\ ta ) ) <-> ph )"
+],
+"tree": "(bitr3i #0 an4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ph ) <-> ps )",
+"hyps": [
+"|- ( -. ph <-> ps )"
+],
+"tree": "(bitr3i nannot #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ( ph /\\ ps ) <-> ch )",
+"hyps": [
+"|- ( ( ph -> -. ps ) <-> ch )"
+],
+"tree": "(bitr3i imnan #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> A. x ps )",
+"hyps": [
+"|- ( ps <-> ch )",
+"|- ( A. x ch <-> ph )"
+],
+"tree": "(bitr2i (albii #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> -. ch ) )",
+"hyps": [
+"|- ( ph -> ( -. th <-> ch ) )",
+"|- ( ph -> ( th <-> ps ) )"
+],
+"tree": "(bitr2d (con1bid #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> -. ps )",
+"hyps": [
+"|- ( -. ph <-> ps )"
+],
+"tree": "(bicomi (con1bii #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ps /\\ ph ) <-> ps ) )",
+"hyps": [],
+"tree": "(bicomd iba)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ph -> ( ( ph \\/ ps ) <-> ps ) )",
+"hyps": [],
+"tree": "(bicomd biorf)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ( ph <-> ps ) <-> ch ) <-> ( -. ( ph \\/_ ps ) <-> ch ) )",
+"hyps": [],
+"tree": "(bibi1i xnor)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ( ph <-> ps ) <-> ch ) <-> ( ( ps <-> ph ) <-> ch ) )",
+"hyps": [],
+"tree": "(bibi1i bicom)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph <-> ( ps \\/ ch ) ) <-> ( th <-> ( ch \\/ ps ) ) )",
+"hyps": [
+"|- ( ph <-> th )"
+],
+"tree": "(bibi12i #0 orcom)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ( -. ps \\/ ch ) /\\ th ) )",
+"hyps": [
+"|- ( ph <-> ( ( ps -> ch ) /\\ th ) )"
+],
+"tree": "(bianbi #0 imor)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- ( ps -> ( ph -> ch ) )"
+],
+"tree": "(ax-mp #0 tbwlem1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ( ch -> ch ) -> ps )"
+],
+"tree": "(ax-mp #0 merlem2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- ( ps -> ( ph -> ( ps -> ch ) ) )"
+],
+"tree": "(ax-mp #0 mercolem6)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ( ps -> ch ) -> ( ph -> F. ) )"
+],
+"tree": "(ax-mp #0 merco1lem3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ps"
+],
+"tree": "(ax-mp #0 ax-1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ( ch /\\ ph ) )"
+],
+"tree": "(ax-mp #0 (simpld (ancomd #1)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ( ch -> ps ) ) -> ph )"
+],
+"tree": "(ax-mp retbwax2 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ( ( ps -> ch ) -> ( -. th -> -. ta ) ) -> th ) -> et ) -> ( ( et -> ps ) -> ( ta -> ps ) ) ) -> ph )"
+],
+"tree": "(ax-mp meredith #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ( ps -> ch ) -> ch ) -> th ) -> ( ps -> th ) ) -> ph )"
+],
+"tree": "(ax-mp merco1lem14 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( -. ( ( ( ps <-> ch ) -> -. ( ( ps -> ch ) -> -. ( ch -> ps ) ) ) -> -. ( -. ( ( ps -> ch ) -> -. ( ch -> ps ) ) -> ( ps <-> ch ) ) ) -> ph )"
+],
+"tree": "(ax-mp df-bi #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( -. ch \\/ ( -. ps \\/ ph ) )"
+],
+"tree": "(anmp #0 (anmp #1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ph \\/ ps )",
+"hyps": [
+"|- ( ch \\/ ps )",
+"|- ( -. ch \\/ ph )"
+],
+"tree": "(anmp #0 (rblem1 #1 (rbsyl rb-ax4 rb-ax3)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps -> ch ) ) <-> ( ph /\\ ( -. ch -> -. ps ) ) )",
+"hyps": [],
+"tree": "(anbi2i con34b)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph /\\ ( ps -/\\ ch ) ) <-> ( th /\\ -. ta ) )",
+"hyps": [
+"|- ( ph <-> th )",
+"|- ( ( ps /\\ ch ) <-> ta )"
+],
+"tree": "(anbi12i #0 (xchbinx df-nan #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ( ph \\/ ( ps /\\ ch ) ) /\\ th ) <-> ( ( ( ph \\/ ps ) /\\ ( ph \\/ ch ) ) /\\ ta ) )",
+"hyps": [
+"|- ( th <-> ta )"
+],
+"tree": "(anbi12i ordi #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( A. x ph -> ( E. x ps -> E. x ( ps /\\ ph ) ) )",
+"hyps": [],
+"tree": "(aleximi pm3.21)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( A. x ph -> ( E. x ps -> E. x ( ph /\\ ps ) ) )",
+"hyps": [],
+"tree": "(aleximi pm3.2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( A. x ph -> ( E. x ( ph -> ps ) -> E. x ps ) )",
+"hyps": [],
+"tree": "(aleximi pm2.27)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ( ps -> ch ) -> ( ps -> th ) ) )",
+"hyps": [],
+"tree": "(a2d jarr)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ( ps /\\ ch ) -> ps ) )",
+"hyps": [],
+"tree": "(a1i simpl)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( ch \\/ ps ) )",
+"hyps": [
+"|- ( -. ph \\/ ch )"
+],
+"tree": "(rbsyl rb-ax2 (rbsyl (anmp #0 rb-ax1) rb-ax2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ( ( ( ph -> ps ) -> ph ) -> ph ) -> ch ) -> ch )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp merco1lem7 merco1) merco1lem9)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ( ph -> ps ) ) -> ( ph -> ps ) )",
+"hyps": [],
+"tree": "(tbwsyl tbw-ax1 tbw-ax3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 8,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ( ( th -> ta ) -> th ) -> th ) -> ( ( ( ( ps -> et ) -> ( ch -> F. ) ) -> ze ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp (ax-mp merco1lem7 merco1) merco1lem9)) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ( ph -> ps ) -> ( ch -> ps ) ) )",
+"hyps": [],
+"tree": "(ax-mp impsingle impsingle-step8)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph <-> F. )",
+"hyps": [
+"|- ( ph <-> -. ps )",
+"|- ( ps <-> T. )"
+],
+"tree": "(bitri (xchbinx #0 #1) nottru)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -/\\ ps )",
+"hyps": [
+"|- ( ch -/\\ ps )",
+"|- ( ph -/\\ ( ch -/\\ th ) )"
+],
+"tree": "(nic-mp (nic-isw1 #0) (nic-imp #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph <-> ( ps \\/_ ch ) )",
+"hyps": [
+"|- ( ph <-> -. th )",
+"|- ( th <-> ( ps <-> ch ) )"
+],
+"tree": "(bitr4i (xchbinx #0 #1) df-xor)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ( ps -/\\ ps ) ) ) -/\\ ( ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) -/\\ ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) ) )",
+"hyps": [],
+"tree": "(nic-mp lukshef-ax1 lukshef-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- ( ch -> ( ( ( ( th -> ta ) -> ( ( F. -> et ) -> ze ) ) -> ( ( ze -> th ) -> ( si -> ( rh -> th ) ) ) ) -> ( ( ( ( mu -> la ) -> ( ( F. -> ka ) -> ph ) ) -> ( ( ph -> mu ) -> ( ph -> ( ph -> mu ) ) ) ) -> ph ) ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp merco2 (ax-mp (ax-mp #0 #1) #2)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> si )",
+"|- ( si -> ( ( ( ( rh -> mu ) -> ( ( F. -> la ) -> ka ) ) -> ( ( ka -> rh ) -> ( ph -> ( ph -> rh ) ) ) ) -> ( ( ( ( ph -> ph ) -> ( ( F. -> ph ) -> ph ) ) -> ( ( ph -> ph ) -> ( ph -> ( ph -> ph ) ) ) ) -> ph ) ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp merco2 (ax-mp (ax-mp merco2 #0) #1)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph \\/_ ps ) <-> ( ch \\/_ th ) )",
+"hyps": [
+"|- ( ( ph <-> ps ) <-> ( ch <-> th ) )"
+],
+"tree": "(bitr4i (xchbinx df-xor #0) df-xor)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph \\/_ ps ) <-> F. )",
+"hyps": [
+"|- ( ( ph <-> ps ) <-> T. )"
+],
+"tree": "(bitri (xchbinx df-xor #0) nottru)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 9,
+"goal": "|- ( ( ph -> ps ) -> ( ( ( ph -> ch ) -> ph ) -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp merco1lem11 (ax-mp (ax-mp merco1lem7 merco1) merco1lem9)) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) )",
+"hyps": [
+"|- ta",
+"|- ( ta -> ( ( ph -> et ) -> ( ch -> ( th -> ps ) ) ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp (ax-mp #0 #1) (ax-mp mercolem5 mercolem4)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 10,
+"goal": "|- ( -. -. ph \\/ ps )",
+"hyps": [
+"|- ( ph \\/ ps )"
+],
+"tree": "(anmp #0 (rblem1 (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) (rbsyl rb-ax4 rb-ax3)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 13,
+"goal": "|- ( -. -. -. ph \\/ ph )",
+"hyps": [],
+"tree": "(anmp (rbsyl rb-ax4 rb-ax3) (rblem1 (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) (rbsyl rb-ax4 rb-ax3)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ( ( ph -> ps ) -> ( ( ( ps -> ch ) -> th ) -> ( ta -> th ) ) ) -> ( et -> ( ( ( ps -> ch ) -> th ) -> ( ta -> th ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp impsingle impsingle-step8) impsingle) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ( ph -> F. ) -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp merco1lem5 merco1lem3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ( ps -> ch ) ) -> ( ( ps -> ph ) -> ( th -> ( ps -> ch ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp mercolem8 mercolem6)"
+},
+{
+"status": "ok",
+"match": [
+"imim2"
+],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ( ch -> ph ) -> ( ch -> ps ) ) )",
+"hyps": [],
+"tree": "(ax-mp tbw-ax1 tbwlem1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -/\\ ps ) <-> ( ph -> -. ps ) )",
+"hyps": [],
+"tree": "(bitr4i df-nan imnan)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ps <-> ( ch \\/ th ) ) )",
+"hyps": [
+"|- ( ( ps /\\ ph ) -> ( ch \\/ th ) )",
+"|- ( ph -> ( ch -> ps ) )",
+"|- ( ph -> ( th -> ps ) )"
+],
+"tree": "(impbid (expcom #0) (jaod #1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( -. ph -> ( ( ps \\/ ph ) <-> ps ) )",
+"hyps": [],
+"tree": "(impbid1 orel2 orc)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( -. ph <-> ( ph -> F. ) )",
+"hyps": [],
+"tree": "(impbii pm2.21 (pm2.43i (ja ax-1 falim)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ph -/\\ ph ) -/\\ ( ps -/\\ ps ) ) )",
+"hyps": [
+"|- ( ps <-> ph )"
+],
+"tree": "(mpbi (bicomi #0) nanbi)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ch -/\\ th ) -/\\ ( ch -/\\ th ) ) )",
+"hyps": [
+"|- ( th -/\\ ( ps -/\\ ta ) )",
+"|- ( ch -/\\ ( ph -/\\ et ) )"
+],
+"tree": "(nic-ich (nic-imp #0) (nic-imp #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph /\\ ps /\\ ch ) <-> ( th /\\ ta /\\ et ) )",
+"hyps": [
+"|- ( ( ( ph /\\ ps ) /\\ ch ) <-> ( ( th /\\ ta ) /\\ et ) )"
+],
+"tree": "(3bitr4i #0 df-3an df-3an)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph <-> ( ps /\\ ch /\\ th ) )",
+"hyps": [
+"|- ( ta <-> ( et /\\ th ) )",
+"|- ( et <-> ( ps /\\ ch ) )",
+"|- ( ph <-> ta )"
+],
+"tree": "(3bitr4i (bianbi #0 #1) #2 df-3an)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph <-> ( ps /\\ ch /\\ th ) )",
+"hyps": [
+"|- ( ta <-> ( ps /\\ ch ) )",
+"|- ( ph <-> ( ta /\\ th ) )"
+],
+"tree": "(3bitr4i (anbi1i #0) #1 df-3an)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph /\\ ps ) -> ch )",
+"hyps": [
+"|- ( ( th /\\ ph ) -> ch )",
+"|- ( ( -. th /\\ ps ) -> ch )"
+],
+"tree": "(pm2.61ian (sylan2 simpl #0) (adantrl #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( E. x ph /\\ A. x ps ) -> E. x ch )",
+"hyps": [
+"|- ( ( ph /\\ ps ) -> ch )"
+],
+"tree": "(syl 19.29r (eximi #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph /\\ ps ) -> ch )",
+"hyps": [
+"|- ( ( ph /\\ ps ) -> th )",
+"|- ( ( ( ph /\\ th ) /\\ ps ) -> ch )"
+],
+"tree": "(syl21anc simpl #0 simpr #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ch ) ) -> ( ph -> ch ) )",
+"hyps": [],
+"tree": "(sylbi nannan (imim2i simpr))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( -. ( ph -/\\ ps ) -> ph )",
+"hyps": [],
+"tree": "(sylbir nanan simpl)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( E. x ph <-> -. A. x ps )",
+"hyps": [
+"|- ( ps <-> -. ph )"
+],
+"tree": "(xchbinxr df-ex (albii #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ps )",
+"hyps": [
+"|- ph"
+],
+"tree": "(ax-mp (ax-mp #0 merlem4) merlem11)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ( ( -. th -> ( th -> F. ) ) -> ( ( ( th -> F. ) -> -. th ) -> F. ) ) -> F. ) -> ( ch -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp tbw-negdf #0) tbw-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ( ( ps -> ch ) -> ( -. th -> -. ta ) ) -> th ) -> et ) -> ( ( et -> ps ) -> ( ta -> ps ) ) ) -> ( ( ( ( ( ( ze -> si ) -> ( -. rh -> -. mu ) ) -> rh ) -> la ) -> ( ( la -> ze ) -> ( mu -> ze ) ) ) -> ph ) )"
+],
+"tree": "(ax-mp meredith (ax-mp meredith #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ( ph -> ps ) -> ( ch -> ps ) ) )",
+"hyps": [],
+"tree": "(ax-mp merco1 merco1lem4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ( ( ( ( ch -> th ) -> ( ta -> F. ) ) -> et ) -> F. ) ) -> ( ( ph -> ch ) -> ( ta -> ch ) ) )",
+"hyps": [],
+"tree": "(ax-mp merco1 merco1lem2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( hadd ( ph , ps , ch ) <-> th ) <-> ta )",
+"hyps": [
+"|- ( hadd ( ps , ch , ph ) <-> ( th <-> ta ) )"
+],
+"tree": "(mpbir (bitri hadrot #0) biass)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ch -> ( ps -> th ) ) )",
+"hyps": [],
+"tree": "(mp2b minimp minimp (mp2 minimp minimp minimp))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- ( -. ph \\/ ( -. ps \\/ ch ) )"
+],
+"tree": "(anmp (rbsyl (rblem7 rb-imdf) #0) (rblem7 rb-imdf))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ch ) ) <-> ( ph -> ( ps /\\ ch ) ) )",
+"hyps": [],
+"tree": "(3bitr4i (notbii (anbi2i df-nan)) df-nan iman)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -\\/ ps ) <-> F. )",
+"hyps": [
+"|- ( ( ph \\/ ps ) <-> T. )"
+],
+"tree": "(bitr4i (xchbinx df-nor #0) df-fal)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 13,
+"goal": "|- ( ph -> ( ( ( ps -> ch ) -> ( th -> ta ) ) -> ( ( ( ch -> et ) -> ta ) -> ( th -> ta ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp (ax-mp impsingle impsingle-step8) impsingle) impsingle) impsingle) impsingle))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 8,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( -. -. ps \\/ ch ) )",
+"hyps": [
+"|- ( -. ph \\/ ch )"
+],
+"tree": "(rbsyl rb-ax2 (rblem1 #0 (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2)))"
+},
+{
+"status": "ok",
+"match": [
+"merco1lem13"
+],
+"steps": 7,
+"goal": "|- ( ( ( ( ph -> ps ) -> ( ch -> ps ) ) -> th ) -> ( ph -> th ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp merco1 merco1lem4) merco1lem12) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 8,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ph -> th ) -> ( ( ph -> ps ) -> ( ch -> ps ) ) )"
+],
+"tree": "(ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp #0 impsingle) impsingle)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ( ( th -> ta ) -> et ) -> ( ( et -> th ) -> ( ze -> th ) ) ) -> ( ( ps -> si ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp impsingle #0) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ( ps -> ch ) ) -> ( th -> ( ta -> ( ps -> ch ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp mercolem2 merco2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- ( ph -> ( th -> ch ) )",
+"|- ( ps -> th )"
+],
+"tree": "(luklem1 #0 (ax-mp #1 luk-1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( ph -> th ) ) )",
+"hyps": [
+"|- ( ch -> ( ps -> th ) )"
+],
+"tree": "(luklem1 luk-1 (ax-mp #0 luk-1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( -. ph -> -. ps ) -> ( ps -> ph ) )",
+"hyps": [],
+"tree": "(luklem1 luklem2 luklem4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph /\\ ps ) \\/ ( ch /\\ th ) ) <-> ( ( ps /\\ ph ) \\/ ( th /\\ ch ) ) )",
+"hyps": [],
+"tree": "(orbi12i ancom ancom)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( -. ph \\/ ps )",
+"hyps": [
+"|- ( ph -> ps )"
+],
+"tree": "(orri (con1i (con3i #0)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( A. x ph <-> -. E. x ps )",
+"hyps": [
+"|- ( ph <-> -. ps )"
+],
+"tree": "(bitri (albii #0) alnex)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( A. x ph <-> ( E. x ps -> ch ) )",
+"hyps": [
+"|- ( ph <-> ( ps -> ch ) )"
+],
+"tree": "(bitri (albii #0) 19.23v)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ch",
+"|- ( ph -> ( ch -> ps ) )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 tbwlem1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ph -> ch ) )",
+"hyps": [
+"|- ( ps -> ch )"
+],
+"tree": "(ax-mp #0 (ax-mp tbw-ax1 tbwlem1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ph -> F. ) -> ( ph -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp tbw-ax4 (ax-mp tbw-ax1 tbwlem1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ( ch -> ( th -> ch ) ) -> ( ps -> ph ) )"
+],
+"tree": "(ax-mp #0 (ax-mp ax-1 #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ps -> ( ph -> ( ps -> ch ) ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) mercolem6)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- ( ph -> ( ps -> ( ph -> ( ps -> ch ) ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 mercolem6) mercolem6)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ph -> ( ps -> ( ph -> ( ps -> ch ) ) ) ) )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 #1) mercolem6) mercolem6)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ch",
+"|- ( ch -> ( -. ps -> -. ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) ax-3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 25,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ps -> ( ph -> ch ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) (ax-mp (ax-mp (ax-mp (ax-mp (ja simplim id) (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp ax-1 imim1)) (ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1))))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 28,
+"goal": "|- ( ph -> ( ( ps -> ch ) -> th ) )",
+"hyps": [
+"|- ( ( ( ch -> ta ) -> ( ps -> ta ) ) -> ( ph -> th ) )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp imim1 imim1)) (ax-mp (ax-mp (ax-mp (ax-mp (ja simplim id) (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp ax-1 imim1)) (ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1))))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ps -> ( ch -> th ) )",
+"|- ( ( ch -> ( ps -> th ) ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 tbwlem1) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ps -> ch )",
+"|- ( ( ps -> ( th -> ch ) ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1lem15) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps \\/ ch ) )",
+"hyps": [
+"|- ( ph <-> th )",
+"|- ( th <-> ( ch \\/ ps ) )"
+],
+"tree": "(3bitri #0 #1 orcom)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ ch ) )",
+"hyps": [
+"|- ( ph <-> th )",
+"|- ( th <-> ( ps /\\ ta ) )",
+"|- ( ta <-> ch )"
+],
+"tree": "(3bitri #0 #1 (anbi2i #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ps )",
+"hyps": [
+"|- ( ph <-> -. ch )",
+"|- ( ch <-> th )",
+"|- ( -. th <-> ps )"
+],
+"tree": "(3bitri #0 (notbii #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph <-> ps ) <-> ch )",
+"hyps": [
+"|- ( ( ( ph -> ps ) -> -. ( ps -> ph ) ) <-> th )",
+"|- ( -. th <-> ch )"
+],
+"tree": "(3bitri dfbi1 (notbii #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( E. x ph <-> ps )",
+"hyps": [
+"|- ( ph <-> ch )",
+"|- ( E. x ch <-> th )",
+"|- ( th <-> ps )"
+],
+"tree": "(3bitri (exbii #0) #1 #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> hadd ( ps , ch , th ) )",
+"hyps": [
+"|- ( ta <-> ( ( ps <-> ch ) <-> th ) )",
+"|- ( ph <-> ta )"
+],
+"tree": "(3bitr4i #0 #1 hadbi)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps \\/_ ch ) )",
+"hyps": [
+"|- ( th <-> -. ( ps <-> ch ) )",
+"|- ( ph <-> th )"
+],
+"tree": "(3bitr4i #0 #1 df-xor)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ ch ) )",
+"hyps": [
+"|- ( th <-> ( ch /\\ ps ) )",
+"|- ( ph <-> th )"
+],
+"tree": "(3bitr4i #0 #1 ancom)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ( ps /\\ ch ) /\\ th ) )",
+"hyps": [
+"|- ( ta <-> ( ps /\\ ( ch /\\ th ) ) )",
+"|- ( ph <-> ta )"
+],
+"tree": "(3bitr4i #0 #1 anass)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph /\\ ps ) /\\ ch ) <-> ( ( th /\\ ta ) /\\ et ) )",
+"hyps": [
+"|- ( ( ph /\\ ( ps /\\ ch ) ) <-> ( th /\\ ( ta /\\ et ) ) )"
+],
+"tree": "(3bitr4i #0 anass anass)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps \\/ ch \\/ th ) )",
+"hyps": [
+"|- ( ta <-> ( ps \\/ ( ch \\/ th ) ) )",
+"|- ( ph <-> ta )"
+],
+"tree": "(3bitr4i #0 #1 3orass)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph <-> ps ) <-> ch )",
+"hyps": [
+"|- ( ( ( ph -> ps ) /\\ ( ps -> ph ) ) <-> th )",
+"|- ( ch <-> th )"
+],
+"tree": "(3bitr4i #0 dfbi2 #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph <-> ps ) <-> ch )",
+"hyps": [
+"|- ( ch <-> ( ( ph -> ps ) /\\ ( -. ph -> -. ps ) ) )"
+],
+"tree": "(3bitr4i (anbi2i con34b) dfbi2 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( A. x ph <-> ps )",
+"hyps": [
+"|- ( A. x ch <-> th )",
+"|- ( ph <-> ch )",
+"|- ( ps <-> th )"
+],
+"tree": "(3bitr4i #0 (albii #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> F/ x ch ) )",
+"hyps": [
+"|- ( ph -> ( th <-> ( E. x ch -> A. x ch ) ) )",
+"|- ( ps <-> th )"
+],
+"tree": "(3bitr4g #0 #1 df-nf)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( F/ x ps <-> F/ y ch ) )",
+"hyps": [
+"|- ( ph -> ( ( E. x ps -> A. x ps ) <-> ( E. y ch -> A. y ch ) ) )"
+],
+"tree": "(3bitr4g #0 df-nf df-nf)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph -> ( F/ x ps <-> F/ y ch ) )",
+"hyps": [
+"|- ( ph -> ( E. x ps <-> E. y ch ) )",
+"|- ( ph -> ( A. x ps <-> A. y ch ) )"
+],
+"tree": "(3bitr4g (imbi12d #0 #1) df-nf df-nf)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ps )",
+"hyps": [
+"|- ( ch <-> th )",
+"|- ( ( ch /\\ ta ) <-> ph )",
+"|- ( ( th /\\ ta ) <-> ps )"
+],
+"tree": "(3bitr3i (anbi1i #0) #1 #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ps /\\ ch ) -> ( th /\\ ta /\\ ch ) )",
+"hyps": [
+"|- ( ph -> th )",
+"|- ( ps -> ta )"
+],
+"tree": "(3anim123i #0 #1 id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ps /\\ ch ) <-> ( th /\\ ta /\\ ch ) )",
+"hyps": [
+"|- ( ph <-> th )",
+"|- ( ps <-> ta )"
+],
+"tree": "(3anbi123i #0 #1 biid)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps -> ps ) )",
+"hyps": [
+"|- ph"
+],
+"tree": "(2th #0 id)"
+}
+],
+"repair_p": [
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- ( ch -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 23,
+"goal": "|- ( ( ph -> ( ps -> ch ) ) -> ( ps -> ( ph -> ch ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp (ax-mp (ja simplim id) (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp ax-1 imim1)) (ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 20,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( ph -> th ) ) )",
+"hyps": [
+"|- ( ( ( ( ta -> et ) -> ze ) -> ( ( ch -> et ) -> ze ) ) -> ( ps -> th ) )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp (ax-mp #0 (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp ax-1 imim1)) (ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 19,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( ph -> th ) ) )",
+"hyps": [
+"|- ( ( ( ( ta -> et ) -> ze ) -> ( ( si -> et ) -> ze ) ) -> ( ps -> th ) )",
+"|- ( ch -> ( ta -> si ) )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp (ax-mp #0 (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp #1 imim1)) (ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 13,
+"goal": "|- ( -. ( ph -> ps ) \\/ ( -. ph \\/ ps ) )",
+"hyps": [],
+"tree": "(anmp rb-imdf (anmp (anmp (anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) rblem3) rb-ax2) rblem5))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( -. ph \\/ ph )",
+"hyps": [],
+"tree": "(rbsyl rb-ax4 rb-ax3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 12,
+"goal": "|- ph",
+"hyps": [
+"|- -. ( -. ph \\/ ps )"
+],
+"tree": "(anmp #0 (anmp (anmp (anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) rblem3) rb-ax2) rblem5))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ( ( ( ps -> ta ) -> ( ch -> F. ) ) -> et ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 11,
+"goal": "|- ph",
+"hyps": [
+"|- -. ps",
+"|- ( -. ( ch \\/ -. ch ) \\/ ( ps \\/ -. -. ph ) )"
+],
+"tree": "(anmp #0 (anmp (anmp (anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) #1) rb-ax2) rblem5))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 8,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- ( ch -> ( ( ( ( th -> ta ) -> ( ( F. -> et ) -> ze ) ) -> ( ( ze -> th ) -> ( si -> ( rh -> th ) ) ) ) -> ( ( ( ( mu -> la ) -> ( ( F. -> ka ) -> ph ) ) -> ( ( ph -> mu ) -> ( ph -> ( ph -> mu ) ) ) ) -> ( ( ( ( ph -> ph ) -> ( ( F. -> ph ) -> ph ) ) -> ( ( ph -> ph ) -> ( ph -> ( ph -> ph ) ) ) ) -> ph ) ) ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp merco2 (ax-mp merco2 (ax-mp (ax-mp #0 #1) #2))))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( ch -> ( ps -> ph ) )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 28,
+"goal": "|- ( ph -> ( ( ps -> ch ) -> th ) )",
+"hyps": [
+"|- ( ( ( ch -> ta ) -> ( ps -> ta ) ) -> ( ph -> th ) )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp imim1 imim1)) (ax-mp (ax-mp (ax-mp (ax-mp (ja simplim id) (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp ax-1 imim1)) (ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1))))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 10,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> th ) -> ( ( ta -> ch ) -> th ) ) -> et )",
+"|- ( ( ( ps -> ta ) -> et ) -> ze )",
+"|- ( ze -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp (ax-mp #0 (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ( ph -> ps ) -> ( ch -> ps ) ) -> th ) -> ( ( ch -> ph ) -> th ) )",
+"hyps": [],
+"tree": "(ax-mp imim1 imim1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ph -> ps ) -> ch )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ( ( ps -> ta ) -> ( ph -> ta ) ) -> ch ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) (ax-mp imim1 imim1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 25,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ps -> ( ph -> ch ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) (ax-mp (ax-mp (ax-mp (ax-mp (ja simplim id) (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp ax-1 imim1)) (ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1))))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 9,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) )",
+"hyps": [
+"|- ta",
+"|- ( ta -> ( ( ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) ) -> et ) -> ( ( F. -> ze ) -> ( ( ps -> si ) -> ( ( F. -> rh ) -> ph ) ) ) ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp merco2 (ax-mp merco2 (ax-mp (ax-mp #0 #1) merco2))))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 12,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> th ) -> ( ( ta -> ch ) -> th ) ) -> et )",
+"|- ( ze -> ( ps -> ta ) )",
+"|- ( ( ze -> et ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp (ax-mp #0 (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp #1 imim1)) #2)"
+},
+{
+"status": "ok",
+"match": [
+"nfimd"
+],
+"steps": 8,
+"goal": "|- ( ph -> F/ x ( ps -> ch ) )",
+"hyps": [
+"|- ( ph -> F/ x ps )",
+"|- ( ph -> F/ x ch )"
+],
+"tree": "(nfd (syl56 (biimpi 19.35) (imim12d (nfrd #0) (nfrd #1)) 19.38))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 8,
+"goal": "|- ( ( ph -> ps ) -> ch )",
+"hyps": [
+"|- ( ( ( ( ph -> th ) -> ta ) -> ( ( ps -> th ) -> ta ) ) -> ch )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp imim1 imim1)) (ax-mp imim1 imim1))"
+},
+{
+"status": "ok",
+"match": [
+"orass"
+],
+"steps": 5,
+"goal": "|- ( ( ( ph \\/ ps ) \\/ ch ) <-> ( ph \\/ ( ps \\/ ch ) ) )",
+"hyps": [],
+"tree": "(3bitri orcom or12 (orbi2i orcom))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ph",
+"hyps": [
+"|- ( -. ( ps \\/ -. ps ) \\/ ph )"
+],
+"tree": "(anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph \\/ ps )",
+"hyps": [
+"|- ( ph \\/ ( ps \\/ ps ) )"
+],
+"tree": "(rbsyl rb-ax4 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 10,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) )",
+"hyps": [
+"|- ( ( ( ( F. -> ta ) -> ph ) -> et ) -> ( ( F. -> ze ) -> ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) ) ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp merco2 (ax-mp merco2 (ax-mp (ax-mp #0 merco2) merco2))))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 10,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ps ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp mercolem2 (ax-mp mercolem2 mercolem6)) (ax-mp re1tbw2 re1tbw1)) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( th -> ch ) )",
+"hyps": [
+"|- ( ( ps -> ta ) -> ch )"
+],
+"tree": "(ax-mp (ax-mp #0 impsingle) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- ( ch -> ( ( ( ( th -> ta ) -> ( ( F. -> et ) -> ze ) ) -> ( ( ze -> th ) -> ( si -> ( rh -> th ) ) ) ) -> ph ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp (ax-mp #0 #1) #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> ( ( ( ( si -> rh ) -> ( ( F. -> mu ) -> la ) ) -> ( ( la -> si ) -> ( ka -> ( ph -> si ) ) ) ) -> ph ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp merco2 #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ps \\/ ch )",
+"|- ( -. ( ch \\/ ps ) \\/ ph )"
+],
+"tree": "(anmp (anmp #0 rb-ax2) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ( ps -> ta ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ch -> ph )"
+],
+"tree": "(ax-mp #0 imim1)"
+},
+{
+"status": "ok",
+"match": [
+"dfifp3"
+],
+"steps": 5,
+"goal": "|- ( if- ( ph , ps , ch ) <-> ( ( ph -> ps ) /\\ ( ph \\/ ch ) ) )",
+"hyps": [],
+"tree": "(bitri dfifp2 (anbi2i (bicomi df-or)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( th -> ch ) )",
+"hyps": [
+"|- ( ( ( ( ps -> ta ) -> ( ph -> F. ) ) -> et ) -> ( ( ch -> ze ) -> ( th -> F. ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph <-> ( ps \\/ ( ch \\/ th ) ) )",
+"hyps": [
+"|- ( ph <-> ( th \\/ ( ps \\/ ch ) ) )"
+],
+"tree": "(3bitri #0 or12 (orbi2i orcom))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( ph -> F/ x ( ps -> ch ) )",
+"hyps": [
+"|- ( E. x ( ps -> ch ) -> ( A. x ps -> E. x ch ) )",
+"|- ( ph -> F/ x ps )",
+"|- ( ph -> F/ x ch )"
+],
+"tree": "(nfd (syl56 #0 (imim12d (nfrd #1) (nfrd #2)) 19.38))"
+},
+{
+"status": "ok",
+"match": [
+"peirce",
+"re1tbw3"
+],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ph ) -> ph )",
+"hyps": [],
+"tree": "(ja simplim id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ( ( ( ps -> ta ) -> ( -. et -> -. ch ) ) -> et ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) meredith)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( th -> F. ) ) -> ta ) -> et )",
+"|- ( ( ( et -> ps ) -> ( th -> ps ) ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ( ph -> ( ps -> ch ) ) -> ( ( th -> ps ) -> ( ph -> ( th -> ch ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1))"
+},
+{
+"status": "ok",
+"match": [
+"impsingle-step25"
+],
+"steps": 7,
+"goal": "|- ( ( ph -> ps ) -> ( ( ( ph -> ch ) -> ps ) -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp impsingle-step22 impsingle-step20) impsingle-step8) impsingle-step15)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ps -> th ) )",
+"hyps": [
+"|- ( ps -> ch )"
+],
+"tree": "(mp2 minimp #0 minimp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ( ( ( ch -> th ) -> ( ( F. -> ta ) -> et ) ) -> ( ( et -> ch ) -> ( ze -> ( si -> ch ) ) ) ) -> ( ps -> ph ) )"
+],
+"tree": "(ax-mp #0 (ax-mp merco2 #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 13,
+"goal": "|- ( -. -. -. ph \\/ ph )",
+"hyps": [],
+"tree": "(anmp (rbsyl rb-ax4 rb-ax3) (rblem1 (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) (rbsyl rb-ax4 rb-ax3)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 13,
+"goal": "|- ( ph -> ( ( ( ps -> ch ) -> ( th -> ta ) ) -> ( ( ( ch -> et ) -> ta ) -> ( th -> ta ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp (ax-mp impsingle impsingle-step8) impsingle) impsingle) impsingle) impsingle))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph <-> ( ps /\\ ( ch \\/ th ) ) )",
+"hyps": [
+"|- ( ph <-> ( ps /\\ ( -. ch -> th ) ) )"
+],
+"tree": "(bitri #0 (anbi2i (bicomi df-or)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph \\/ ps )",
+"hyps": [
+"|- ( ps \\/ ph )"
+],
+"tree": "(anmp #0 rb-ax2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ph",
+"hyps": [
+"|- -. ps",
+"|- ( ps \\/ -. -. ph )"
+],
+"tree": "(anmp #0 (anmp (anmp #1 rb-ax2) rblem5))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ph \\/ -. ph )",
+"hyps": [],
+"tree": "(anmp (rbsyl rb-ax4 rb-ax3) rb-ax2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ps )",
+"hyps": [
+"|- ( -. ph -> ps )"
+],
+"tree": "(ja #0 id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ( ( ph -> th ) -> ps ) -> ps ) -> ( ch -> ps ) )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 impsingle-step20) impsingle-step8) impsingle-step15)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( ph -> ( ( ps -> ch ) -> ( th -> ch ) ) )",
+"hyps": [
+"|- ( ( ps -> ta ) -> ( ( ps -> ch ) -> ( th -> ch ) ) )"
+],
+"tree": "(ax-mp impsingle (ax-mp (ax-mp #0 impsingle) impsingle))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( ph -> th ) ) )",
+"hyps": [
+"|- ( ch -> ( ps -> th ) )"
+],
+"tree": "(ax-mp (ax-mp #0 imim1) (ax-mp imim1 imim1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ( ch -> ( ( th -> ta ) -> ( ( ( et -> th ) -> ( ta -> ze ) ) -> ( th -> ze ) ) ) ) -> ( ( si -> ph ) -> ( ( ( rh -> mu ) -> ( ( ( la -> rh ) -> ( mu -> ka ) ) -> ( rh -> ka ) ) ) -> ps ) ) )"
+],
+"tree": "(mp2b minimp #0 (mp2 minimp minimp minimp))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 10,
+"goal": "|- ( -. -. ph \\/ ps )",
+"hyps": [
+"|- ( ph \\/ ps )"
+],
+"tree": "(anmp #0 (rblem1 (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) (rbsyl rb-ax4 rb-ax3)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ch \\/ th )",
+"|- ( -. ( th \\/ ch ) \\/ ( -. ps \\/ ph ) )"
+],
+"tree": "(anmp #0 (anmp (anmp #1 rb-ax2) #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph -> ps ) -> ( ( ( ch -> th ) -> ( ( ( ta -> ch ) -> ( th -> et ) ) -> ( ch -> et ) ) ) -> ze ) ) -> ( ps -> ze ) )",
+"hyps": [],
+"tree": "(mp2 minimp minimp minimp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ps )",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( ph -> ps ) -> F. ) ) -> th ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1) merco1lem9)"
+},
+{
+"status": "ok",
+"match": [
+"simprd"
+],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ph -> ( ch /\\ ps ) )"
+],
+"tree": "(simpld (ancomd #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( th -> ch ) )",
+"hyps": [
+"|- ( ( ( ( ps -> ta ) -> ( -. et -> -. ph ) ) -> et ) -> ( ( ch -> ze ) -> ( -. ps -> -. th ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 meredith) meredith)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( ch \\/ th ) )",
+"hyps": [
+"|- ( -. ( ps \\/ ph ) \\/ ( th \\/ ch ) )"
+],
+"tree": "(rbsyl rb-ax2 (rbsyl #0 rb-ax2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( th -> ( ph -> ta ) ) -> ( ch -> ps ) )"
+],
+"tree": "(ax-mp (ax-mp #0 impsingle-step8) impsingle-step15)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( A. x ph <-> ps )",
+"hyps": [
+"|- ( ph <-> ch )",
+"|- ( A. x ch <-> ps )"
+],
+"tree": "(bitri (albii #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ch",
+"|- ( ch -> ( ( th -> ph ) -> ( ( ( ta -> et ) -> ( ( ( ze -> ta ) -> ( et -> si ) ) -> ( ta -> si ) ) ) -> ps ) ) )"
+],
+"tree": "(mp2b #0 #1 (mp2 minimp minimp minimp))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> ph )"
+],
+"tree": "(ax-mp merco2 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ( ph -> ( F. -> ps ) ) -> ch ) -> ( th -> ch ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp merco1 merco1) merco1)"
+},
+{
+"status": "ok",
+"match": [
+"peirce",
+"re1tbw3"
+],
+"steps": 5,
+"goal": "|- ( ( ( ph -> ps ) -> ph ) -> ph )",
+"hyps": [],
+"tree": "(ax-mp mercolem2 (ax-mp mercolem2 mercolem6))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ch ) -> th )",
+"|- ( ( ch -> th ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp re1tbw2 re1tbw1)) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 9,
+"goal": "|- ( ( ph -> ps ) -> ( ( ( ph -> ch ) -> ph ) -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp merco1lem11 (ax-mp (ax-mp merco1lem7 merco1) merco1lem9)) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph \\/ ( ps \\/ ch ) )",
+"hyps": [
+"|- ( ph \\/ ( ch \\/ ps ) )"
+],
+"tree": "(rbsyl rb-ax2 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ( ch -> ( ( th -> ta ) -> ( ( ( et -> th ) -> ( ta -> ze ) ) -> ( th -> ze ) ) ) ) -> ( ps -> ph ) )"
+],
+"tree": "(mp2 minimp #0 #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ( ( ps -> ch ) -> ( th -> F. ) ) -> ta ) -> et ) -> ( ( et -> ps ) -> ( th -> ps ) ) ) -> ph )"
+],
+"tree": "(ax-mp merco1 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ ch /\\ th ) )",
+"hyps": [
+"|- ( ta <-> ( ( ps /\\ ch ) /\\ th ) )",
+"|- ( ph <-> ta )"
+],
+"tree": "(3bitr4i #0 #1 df-3an)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 8,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ( ( th -> ta ) -> th ) -> th ) -> ( ( ( ( ps -> et ) -> ( ch -> F. ) ) -> ze ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp (ax-mp merco1lem7 merco1) merco1lem9)) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 8,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( -. -. ps \\/ ch ) )",
+"hyps": [
+"|- ( -. ph \\/ ch )"
+],
+"tree": "(rbsyl rb-ax2 (rblem1 #0 (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 8,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ph -> th ) -> ( ( ph -> ps ) -> ( ch -> ps ) ) )"
+],
+"tree": "(ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp #0 impsingle) impsingle)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( ch \\/ ps ) )",
+"hyps": [
+"|- ( -. ph \\/ ch )"
+],
+"tree": "(rblem1 #0 (rbsyl rb-ax4 rb-ax3))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> th ) -> ( ( th -> ps ) -> ( ta -> ps ) ) ) -> ( ( ( ( et -> ze ) -> si ) -> ( ( si -> et ) -> ( rh -> et ) ) ) -> ph ) )"
+],
+"tree": "(ax-mp impsingle (ax-mp impsingle #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ch -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1lem12) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ch -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1lem11) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -/\\ ps ) <-> ( ch -> th ) )",
+"hyps": [
+"|- ( ( ph /\\ ps ) <-> ( ch /\\ -. th ) )"
+],
+"tree": "(3bitr4i (notbii #0) df-nan iman)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( -. ch \\/ ps )",
+"|- ( -. ph \\/ ch )"
+],
+"tree": "(anmp (rbsyl #0 #1) (rblem7 rb-imdf))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph -> ps ) -> ph ) -> ph )",
+"hyps": [
+"|- ch"
+],
+"tree": "(ax-mp #0 (ax-mp mercolem2 mercolem6))"
+},
+{
+"status": "ok",
+"match": [
+"adantrr"
+],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> th )",
+"hyps": [
+"|- ( ( ph /\\ ps ) -> th )"
+],
+"tree": "(sylan2 simpl #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph \\/ ( ps \\/ ch ) ) <-> ( ph \\/ ( ch \\/ ps ) ) )",
+"hyps": [],
+"tree": "(orbi2i orcom)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ ch ) )",
+"hyps": [
+"|- ( ph <-> ( ps /\\ th ) )",
+"|- ( th <-> ch )"
+],
+"tree": "(bitri #0 (anbi2i #1))"
+},
+{
+"status": "ok",
+"match": [
+"bitrdi"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ch ) )",
+"hyps": [
+"|- ( ph -> ( ps <-> th ) )",
+"|- ( th <-> ch )"
+],
+"tree": "(bitrd #0 (a1i #1))"
+},
+{
+"status": "ok",
+"match": [
+"pm4.64"
+],
+"steps": 2,
+"goal": "|- ( ( -. ph -> ps ) <-> ( ph \\/ ps ) )",
+"hyps": [],
+"tree": "(bicomi df-or)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> si )",
+"|- ( si -> ( ( ( ( rh -> mu ) -> ( ( F. -> la ) -> ka ) ) -> ( ( ka -> rh ) -> ( ph -> ( ph -> rh ) ) ) ) -> ( ( ( ( ph -> ph ) -> ( ( F. -> ph ) -> ph ) ) -> ( ( ph -> ph ) -> ( ph -> ( ph -> ph ) ) ) ) -> ph ) ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp merco2 (ax-mp (ax-mp merco2 #0) #1)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) )",
+"hyps": [
+"|- ta",
+"|- ( ta -> ( ( ph -> et ) -> ( ch -> ( th -> ps ) ) ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp (ax-mp #0 #1) (ax-mp mercolem5 mercolem4)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ( ( ph -> ps ) -> ( ( ( ps -> ch ) -> th ) -> ( ta -> th ) ) ) -> ( et -> ( ( ( ps -> ch ) -> th ) -> ( ta -> th ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp impsingle impsingle-step8) impsingle) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ps )",
+"hyps": [
+"|- ( ph <-> ( ch \\/ ( th \\/ ta ) ) )",
+"|- ( ( th \\/ ( ch \\/ ta ) ) <-> ps )"
+],
+"tree": "(3bitri #0 or12 #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 7,
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ch -> ( ps -> th ) ) )",
+"hyps": [],
+"tree": "(mp2b minimp minimp (mp2 minimp minimp minimp))"
+},
+{
+"status": "ok",
+"match": [
+"merco1lem13"
+],
+"steps": 7,
+"goal": "|- ( ( ( ( ph -> ps ) -> ( ch -> ps ) ) -> th ) -> ( ph -> th ) )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp (ax-mp merco1 merco1lem4) merco1lem12) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> F/ x ( ps -> ch ) )",
+"hyps": [
+"|- ( E. x ( ps -> ch ) -> th )",
+"|- ( ph -> ( th -> ( E. x ps -> A. x ch ) ) )"
+],
+"tree": "(nfd (syl56 #0 #1 19.38))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ( ( ch -> ph ) -> ( ps -> th ) ) -> ( ph -> th ) ) )",
+"hyps": [],
+"tree": "(ax-mp minimp minimp)"
+},
+{
+"status": "ok",
+"match": [
+"bianass"
+],
+"steps": 3,
+"goal": "|- ( ( ph /\\ ps ) <-> ( ( ph /\\ ch ) /\\ th ) )",
+"hyps": [
+"|- ( ps <-> ( ch /\\ th ) )"
+],
+"tree": "(bitr4i (anbi2i #0) anass)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ( A. x ps -> E. y ch ) -> ( E. x ps -> A. y ch ) ) )",
+"hyps": [
+"|- ( ph -> F/ x ps )",
+"|- ( ph -> F/ y ch )"
+],
+"tree": "(imim12d (nfrd #0) (nfrd #1))"
+},
+{
+"status": "ok",
+"match": [
+"19.40"
+],
+"steps": 3,
+"goal": "|- ( E. x ( ph /\\ ps ) -> ( E. x ph /\\ E. x ps ) )",
+"hyps": [],
+"tree": "(jca exsimpl exsimpr)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( A. x ph <-> ( A. x ps /\\ A. x ch ) )",
+"hyps": [
+"|- ( ph <-> ( ps /\\ ch ) )"
+],
+"tree": "(bitri (albii #0) 19.26)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ( ( ( ch -> th ) -> ta ) -> ( ( ta -> ch ) -> ( et -> ch ) ) ) -> ( ps -> ph ) )"
+],
+"tree": "(ax-mp #0 (ax-mp impsingle #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ( ph -> ta ) -> ( ch -> ps ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) impsingle-step15)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( ch \\/ -. -. ps ) )",
+"hyps": [
+"|- ( -. ph \\/ ch )"
+],
+"tree": "(rblem1 #0 (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( ch \\/ ps ) )",
+"hyps": [
+"|- ( -. ph \\/ ch )"
+],
+"tree": "(rbsyl rb-ax2 (rbsyl (anmp #0 rb-ax1) rb-ax2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- ( ch -> ( ( ( ( th -> ta ) -> ( ( F. -> et ) -> ze ) ) -> ( ( ze -> th ) -> ( si -> ( rh -> th ) ) ) ) -> ( ( ( ( mu -> la ) -> ( ( F. -> ka ) -> ph ) ) -> ( ( ph -> mu ) -> ( ph -> ( ph -> mu ) ) ) ) -> ph ) ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp merco2 (ax-mp (ax-mp #0 #1) #2)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( -. ph <-> ( ph -> F. ) )",
+"hyps": [],
+"tree": "(impbii pm2.21 (pm2.43i (ja ax-1 falim)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- ( -. ph \\/ ( -. ps \\/ ch ) )"
+],
+"tree": "(anmp (rbsyl (rblem7 rb-imdf) #0) (rblem7 rb-imdf))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 6,
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ch ) ) <-> ( ph -> ( ps /\\ ch ) ) )",
+"hyps": [],
+"tree": "(3bitr4i (notbii (anbi2i df-nan)) df-nan iman)"
+},
+{
+"status": "ok",
+"match": [
+"orcd"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps \\/ ch ) )",
+"hyps": [
+"|- ( ph -> ps )"
+],
+"tree": "(syl #0 orc)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ( -. ph \\/ ps ) \\/ ( ph -> ps ) )",
+"hyps": [],
+"tree": "(rblem7 rb-imdf)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ch -/\\ ph ) -/\\ ( ch -/\\ ph ) ) )",
+"hyps": [
+"|- ( ch -/\\ ( ps -/\\ th ) )"
+],
+"tree": "(nic-mp #0 lukshef-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ps ) ) -/\\ ( ( ph -> ps ) -/\\ ( ph -> ps ) ) )",
+"hyps": [],
+"tree": "(nic-bi1 nic-dfim)"
+},
+{
+"status": "ok",
+"match": [
+"bitr3d"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ch ) )",
+"hyps": [
+"|- ( ph -> ( th <-> ps ) )",
+"|- ( ph -> ( th <-> ch ) )"
+],
+"tree": "(bitrd (bicomd #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ps )",
+"hyps": [
+"|- ( ph <-> -. ch )",
+"|- ( ch <-> th )",
+"|- ( ps <-> -. th )"
+],
+"tree": "(bitr4i (xchbinx #0 #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( E. x ( ph -> ps ) -> ( A. x ph -> E. x ps ) )",
+"hyps": [],
+"tree": "(biimpi 19.35)"
+},
+{
+"status": "ok",
+"match": [
+"ad2antll"
+],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> th )",
+"hyps": [
+"|- ( ch -> th )"
+],
+"tree": "(adantl (adantl #0))"
+},
+{
+"status": "ok",
+"match": [
+"simprl"
+],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> ps )",
+"hyps": [],
+"tree": "(ad2antrl id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ph -/\\ ( ps -/\\ ps ) )"
+],
+"tree": "(nic-mp #0 (nic-bi1 nic-dfim))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -/\\ ps )",
+"hyps": [
+"|- ( ps -/\\ ch )",
+"|- ( ph -/\\ ( ch -/\\ th ) )"
+],
+"tree": "(nic-mp #0 (nic-mp #1 lukshef-ax1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( -. ph \\/ ps )"
+],
+"tree": "(anmp #0 (rblem7 rb-imdf))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph <-> ( ps -> ch ) )",
+"hyps": [
+"|- ( th <-> ( ps /\\ -. ch ) )",
+"|- ( ph <-> -. th )"
+],
+"tree": "(3bitr4i (notbii #0) #1 iman)"
+},
+{
+"status": "ok",
+"match": [
+"pm2.01"
+],
+"steps": 3,
+"goal": "|- ( ( ph -> -. ph ) -> -. ph )",
+"hyps": [],
+"tree": "(ja id id)"
+},
+{
+"status": "ok",
+"match": [
+"merlem6"
+],
+"steps": 3,
+"goal": "|- ( ph -> ( ( ( ps -> ph ) -> ch ) -> ( th -> ch ) ) )",
+"hyps": [],
+"tree": "(ax-mp merlem4 merlem3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( E. x ph <-> ( E. x ps /\\ ch ) )",
+"hyps": [
+"|- ( ph <-> ( ps /\\ ch ) )"
+],
+"tree": "(bitri (exbii #0) 19.41v)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> F. ) -> ( ps -> -. ph ) )",
+"hyps": [],
+"tree": "(ja ax-1 falim)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ( ph -> ps ) -> ( ch -> ps ) ) )",
+"hyps": [],
+"tree": "(tbwsyl tbw-ax2 tbw-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph <-> T. )",
+"hyps": [
+"|- ( ph <-> -. ps )",
+"|- ( ps <-> F. )"
+],
+"tree": "(bitri (xchbinx #0 #1) notfal)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -\\/ ps ) <-> ch )",
+"hyps": [
+"|- ( ( ph \\/ ps ) <-> th )",
+"|- ( ch <-> -. th )"
+],
+"tree": "(bitr4i (xchbinx df-nor #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ( ph -> ps ) -> ( ch -> ps ) ) -> ( ps -> th ) ) -> ( ta -> ( ps -> th ) ) )",
+"hyps": [],
+"tree": "(ax-mp merco1 merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> ( th -> ta ) ) ) -> ( et -> ( ( ph -> ta ) -> ( ch -> ( th -> ta ) ) ) ) )",
+"hyps": [],
+"tree": "(ax-mp mercolem5 mercolem4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( ps -> ch ) )",
+"hyps": [],
+"tree": "(ax-mp re1tbw2 re1tbw1)"
+},
+{
+"status": "ok",
+"match": [
+"bi2.04"
+],
+"steps": 3,
+"goal": "|- ( ( ph -> ( ps -> ch ) ) <-> ( ps -> ( ph -> ch ) ) )",
+"hyps": [],
+"tree": "(impbii pm2.04 pm2.04)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( hadd ( ps , ch , th ) <-> ta )",
+"|- ( ph <-> ( hadd ( th , ps , ch ) <-> ta ) )"
+],
+"tree": "(mpbir (bitri hadrot #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ch",
+"|- ( ph -> ( ch -> ( ph -> ps ) ) )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 mercolem6))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ( ( ( ( ( ( ch -> th ) -> ( -. ta -> -. et ) ) -> ta ) -> ze ) -> ( ( ze -> ch ) -> ( et -> ch ) ) ) -> ph ) )"
+],
+"tree": "(ax-mp meredith (ax-mp #0 #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ch -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) tbw-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ch",
+"|- ( ch -> ( ph -> ( ph -> ps ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) merlem11)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) )",
+"hyps": [
+"|- ta",
+"|- ( ta -> ( ( ps -> et ) -> ( ( F. -> ze ) -> ph ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) merco2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ch ) -> th )",
+"|- ( ( ch -> th ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1lem4) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( -. ph <-> ( ph -> F. ) )",
+"hyps": [
+"|- ( -. ph -> ( ph -> F. ) )"
+],
+"tree": "(impbii #0 (pm2.43i (ja ax-1 falim)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ph \\/ ps )",
+"hyps": [
+"|- ( ch \\/ ps )",
+"|- ( -. ch \\/ ph )"
+],
+"tree": "(anmp #0 (rblem1 #1 (rbsyl rb-ax4 rb-ax3)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ( ( ( ph -> ps ) -> ph ) -> ph ) -> ch ) -> ch )",
+"hyps": [],
+"tree": "(ax-mp (ax-mp merco1lem7 merco1) merco1lem9)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ( ph -> F. ) -> ( ph -> ps ) )",
+"hyps": [],
+"tree": "(ax-mp tbw-ax4 (ax-mp tbw-ax1 tbwlem1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 5,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ph -> ( ps -> ( ph -> ( ps -> ch ) ) ) ) )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 #1) mercolem6) mercolem6)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -/\\ ps )",
+"hyps": [
+"|- ( ps -/\\ ch )",
+"|- ( ph -/\\ ( ch -/\\ th ) )"
+],
+"tree": "(nic-mp #0 (nic-imp #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ps )",
+"hyps": [
+"|- ( ph <-> -. ch )",
+"|- ( ch <-> th )",
+"|- ( -. th <-> ps )"
+],
+"tree": "(bitri (xchbinx #0 #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ( ch -> ph ) -> ps )"
+],
+"tree": "(ax-mp #0 minimp-syllsimp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> th ) -> ( ( th -> ps ) -> ( ta -> ps ) ) ) -> ph )"
+],
+"tree": "(ax-mp impsingle #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( ph \\/ ch ) )",
+"hyps": [
+"|- ( -. ps \\/ ch )"
+],
+"tree": "(anmp #0 rb-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> F. ) -> -. ph )",
+"hyps": [],
+"tree": "(pm2.43i (ja ax-1 falim))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph \\/_ ps ) <-> ( ch \\/_ th ) )",
+"hyps": [
+"|- ( ( ph <-> ps ) <-> ( ch <-> th ) )"
+],
+"tree": "(bitr4i (xchbinx df-xor #0) df-xor)"
+}
+],
+"frag": [
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- ( ch -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( ch -> ( ps -> ph ) )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- ( ch -> th )",
+"|- ( th -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 #1) #2) #3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- th",
+"|- ( th -> ( ch -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) (ax-mp #2 #3))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( ch -> th )",
+"|- ( th -> ( ps -> ph ) )"
+],
+"tree": "(ax-mp #0 (ax-mp (ax-mp #1 #2) #3))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( ch -> ( ps -> th ) )",
+"|- ( th -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp #1 #2)) #3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- th",
+"|- ( th -> ( ch -> ( ps -> ph ) ) )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 (ax-mp #2 #3)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- ( ch -> th )",
+"|- ( th -> ta )",
+"|- ( ta -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp (ax-mp #0 #1) #2) #3) #4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ( ( ps -> th ) -> ( ch -> F. ) ) -> ta ) -> ph )"
+],
+"tree": "(ax-mp #0 merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- ( ch -> th )",
+"|- ta",
+"|- ( ta -> ( th -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 #1) #2) (ax-mp #3 #4))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( ch -> ( ps -> th ) )",
+"|- ta",
+"|- ( ta -> ( th -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp #1 #2)) (ax-mp #3 #4))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> ph )"
+],
+"tree": "(ax-mp merco2 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( ch -> th )",
+"|- ( th -> ta )",
+"|- ( ta -> ( ps -> ph ) )"
+],
+"tree": "(ax-mp #0 (ax-mp (ax-mp (ax-mp #1 #2) #3) #4))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- th",
+"|- ( th -> ( ch -> ta ) )",
+"|- ( ta -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 #1) (ax-mp #2 #3)) #4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( ch -> ( ps -> th ) )",
+"|- ( th -> ta )",
+"|- ( ta -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 (ax-mp #1 #2)) #3) #4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- th",
+"|- ( th -> ta )",
+"|- ( ta -> ( ch -> ( ps -> ph ) ) )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 (ax-mp (ax-mp #2 #3) #4)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- th",
+"|- ( th -> ta )",
+"|- ( ta -> ( ch -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) (ax-mp (ax-mp #2 #3) #4))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ( ( ( ( ch -> th ) -> ( ( F. -> ta ) -> et ) ) -> ( ( et -> ch ) -> ( ze -> ( si -> ch ) ) ) ) -> ph ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp #0 #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ch -> ph )"
+],
+"tree": "(ax-mp #0 imim1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( ch -> th )",
+"|- ta",
+"|- ( ta -> ( th -> ( ps -> ph ) ) )"
+],
+"tree": "(ax-mp #0 (ax-mp (ax-mp #1 #2) (ax-mp #3 #4)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ( ( ( ps -> ta ) -> ( ch -> F. ) ) -> et ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph \\/ ps )",
+"hyps": [
+"|- ( ph \\/ ( ps \\/ ps ) )"
+],
+"tree": "(rbsyl rb-ax4 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( th -> F. ) ) -> ta ) -> et )",
+"|- ( ( ( et -> ps ) -> ( th -> ps ) ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ph \\/ ps )",
+"hyps": [
+"|- ( -. ( ch \\/ ph ) \\/ ps )"
+],
+"tree": "(rbsyl #0 rb-ax3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- th",
+"|- ta",
+"|- ( ta -> ( th -> ( ch -> ( ps -> ph ) ) ) )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 (ax-mp #2 (ax-mp #3 #4))))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( ch -> ( ps -> ( ( ( ( th -> ta ) -> ( ( F. -> et ) -> ze ) ) -> ( ( ze -> th ) -> ( si -> ( rh -> th ) ) ) ) -> ph ) ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp #0 (ax-mp #1 #2)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ch -> ps )",
+"|- ( ph -> ch )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 imim1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ( ph -> ps ) -> ( ch -> ps ) ) -> th ) -> ( ( ch -> ph ) -> th ) )",
+"hyps": [],
+"tree": "(ax-mp imim1 imim1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( -. ph \\/ ph )",
+"hyps": [],
+"tree": "(rbsyl rb-ax4 rb-ax3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ps -> th ) -> ph )"
+],
+"tree": "(ax-mp #0 impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> th ) -> ( ( th -> ps ) -> ( ta -> ps ) ) ) -> ph )"
+],
+"tree": "(ax-mp impsingle #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- th",
+"|- ta",
+"|- ( ta -> ( th -> ( ch -> ph ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) (ax-mp #2 (ax-mp #3 #4)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ch )",
+"hyps": [
+"|- ( ( ( ps -> th ) -> ( ph -> th ) ) -> ch )"
+],
+"tree": "(ax-mp #0 (ax-mp imim1 imim1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( ch -> th )",
+"|- ( th -> ( ps -> ta ) )",
+"|- ( ta -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp (ax-mp #1 #2) #3)) #4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( -. ps \\/ ch )",
+"|- ( th \\/ ps )",
+"|- ( -. ( th \\/ ch ) \\/ ph )"
+],
+"tree": "(anmp (rbsyl #0 #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) )",
+"hyps": [
+"|- ( ( ps -> ta ) -> ( ( F. -> et ) -> ph ) )"
+],
+"tree": "(ax-mp #0 merco2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ch",
+"|- ( ch -> ( th -> ps ) )",
+"|- ( ph -> th )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) (ax-mp #2 imim1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ps -> ch )",
+"|- ( th -> ps )",
+"|- ( ( th -> ch ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp #1 imim1)) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ( ps -> ta ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( -. ps \\/ ch )",
+"|- ( -. ch \\/ ph )"
+],
+"tree": "(anmp (anmp #0 #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ( ( ps -> th ) -> ( -. ta -> -. ch ) ) -> ta ) -> ph )"
+],
+"tree": "(ax-mp #0 meredith)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( ch -> ( ( ( ( th -> ta ) -> ( ( F. -> et ) -> ze ) ) -> ( ( ze -> th ) -> ( si -> ( rh -> th ) ) ) ) -> ( ps -> ph ) ) )"
+],
+"tree": "(ax-mp #0 (ax-mp merco2 (ax-mp #1 #2)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph \\/ ps )",
+"hyps": [
+"|- ( ps \\/ ph )"
+],
+"tree": "(anmp #0 rb-ax2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ( ( ps -> ch ) -> ( th -> F. ) ) -> ta ) -> et ) -> ( ( et -> ps ) -> ( th -> ps ) ) ) -> ph )"
+],
+"tree": "(ax-mp merco1 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> ( ( ( ( si -> rh ) -> ( ( F. -> mu ) -> la ) ) -> ( ( la -> si ) -> ( ka -> ( ph -> si ) ) ) ) -> ph ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp merco2 #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( -. ( ps \\/ ch ) \\/ th )",
+"|- ( -. ( -. ch \\/ th ) \\/ ph )"
+],
+"tree": "(anmp (rbsyl #0 rb-ax3) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ( ( ( ( ps -> ta ) -> ( -. et -> -. ch ) ) -> et ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) meredith)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ( ( ( ( ch -> th ) -> ta ) -> ( ( ta -> ch ) -> ( et -> ch ) ) ) -> ph ) )"
+],
+"tree": "(ax-mp impsingle (ax-mp #0 #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ps )",
+"hyps": [
+"|- ( -. ph -> ps )"
+],
+"tree": "(ja #0 id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( -. ( -. ps \\/ ps ) \\/ ph )"
+],
+"tree": "(anmp (rbsyl rb-ax4 rb-ax3) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- th",
+"|- ( th -> ( ch -> ta ) )",
+"|- ( ta -> ( ps -> ph ) )"
+],
+"tree": "(ax-mp #0 (ax-mp (ax-mp #1 (ax-mp #2 #3)) #4))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- ( ( ( th -> ta ) -> ( ( ta -> et ) -> ( th -> et ) ) ) -> ( ch -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) (ax-mp imim1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ( ( ch -> th ) -> ( ( th -> ta ) -> ( ch -> ta ) ) ) -> ( ps -> et ) )",
+"|- ( et -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp imim1 #1)) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( th -> ch ) )",
+"hyps": [
+"|- ( ( ps -> ta ) -> ch )"
+],
+"tree": "(ax-mp (ax-mp #0 impsingle) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- ( ch -> ( ( ( ( th -> ta ) -> ( ( F. -> et ) -> ze ) ) -> ( ( ze -> th ) -> ( si -> ( rh -> th ) ) ) ) -> ph ) )"
+],
+"tree": "(ax-mp merco2 (ax-mp (ax-mp #0 #1) #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) )",
+"hyps": [
+"|- ta",
+"|- ( ta -> ( ( ps -> et ) -> ( ( F. -> ze ) -> ph ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) merco2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- ( ps -> ( ph -> ( ps -> ch ) ) )"
+],
+"tree": "(ax-mp #0 mercolem6)"
+},
+{
+"status": "ok",
+"match": [
+"simprd"
+],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ph -> ( ch /\\ ps ) )"
+],
+"tree": "(simpld (ancomd #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph \\/ -. ps )",
+"hyps": [
+"|- ( -. ( ch \\/ ps ) \\/ ph )"
+],
+"tree": "(anmp (rbsyl #0 rb-ax3) rb-ax2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph \\/ ps )",
+"hyps": [
+"|- ( ps \\/ ( ph \\/ ph ) )"
+],
+"tree": "(anmp (rbsyl rb-ax4 #0) rb-ax2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ps \\/ ch )",
+"|- ( -. ( ch \\/ ps ) \\/ ph )"
+],
+"tree": "(anmp (anmp #0 rb-ax2) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ch -> ps )",
+"|- ( ( ( ( ps -> th ) -> ( ph -> F. ) ) -> ta ) -> ch )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 merco1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ( ( ps -> ch ) -> ( th -> F. ) ) -> ta ) -> et ) -> ( ( et -> ps ) -> ( th -> ps ) ) ) -> ze )",
+"|- ( ze -> ph )"
+],
+"tree": "(ax-mp (ax-mp merco1 #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ( ( ps -> ch ) -> ( -. th -> -. ta ) ) -> th ) -> et ) -> ( ( et -> ps ) -> ( ta -> ps ) ) ) -> ph )"
+],
+"tree": "(ax-mp meredith #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( A. x ph <-> ps )",
+"hyps": [
+"|- ( ph <-> ch )",
+"|- ( A. x ch <-> ps )"
+],
+"tree": "(bitri (albii #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ( ( ( ch -> th ) -> ( ta -> F. ) ) -> et ) -> ze )",
+"|- ( ( ( ze -> ch ) -> ( ta -> ch ) ) -> ( ps -> ph ) )"
+],
+"tree": "(ax-mp #0 (ax-mp (ax-mp #1 merco1) #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( th -> ch ) )",
+"hyps": [
+"|- ( ( ( ( ps -> ta ) -> ( ph -> F. ) ) -> et ) -> ( ( ch -> ze ) -> ( th -> F. ) ) )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ta )",
+"|- ( ta -> ( ( ps -> et ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 #1) #2) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ta )",
+"|- ( ta -> ( ( ( ( ps -> et ) -> ( ch -> F. ) ) -> ze ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 #1) #2) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ( ( ch -> th ) -> ta ) )",
+"|- ( ( ( ta -> ch ) -> ( et -> ch ) ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 #1) impsingle) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( th -> F. ) ) -> ta ) -> et )",
+"|- ( ( ( et -> ps ) -> ( th -> ps ) ) -> ze )",
+"|- ( ze -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 merco1) #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( -. ps \\/ ch )",
+"|- ( -. ch \\/ th )",
+"|- ( -. th \\/ ph )"
+],
+"tree": "(anmp (anmp (anmp #0 #1) #2) #3)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) )",
+"|- ( ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco2) #1)"
+},
+{
+"status": "ok",
+"match": [
+"peirce",
+"re1tbw3"
+],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ph ) -> ph )",
+"hyps": [],
+"tree": "(ja simplim id)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ ch /\\ th ) )",
+"hyps": [
+"|- ( ta <-> ( ( ps /\\ ch ) /\\ th ) )",
+"|- ( ph <-> ta )"
+],
+"tree": "(3bitr4i #0 #1 df-3an)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( -. ch \\/ ( -. ps \\/ ph ) )"
+],
+"tree": "(anmp #0 (anmp #1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- ( ps -> ( ph -> ch ) )"
+],
+"tree": "(ax-mp #0 tbwlem1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ps ) -> ( th -> ( ta -> ps ) ) ) -> ph )"
+],
+"tree": "(ax-mp mercolem2 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ( ch -> ( ( th -> ta ) -> ( ( ( et -> th ) -> ( ta -> ze ) ) -> ( th -> ze ) ) ) ) -> ( ps -> ph ) )"
+],
+"tree": "(mp2 minimp #0 #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph \\/ ps )",
+"hyps": [
+"|- ( -. ch \\/ ps )",
+"|- ( -. th \\/ ch )",
+"|- ( ph \\/ th )"
+],
+"tree": "(rbsyl #0 (rbsyl #1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph \\/ ( ps \\/ ch ) )",
+"hyps": [
+"|- ( ph \\/ ( ch \\/ ps ) )"
+],
+"tree": "(rbsyl rb-ax2 #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ch",
+"|- ( th -> ps )",
+"|- ( ( ps -> ta ) -> ( ( F. -> et ) -> th ) )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 (ax-mp #2 merco2)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ch -> ps )",
+"|- th",
+"|- ( th -> ( ( ( ( ps -> ta ) -> ( ph -> F. ) ) -> et ) -> ch ) )"
+],
+"tree": "(ax-mp #0 (ax-mp (ax-mp #1 #2) merco1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( ch -> ( ( ( ( th -> ta ) -> et ) -> ( ( et -> th ) -> ( ze -> th ) ) ) -> ( ps -> ph ) ) )"
+],
+"tree": "(ax-mp #0 (ax-mp impsingle (ax-mp #1 #2)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ch",
+"|- ( ch -> ( th -> ps ) )",
+"|- ( ( ( ( ps -> ta ) -> ( ph -> F. ) ) -> et ) -> th )"
+],
+"tree": "(ax-mp (ax-mp #0 #1) (ax-mp #2 merco1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( th -> ( ta -> ch ) ) )",
+"hyps": [
+"|- ( ( ps -> et ) -> ( ( F. -> ze ) -> ch ) )"
+],
+"tree": "(ax-mp (ax-mp #0 merco2) merco2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- th",
+"|- ( th -> ta )",
+"|- ( ta -> ( ( ( ( ps -> et ) -> ( -. ze -> -. ch ) ) -> ze ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 #1) #2) meredith)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- ( th -> ch )",
+"|- ( ( ch -> ta ) -> ( ( F. -> et ) -> th ) )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 merco2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> th ) -> ( ( th -> ps ) -> ( ta -> ps ) ) ) -> et )",
+"|- ( et -> ph )"
+],
+"tree": "(ax-mp (ax-mp impsingle #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ps -> th ) )",
+"hyps": [
+"|- ( ps -> ch )"
+],
+"tree": "(mp2 minimp #0 minimp)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps \\/ ch ) )",
+"hyps": [
+"|- ( ph <-> th )",
+"|- ( th <-> ( ps \\/ ta ) )",
+"|- ( ta <-> ch )"
+],
+"tree": "(3bitri #0 #1 (orbi2i #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ps )",
+"hyps": [
+"|- ( ph <-> ( ch \\/ ( th \\/ ta ) ) )",
+"|- ( ( th \\/ ( ch \\/ ta ) ) <-> ps )"
+],
+"tree": "(3bitri #0 or12 #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph \\/ ps ) <-> ch )",
+"hyps": [
+"|- ( ( ps \\/ ph ) <-> th )",
+"|- ( th <-> ch )"
+],
+"tree": "(3bitri orcom #0 #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ( ch -> ph ) -> ps )"
+],
+"tree": "(ax-mp #0 impsingle-step8)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ( ch -> ps ) ) -> ph )"
+],
+"tree": "(ax-mp ax-1 #0)"
+},
+{
+"status": "ok",
+"match": [
+"pm4.64"
+],
+"steps": 2,
+"goal": "|- ( ( -. ph -> ps ) <-> ( ph \\/ ps ) )",
+"hyps": [],
+"tree": "(bicomi df-or)"
+},
+{
+"status": "ok",
+"match": [
+"bitrdi"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ch ) )",
+"hyps": [
+"|- ( ph -> ( ps <-> th ) )",
+"|- ( th <-> ch )"
+],
+"tree": "(bitrd #0 (a1i #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ( ps /\\ ch ) )",
+"hyps": [
+"|- ( ph <-> ( ps /\\ th ) )",
+"|- ( th <-> ch )"
+],
+"tree": "(bitri #0 (anbi2i #1))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph \\/ ( ps \\/ ch ) ) <-> ( ph \\/ ( ch \\/ ps ) ) )",
+"hyps": [],
+"tree": "(orbi2i orcom)"
+},
+{
+"status": "ok",
+"match": [
+"adantrr"
+],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> th )",
+"hyps": [
+"|- ( ( ph /\\ ps ) -> th )"
+],
+"tree": "(sylan2 simpl #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph <-> ( ps \\/ ( ch \\/ th ) ) )",
+"hyps": [
+"|- ( ph <-> ( th \\/ ( ps \\/ ch ) ) )"
+],
+"tree": "(3bitri #0 or12 (orbi2i orcom))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph \\/ ps ) <-> ( ch \\/ ( th \\/ ta ) ) )",
+"hyps": [
+"|- ( ( ps \\/ ph ) <-> ( ch \\/ ( ta \\/ th ) ) )"
+],
+"tree": "(3bitri orcom #0 (orbi2i orcom))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ( ph \\/ ps ) \\/ ch ) <-> ( ph \\/ th ) )",
+"hyps": [
+"|- ( ( ch \\/ ps ) <-> th )"
+],
+"tree": "(3bitri orcom or12 (orbi2i #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ch -> ph )",
+"|- ( ( ph -> th ) -> ch )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 (ax-mp #2 impsingle)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( ( ( ( th -> ta ) -> ( ( F. -> et ) -> ze ) ) -> ( ( ze -> th ) -> ( si -> ( rh -> th ) ) ) ) -> ( ch -> ( ps -> ph ) ) )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 (ax-mp merco2 #2)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- th",
+"|- ( th -> ( ch -> ( ps -> ta ) ) )",
+"|- ( ta -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp #1 (ax-mp #2 #3))) #4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( th -> F. ) ) -> ta ) -> et )",
+"|- ze",
+"|- ( ze -> ( ( ( et -> ps ) -> ( th -> ps ) ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1) (ax-mp #1 #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) )",
+"hyps": [
+"|- ta",
+"|- ( ta -> et )",
+"|- ( et -> ( ( ps -> ze ) -> ( ( F. -> si ) -> ph ) ) )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 #1) #2) merco2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ( ( ps -> ch ) -> ( th -> F. ) ) -> ta ) -> et ) -> ( ( et -> ps ) -> ( th -> ps ) ) ) -> ze )",
+"|- ( ze -> si )",
+"|- ( si -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp merco1 #0) #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ( ( th -> ta ) -> et ) -> ( ( et -> th ) -> ( ze -> th ) ) ) -> ( ( ps -> si ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp impsingle #0) impsingle)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ch",
+"|- ( ch -> ( ps -> ( ( ( ( th -> ta ) -> et ) -> ( ( et -> th ) -> ( ze -> th ) ) ) -> ph ) ) )"
+],
+"tree": "(ax-mp impsingle (ax-mp #0 (ax-mp #1 #2)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ch )",
+"|- ( ch -> ( ( ( ( th -> ta ) -> et ) -> ( ( et -> th ) -> ( ze -> th ) ) ) -> ph ) )"
+],
+"tree": "(ax-mp impsingle (ax-mp (ax-mp #0 #1) #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> th ) -> ( ( th -> ps ) -> ( ta -> ps ) ) ) -> ( ( ( ( et -> ze ) -> si ) -> ( ( si -> et ) -> ( rh -> et ) ) ) -> ph ) )"
+],
+"tree": "(ax-mp impsingle (ax-mp impsingle #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ch -> ps )",
+"|- ( ( ps -> th ) -> ch )"
+],
+"tree": "(ax-mp #0 (ax-mp #1 impsingle))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ch ) -> th )",
+"|- ( ( ch -> th ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 impsingle-step8) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ch ) -> th )",
+"|- ( ( ch -> th ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 merco1lem4) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ch ) -> th )",
+"|- ( ( ch -> ( ta -> th ) ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 mercolem1) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> si )",
+"|- ( si -> ph )"
+],
+"tree": "(ax-mp (ax-mp merco2 #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ( ( ph -> ps ) -> ( ch -> ps ) ) -> ( ps -> th ) ) -> ( ta -> ( ps -> th ) ) )",
+"hyps": [],
+"tree": "(ax-mp merco1 merco1)"
+},
+{
+"status": "ok",
+"match": [
+"simprl"
+],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> ps )",
+"hyps": [],
+"tree": "(ad2antrl id)"
+},
+{
+"status": "ok",
+"match": [
+"ad2antll"
+],
+"steps": 2,
+"goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> th )",
+"hyps": [
+"|- ( ch -> th )"
+],
+"tree": "(adantl (adantl #0))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ch -> ph )"
+],
+"tree": "(ax-mp #0 luk-1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ( ch -> ph ) -> ps )"
+],
+"tree": "(ax-mp #0 merco1lem4)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ph -> ( ph -> ps ) )"
+],
+"tree": "(ax-mp #0 merco1lem9)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- ( ( th -> ph ) -> ch )"
+],
+"tree": "(ax-mp #0 mercolem1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( E. x ( ph -> ps ) -> ( A. x ph -> E. x ps ) )",
+"hyps": [],
+"tree": "(biimpi 19.35)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ph <-> ps )",
+"hyps": [
+"|- ( ph <-> -. ch )",
+"|- ( ch <-> th )",
+"|- ( ps <-> -. th )"
+],
+"tree": "(bitr4i (xchbinx #0 #1) #2)"
+},
+{
+"status": "ok",
+"match": [
+"bitr3d"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps <-> ch ) )",
+"hyps": [
+"|- ( ph -> ( th <-> ps ) )",
+"|- ( ph -> ( th <-> ch ) )"
+],
+"tree": "(bitrd (bicomd #0) #1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ps ) ) -/\\ ( ( ph -> ps ) -/\\ ( ph -> ps ) ) )",
+"hyps": [],
+"tree": "(nic-bi1 nic-dfim)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ch -/\\ ph ) -/\\ ( ch -/\\ ph ) ) )",
+"hyps": [
+"|- ( ch -/\\ ( ps -/\\ th ) )"
+],
+"tree": "(nic-mp #0 lukshef-ax1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 2,
+"goal": "|- ( -. ( -. ph \\/ ps ) \\/ ( ph -> ps ) )",
+"hyps": [],
+"tree": "(rblem7 rb-imdf)"
+},
+{
+"status": "ok",
+"match": [
+"orcd"
+],
+"steps": 2,
+"goal": "|- ( ph -> ( ps \\/ ch ) )",
+"hyps": [
+"|- ( ph -> ps )"
+],
+"tree": "(syl #0 orc)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( -. ps \\/ ch )",
+"|- ( th \\/ ps )",
+"|- ( -. ( ch \\/ th ) \\/ ph )"
+],
+"tree": "(anmp (anmp (rbsyl #0 #1) rb-ax2) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( -. ( ps \\/ ch ) \\/ th )",
+"|- ( -. ( -. ch \\/ th ) \\/ ta )",
+"|- ( -. ta \\/ ph )"
+],
+"tree": "(anmp (anmp (rbsyl #0 rb-ax3) #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ps \\/ ( ch \\/ ch ) )",
+"|- ( -. ( ps \\/ ch ) \\/ th )",
+"|- ( -. th \\/ ph )"
+],
+"tree": "(anmp (anmp (rbsyl rb-ax4 #0) #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph -> ps )",
+"hyps": [
+"|- ( ch -> ps )",
+"|- th",
+"|- ( th -> ( ( ps -> ta ) -> ch ) )"
+],
+"tree": "(ax-mp #0 (ax-mp (ax-mp #1 #2) impsingle))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph -> ( ps -> ch ) )",
+"hyps": [
+"|- ( th -> ch )",
+"|- ta",
+"|- ( ta -> ( ( ch -> et ) -> ( ( F. -> ze ) -> th ) ) )"
+],
+"tree": "(ax-mp #0 (ax-mp (ax-mp #1 #2) merco2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ( ch -> th ) -> ta )",
+"|- ( ( ( ta -> ch ) -> ( et -> ch ) ) -> ( ps -> ph ) )"
+],
+"tree": "(ax-mp #0 (ax-mp (ax-mp #1 impsingle) #2))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ps -> ch )",
+"|- ( ( ( ( ch -> th ) -> ( ta -> F. ) ) -> et ) -> ps )",
+"|- ( ( ta -> ch ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp #0 (ax-mp #1 merco1)) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ( ( ( ( ch -> th ) -> ( ta -> F. ) ) -> et ) -> ze ) )",
+"|- ( ( ( ze -> ch ) -> ( ta -> ch ) ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 #1) merco1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ps",
+"|- ( ps -> ( ( ch -> th ) -> ( ( F. -> ta ) -> et ) ) )",
+"|- ( ( ( et -> ch ) -> ( ze -> ( si -> ch ) ) ) -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 #1) merco2) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ch ) -> th )",
+"|- ( ( ( th -> ps ) -> ( ta -> ps ) ) -> et )",
+"|- ( et -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 impsingle) #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ch ) -> th )",
+"|- ( ( ch -> th ) -> ta )",
+"|- ( ta -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 merco1lem4) #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) )",
+"|- ( ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) -> si )",
+"|- ( si -> ph )"
+],
+"tree": "(ax-mp (ax-mp (ax-mp #0 merco2) #1) #2)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+"hyps": [
+"|- ( ( ( ( ( ( th -> ta ) -> ( et -> F. ) ) -> ze ) -> si ) -> ( ( si -> th ) -> ( et -> th ) ) ) -> ( ( ( ( ps -> rh ) -> ( ch -> F. ) ) -> mu ) -> ph ) )"
+],
+"tree": "(ax-mp (ax-mp merco1 #0) merco1)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph -> ( ( ps -> ch ) -> ( th -> ch ) ) )",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( th -> ch ) ) -> ta ) -> ( ( ch -> et ) -> ps ) )"
+],
+"tree": "(ax-mp impsingle (ax-mp #0 impsingle))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ph",
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ps ) -> ps ) -> ph )"
+],
+"tree": "(ax-mp (ja simplim id) #0)"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( ph <-> ( ps /\\ ( ch \\/ th ) ) )",
+"hyps": [
+"|- ( ph <-> ( ps /\\ ( -. ch -> th ) ) )"
+],
+"tree": "(bitri #0 (anbi2i (bicomi df-or)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 4,
+"goal": "|- ( if- ( ph , ps , ch ) <-> ( ( ph -> ps ) /\\ th ) )",
+"hyps": [
+"|- ( th <-> ( -. ph -> ch ) )"
+],
+"tree": "(bitri dfifp2 (anbi2i (bicomi #0)))"
+},
+{
+"status": "ok",
+"match": [],
+"steps": 3,
+"goal": "|- ( ( ph /\\ ( -. ps -> ch ) ) <-> ( ph /\\ ( ps \\/ ch ) ) )",
+"hyps": [],
+"tree": "(anbi2i (bicomi df-or))"
+}
+]
+}
+}

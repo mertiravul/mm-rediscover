@@ -1,0 +1,1 @@
+random_K30_i150_a3_s2_fo_hu rules=393 repair_s=10 frag_s=0 {'stitch': 29, 'nohole': 11, 'repair_g': 29, 'repair_p': 22, 'frag': 11}

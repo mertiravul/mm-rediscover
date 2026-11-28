@@ -1,0 +1,253 @@
+{
+ "version": 1,
+ "seed": 4,
+ "iters": 40,
+ "hidden": [
+  "syl",
+  "ex",
+  "jca",
+  "nic-iimp1",
+  "com34",
+  "expcom"
+ ],
+ "hidden_all": [
+  "syl",
+  "ex",
+  "jca",
+  "nic-iimp1",
+  "com34",
+  "expcom",
+  "luklem1",
+  "tbwsyl"
+ ],
+ "recorded": "2026-11-27 23:57:50",
+ "host_threads": 6,
+ "lemmas": [
+  {
+   "name": "syl",
+   "uses": 71,
+   "goal": "|- ( ph -> ch )",
+   "hyps": [
+    "|- ( ph -> ps )",
+    "|- ( ps -> ch )"
+   ],
+   "copies": [
+    "luklem1",
+    "tbwsyl"
+   ]
+  },
+  {
+   "name": "ex",
+   "uses": 72,
+   "goal": "|- ( ph -> ( ps -> ch ) )",
+   "hyps": [
+    "|- ( ( ph /\\ ps ) -> ch )"
+   ],
+   "copies": []
+  },
+  {
+   "name": "jca",
+   "uses": 48,
+   "goal": "|- ( ph -> ( ps /\\ ch ) )",
+   "hyps": [
+    "|- ( ph -> ps )",
+    "|- ( ph -> ch )"
+   ],
+   "copies": []
+  },
+  {
+   "name": "nic-iimp1",
+   "uses": 6,
+   "goal": "|- ( th -/\\ ph )",
+   "hyps": [
+    "|- ( ph -/\\ ( ch -/\\ ps ) )",
+    "|- ( th -/\\ ch )"
+   ],
+   "copies": []
+  },
+  {
+   "name": "com34",
+   "uses": 4,
+   "goal": "|- ( ph -> ( ps -> ( th -> ( ch -> ta ) ) ) )",
+   "hyps": [
+    "|- ( ph -> ( ps -> ( ch -> ( th -> ta ) ) ) )"
+   ],
+   "copies": []
+  },
+  {
+   "name": "expcom",
+   "uses": 10,
+   "goal": "|- ( ps -> ( ph -> ch ) )",
+   "hyps": [
+    "|- ( ( ph /\\ ps ) -> ch )"
+   ],
+   "copies": []
+  }
+ ],
+ "corpus": 1992,
+ "copies_uses": 27,
+ "stitch": {
+  "secs": 13.733266830444336,
+  "ratio": 1.1080022732597847,
+  "n": 40,
+  "verified": 34,
+  "verify_fail": 0,
+  "no_statement": 6
+ },
+ "stitch_hits": {
+  "syl": {
+   "idx": 3,
+   "uses": 71,
+   "tree": "(mpd #1 (a1i #0))",
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ( ch -> ps )",
+    "|- ( ph -> ch )"
+   ],
+   "proof_len": 11,
+   "steps": 2
+  },
+  "ex": {
+   "idx": 1,
+   "uses": 81,
+   "tree": "(expi (sylbir df-an #0))",
+   "goal": "|- ( ph -> ( ps -> ch ) )",
+   "hyps": [
+    "|- ( ( ph /\\ ps ) -> ch )"
+   ],
+   "proof_len": 18,
+   "steps": 3
+  },
+  "jca": {
+   "idx": 4,
+   "uses": 48,
+   "tree": "(sylc #1 #0 pm3.2)",
+   "goal": "|- ( ph -> ( ps /\\ ch ) )",
+   "hyps": [
+    "|- ( ph -> ch )",
+    "|- ( ph -> ps )"
+   ],
+   "proof_len": 12,
+   "steps": 2
+  },
+  "nic-iimp1": {
+   "idx": 14,
+   "uses": 7,
+   "tree": "(nic-isw1 (nic-mp #1 (nic-imp #0)))",
+   "goal": "|- ( ph -/\\ ps )",
+   "hyps": [
+    "|- ( ps -/\\ ( ch -/\\ th ) )",
+    "|- ( ph -/\\ ch )"
+   ],
+   "proof_len": 20,
+   "steps": 3
+  },
+  "com34": null,
+  "expcom": {
+   "idx": 18,
+   "uses": 10,
+   "tree": "(com12 (expi (sylbir df-an #0)))",
+   "goal": "|- ( ph -> ( ps -> ch ) )",
+   "hyps": [
+    "|- ( ( ps /\\ ph ) -> ch )"
+   ],
+   "proof_len": 22,
+   "steps": 4
+  }
+ },
+ "repair": {
+  "secs": 6.599365711212158,
+  "rules": 337,
+  "n": 40,
+  "verified_at_n": 40,
+  "first": {
+   "ex": 3,
+   "syl": 4,
+   "jca": 5,
+   "expcom": 13,
+   "nic-iimp1": 23,
+   "com34": 45
+  }
+ },
+ "n_novel": 12,
+ "novel": [
+  {
+   "idx": 26,
+   "uses": 3,
+   "tree": "(ax-mp (ax-mp tbw-ax4 (ax-mp tbw-ax1 tbwlem1)) tbwlem1)",
+   "goal": "|- ( ph -> ( ( ph -> F. ) -> ps ) )",
+   "hyps": [],
+   "proof_len": 71,
+   "steps": 7,
+   "names": []
+  },
+  {
+   "idx": 28,
+   "uses": 3,
+   "tree": "(anmp (rbsyl #1 #0) (rblem7 rb-imdf))",
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ( -. ph \\/ ch )",
+    "|- ( -. ch \\/ ps )"
+   ],
+   "proof_len": 26,
+   "steps": 4,
+   "names": []
+  },
+  {
+   "idx": 24,
+   "uses": 9,
+   "tree": "(bitri (albii #1) #0)",
+   "goal": "|- ( A. x ph <-> ps )",
+   "hyps": [
+    "|- ( A. x ch <-> ps )",
+    "|- ( ph <-> ch )"
+   ],
+   "proof_len": 14,
+   "steps": 2,
+   "names": []
+  }
+ ],
+ "rederived": [
+  {
+   "idx": 8,
+   "uses": 15,
+   "tree": "(rbsyl rb-ax4 rb-ax3)",
+   "goal": "|- ( -. ph \\/ ph )",
+   "hyps": [],
+   "proof_len": 12,
+   "steps": 3,
+   "names": [
+    "pm2.1"
+   ]
+  },
+  {
+   "idx": 17,
+   "uses": 6,
+   "tree": "(anmp (rbsyl rb-ax4 rb-ax3) rb-ax2)",
+   "goal": "|- ( ph \\/ -. ph )",
+   "hyps": [],
+   "proof_len": 25,
+   "steps": 5,
+   "names": [
+    "exmid"
+   ]
+  },
+  {
+   "idx": 35,
+   "uses": 6,
+   "tree": "(nic-mp #0 lukshef-ax1)",
+   "goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ch -/\\ ph ) -/\\ ( ch -/\\ ph ) ) )",
+   "hyps": [
+    "|- ( ch -/\\ ( ps -/\\ th ) )"
+   ],
+   "proof_len": 28,
+   "steps": 2,
+   "names": [
+    "nic-imp"
+   ]
+  }
+ ],
+ "n_indexed": 50042,
+ "wall_secs": 16.80616784095764
+}

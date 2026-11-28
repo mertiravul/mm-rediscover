@@ -1,0 +1,75 @@
+split=low K=30 corpus=1970 ratio=1.150 abstractions=150 stitch_s=67
+{
+ "fo": true,
+ "hmode": "unique",
+ "split": "low",
+ "K": 30,
+ "iters": 150,
+ "arity": 3,
+ "seed": 3,
+ "stitch_ratio": 1.150010072827199,
+ "stitch_s": 67.17824220657349,
+ "stitch": {
+  "n": 150,
+  "recall": 25,
+  "recall_or_general": 25,
+  "status": {
+   "unify_fail": 7,
+   "ok": 143
+  },
+  "hits": [
+   "19.40",
+   "ad2antll",
+   "adantrr",
+   "anbi1d",
+   "bi2.04",
+   "bianass",
+   "bitr3d",
+   "bitr3id",
+   "bitrdi",
+   "com52l",
+   "dfifp3",
+   "exim",
+   "imim2",
+   "nfimd",
+   "orass",
+   "orcd",
+   "peirce",
+   "pm2.01",
+   "pm2.61d1",
+   "pm4.64",
+   "pm4.71ri",
+   "pm5.5",
+   "re1tbw3",
+   "simprd",
+   "simprl"
+  ],
+  "gen_hits": []
+ },
+ "baseline": {
+  "n": 131,
+  "recall": 15,
+  "recall_or_general": 15,
+  "status": {
+   "ok": 131
+  },
+  "hits": [
+   "19.40",
+   "bi2.04",
+   "dfifp3",
+   "exim",
+   "imim2",
+   "impsingle-step25",
+   "merco1lem13",
+   "merlem6",
+   "orass",
+   "peirce",
+   "pm2.01",
+   "pm4.64",
+   "pm5.5",
+   "re1tbw3",
+   "simprl"
+  ],
+  "gen_hits": []
+ }
+}

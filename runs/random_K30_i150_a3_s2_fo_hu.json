@@ -1,0 +1,3950 @@
+{
+ "summary": {
+  "fo": true,
+  "hmode": "unique",
+  "split": "random",
+  "K": 30,
+  "iters": 150,
+  "arity": 3,
+  "seed": 2,
+  "hidden": [
+   "imim2i",
+   "biid",
+   "anass",
+   "cadan",
+   "biimt",
+   "com5l",
+   "imim1d",
+   "anbi12d",
+   "mpd",
+   "a2d",
+   "syland",
+   "syldd",
+   "xor2",
+   "rblem6",
+   "nfan",
+   "ad4antr",
+   "imp41",
+   "biancomd",
+   "orcom",
+   "luklem4",
+   "pm2.621",
+   "2th",
+   "eximdv",
+   "imp4a",
+   "luklem5",
+   "impbid1",
+   "adantrr",
+   "impsingle-step8",
+   "simprl",
+   "adantr"
+  ],
+  "uses": {
+   "imim2i": 17,
+   "biid": 12,
+   "anass": 13,
+   "cadan": 4,
+   "biimt": 7,
+   "com5l": 4,
+   "imim1d": 5,
+   "anbi12d": 6,
+   "mpd": 23,
+   "a2d": 7,
+   "syland": 3,
+   "syldd": 3,
+   "xor2": 3,
+   "rblem6": 4,
+   "nfan": 3,
+   "ad4antr": 3,
+   "imp41": 3,
+   "biancomd": 5,
+   "orcom": 27,
+   "luklem4": 4,
+   "pm2.621": 3,
+   "2th": 4,
+   "eximdv": 4,
+   "imp4a": 3,
+   "luklem5": 3,
+   "impbid1": 7,
+   "adantrr": 7,
+   "impsingle-step8": 6,
+   "simprl": 6,
+   "adantr": 30
+  },
+  "stitch_ratio": 1.1890541878423866,
+  "stitch_s": 68.58789706230164,
+  "stitch": {
+   "n": 150,
+   "recall": 29,
+   "recall_or_general": 29,
+   "status": {
+    "unify_fail": 8,
+    "ok": 142
+   },
+   "hits": [
+    "2th",
+    "a2d",
+    "ad4antr",
+    "adantr",
+    "adantrr",
+    "anass",
+    "anbi12d",
+    "biancomd",
+    "biid",
+    "biimt",
+    "cadan",
+    "com5l",
+    "eximdv",
+    "imim1d",
+    "imim2i",
+    "imp41",
+    "imp4a",
+    "impbid1",
+    "impsingle-step8",
+    "luklem4",
+    "luklem5",
+    "mpd",
+    "nfan",
+    "orcom",
+    "pm2.621",
+    "simprl",
+    "syland",
+    "syldd",
+    "xor2"
+   ],
+   "gen_hits": []
+  },
+  "baseline": {
+   "n": 138,
+   "recall": 11,
+   "recall_or_general": 11,
+   "status": {
+    "ok": 138
+   },
+   "hits": [
+    "anass",
+    "biid",
+    "biimt",
+    "cadan",
+    "impsingle-step8",
+    "luklem4",
+    "luklem5",
+    "orcom",
+    "pm2.621",
+    "simprl",
+    "xor2"
+   ],
+   "gen_hits": []
+  }
+ },
+ "lib": [
+  {
+   "status": "unify_fail",
+   "err": "occurs",
+   "name": "fn_0",
+   "uses": 63,
+   "body": "(ax-mp #0 #0)",
+   "tree": "(ax-mp #0 #0)",
+   "match": [],
+   "gen": []
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_1",
+   "uses": 143,
+   "body": "(ax-mp (ax-mp #2 #1) #0)",
+   "tree": "(ax-mp (ax-mp #2 #1) #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ph",
+   "hyps": [
+    "|- ( ps -> ph )",
+    "|- ( ch -> ps )",
+    "|- ch"
+   ],
+   "proof_len": 9
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_2",
+   "uses": 5,
+   "body": "(ax-mp impsingle (ax-mp impsingle (fn_1 impsingle impsingle (fn_1 impsingle (ax-mp impsingle (ax-mp (fn_0 impsingle) impsingle)) impsingle))))",
+   "tree": "(ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))) impsingle) impsingle) impsingle)))",
+   "match": [
+    "impsingle-step8"
+   ],
+   "gen": [],
+   "goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( ps -> ch ) )",
+   "hyps": [],
+   "proof_len": 507
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_3",
+   "uses": 30,
+   "body": "(impbii pm1.4 pm1.4)",
+   "tree": "(impbii pm1.4 pm1.4)",
+   "match": [
+    "orcom"
+   ],
+   "gen": [],
+   "goal": "|- ( ( ph \\/ ps ) <-> ( ps \\/ ph ) )",
+   "hyps": [],
+   "proof_len": 13
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_4",
+   "uses": 13,
+   "body": "(impbii (anassrs id) (anasss id))",
+   "tree": "(impbii (anassrs id) (anasss id))",
+   "match": [
+    "anass"
+   ],
+   "gen": [],
+   "goal": "|- ( ( ( ph /\\ ps ) /\\ ch ) <-> ( ph /\\ ( ps /\\ ch ) ) )",
+   "hyps": [],
+   "proof_len": 41
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_5",
+   "uses": 4,
+   "body": "(bitr4i (3bitri (3bitr4i df-3or cador (orbi1i andi)) ordir (anbi12i ordi (bitr4i fn_3 (mpbi animorl pm4.72)))) df-3an)",
+   "tree": "(bitr4i (3bitri (3bitr4i df-3or cador (orbi1i andi)) ordir (anbi12i ordi (bitr4i (impbii pm1.4 pm1.4) (mpbi animorl pm4.72)))) df-3an)",
+   "match": [
+    "cadan"
+   ],
+   "gen": [],
+   "goal": "|- ( cadd ( ph , ps , ch ) <-> ( ( ph \\/ ps ) /\\ ( ph \\/ ch ) /\\ ( ps \\/ ch ) ) )",
+   "hyps": [],
+   "proof_len": 255
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_6",
+   "uses": 4,
+   "body": "(anmp rb-imdf (anmp (anmp (anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) rblem3) rb-ax2) rblem5))",
+   "tree": "(anmp rb-imdf (anmp (anmp (anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) rblem3) rb-ax2) rblem5))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( -. ( ph -> ps ) \\/ ( -. ph \\/ ps ) )",
+   "hyps": [],
+   "proof_len": 463
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_7",
+   "uses": 6,
+   "body": "(luklem1 (fn_1 luk-1 (ax-mp luk-2 luklem3) luk-2) luk-2)",
+   "tree": "(luklem1 (ax-mp (ax-mp luk-2 (ax-mp luk-2 luklem3)) luk-1) luk-2)",
+   "match": [
+    "luklem4"
+   ],
+   "gen": [],
+   "goal": "|- ( ( ( ( -. ph -> ph ) -> ph ) -> ps ) -> ps )",
+   "hyps": [],
+   "proof_len": 148
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_8",
+   "uses": 43,
+   "body": "(ax-mp #2 (ax-mp #1 #0))",
+   "tree": "(ax-mp #2 (ax-mp #1 #0))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ph",
+   "hyps": [
+    "|- ( ps -> ( ch -> ph ) )",
+    "|- ps",
+    "|- ch"
+   ],
+   "proof_len": 11
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_9",
+   "uses": 32,
+   "body": "(imp (a1d #0))",
+   "tree": "(imp (a1d #0))",
+   "match": [
+    "adantr"
+   ],
+   "gen": [],
+   "goal": "|- ( ( ph /\\ ps ) -> ch )",
+   "hyps": [
+    "|- ( ph -> ch )"
+   ],
+   "proof_len": 9
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_10",
+   "uses": 14,
+   "body": "(rbsyl rb-ax4 rb-ax3)",
+   "tree": "(rbsyl rb-ax4 rb-ax3)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( -. ph \\/ ph )",
+   "hyps": [],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_11",
+   "uses": 12,
+   "body": "(impbii id id)",
+   "tree": "(impbii id id)",
+   "match": [
+    "biid"
+   ],
+   "gen": [],
+   "goal": "|- ( ph <-> ph )",
+   "hyps": [],
+   "proof_len": 7
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_12",
+   "uses": 23,
+   "body": "(ax-mp #1 (a2i #0))",
+   "tree": "(ax-mp #1 (a2i #0))",
+   "match": [
+    "mpd"
+   ],
+   "gen": [],
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ( ph -> ( ch -> ps ) )",
+    "|- ( ph -> ch )"
+   ],
+   "proof_len": 13
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_13",
+   "uses": 18,
+   "body": "(fn_1 #1 #1 #0)",
+   "tree": "(ax-mp (ax-mp #0 #1) #1)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ph",
+   "hyps": [
+    "|- ph",
+    "|- ( ph -> ph )"
+   ],
+   "proof_len": 9
+  },
+  {
+   "status": "unify_fail",
+   "err": "occurs",
+   "name": "fn_14",
+   "uses": 4,
+   "body": "(fn_8 (fn_8 #1 (fn_13 #2 #1) #1) #1 #0)",
+   "tree": "(ax-mp #0 (ax-mp #1 (ax-mp #1 (ax-mp (ax-mp (ax-mp #2 #1) #1) #1))))",
+   "match": [],
+   "gen": []
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_15",
+   "uses": 17,
+   "body": "(a2i (a1i #0))",
+   "tree": "(a2i (a1i #0))",
+   "match": [
+    "imim2i"
+   ],
+   "gen": [],
+   "goal": "|- ( ( ph -> ps ) -> ( ph -> ch ) )",
+   "hyps": [
+    "|- ( ps -> ch )"
+   ],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_16",
+   "uses": 16,
+   "body": "(3bitr4i #1 #0 #0)",
+   "tree": "(3bitr4i #1 #0 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph <-> ph )",
+   "hyps": [
+    "|- ( ph <-> ps )",
+    "|- ( ps <-> ps )"
+   ],
+   "proof_len": 8
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_17",
+   "uses": 14,
+   "body": "(3bitr4g #1 #0 #0)",
+   "tree": "(3bitr4g #1 #0 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -> ( ps <-> ps ) )",
+   "hyps": [
+    "|- ( ps <-> ch )",
+    "|- ( ph -> ( ch <-> ch ) )"
+   ],
+   "proof_len": 9
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_18",
+   "uses": 7,
+   "body": "(impbid2 ax-1 pm2.27)",
+   "tree": "(impbid2 ax-1 pm2.27)",
+   "match": [
+    "biimt"
+   ],
+   "gen": [],
+   "goal": "|- ( ph -> ( ps <-> ( ph -> ps ) ) )",
+   "hyps": [],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_19",
+   "uses": 7,
+   "body": "(mp2 minimp #0 minimp)",
+   "tree": "(mp2 minimp #0 minimp)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ps -> th ) )",
+   "hyps": [
+    "|- ( ps -> ch )"
+   ],
+   "proof_len": 61
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_20",
+   "uses": 3,
+   "body": "(fn_1 tbwlem1 (ax-mp tbw-ax1 tbwlem1) tbw-ax4)",
+   "tree": "(ax-mp (ax-mp tbw-ax4 (ax-mp tbw-ax1 tbwlem1)) tbwlem1)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -> ( ( ph -> F. ) -> ps ) )",
+   "hyps": [],
+   "proof_len": 71
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_21",
+   "uses": 6,
+   "body": "(bitrd (anbi1d #1) (anbi2d #0))",
+   "tree": "(bitrd (anbi1d #1) (anbi2d #0))",
+   "match": [
+    "anbi12d"
+   ],
+   "gen": [],
+   "goal": "|- ( ph -> ( ( ps /\\ ch ) <-> ( th /\\ ta ) ) )",
+   "hyps": [
+    "|- ( ph -> ( ch <-> ta ) )",
+    "|- ( ph -> ( ps <-> th ) )"
+   ],
+   "proof_len": 23
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_22",
+   "uses": 10,
+   "body": "(fn_8 #1 #0 #0)",
+   "tree": "(ax-mp #0 (ax-mp #0 #1))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ph",
+   "hyps": [
+    "|- ps",
+    "|- ( ps -> ( ps -> ph ) )"
+   ],
+   "proof_len": 11
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_23",
+   "uses": 4,
+   "body": "(rbsyl rb-ax2 (rbsyl #0 rb-ax2))",
+   "tree": "(rbsyl rb-ax2 (rbsyl #0 rb-ax2))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( -. ( ph \\/ ps ) \\/ ( ch \\/ th ) )",
+   "hyps": [
+    "|- ( -. ( ps \\/ ph ) \\/ ( th \\/ ch ) )"
+   ],
+   "proof_len": 29
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_24",
+   "uses": 5,
+   "body": "(anmp fn_10 rb-ax2)",
+   "tree": "(anmp (rbsyl rb-ax4 rb-ax3) rb-ax2)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph \\/ -. ph )",
+   "hyps": [],
+   "proof_len": 25
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_25",
+   "uses": 8,
+   "body": "(anbi12i #0 #0)",
+   "tree": "(anbi12i #0 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph /\\ ph ) <-> ( ps /\\ ps ) )",
+   "hyps": [
+    "|- ( ph <-> ps )"
+   ],
+   "proof_len": 7
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_26",
+   "uses": 7,
+   "body": "(impbii #0 #0)",
+   "tree": "(impbii #0 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph <-> ph )",
+   "hyps": [
+    "|- ( ph -> ph )"
+   ],
+   "proof_len": 5
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_27",
+   "uses": 9,
+   "body": "(bitri (albii #1) #0)",
+   "tree": "(bitri (albii #1) #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( A. x ph <-> ps )",
+   "hyps": [
+    "|- ( A. x ch <-> ps )",
+    "|- ( ph <-> ch )"
+   ],
+   "proof_len": 14
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_28",
+   "uses": 7,
+   "body": "(sylan2 simpl #0)",
+   "tree": "(sylan2 simpl #0)",
+   "match": [
+    "adantrr"
+   ],
+   "gen": [],
+   "goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> th )",
+   "hyps": [
+    "|- ( ( ph /\\ ps ) -> th )"
+   ],
+   "proof_len": 11
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_29",
+   "uses": 7,
+   "body": "(syl #0 ax-2)",
+   "tree": "(syl #0 ax-2)",
+   "match": [
+    "a2d"
+   ],
+   "gen": [],
+   "goal": "|- ( ph -> ( ( ps -> ch ) -> ( ps -> th ) ) )",
+   "hyps": [
+    "|- ( ph -> ( ps -> ( ch -> th ) ) )"
+   ],
+   "proof_len": 19
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_30",
+   "uses": 6,
+   "body": "(orbi12i #0 #0)",
+   "tree": "(orbi12i #0 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph \\/ ph ) <-> ( ps \\/ ps ) )",
+   "hyps": [
+    "|- ( ph <-> ps )"
+   ],
+   "proof_len": 7
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_31",
+   "uses": 7,
+   "body": "(impbid #1 (a1i #0))",
+   "tree": "(impbid #1 (a1i #0))",
+   "match": [
+    "impbid1"
+   ],
+   "gen": [],
+   "goal": "|- ( ph -> ( ps <-> ch ) )",
+   "hyps": [
+    "|- ( ch -> ps )",
+    "|- ( ph -> ( ps -> ch ) )"
+   ],
+   "proof_len": 11
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_32",
+   "uses": 3,
+   "body": "(anmp (rbsyl #1 #0) (rblem7 rb-imdf))",
+   "tree": "(anmp (rbsyl #1 #0) (rblem7 rb-imdf))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ( -. ph \\/ ch )",
+    "|- ( -. ch \\/ ps )"
+   ],
+   "proof_len": 26
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_33",
+   "uses": 3,
+   "body": "(mptru (nfand (a1i #1) (a1i #0)))",
+   "tree": "(mptru (nfand (a1i #1) (a1i #0)))",
+   "match": [
+    "nfan"
+   ],
+   "gen": [],
+   "goal": "|- F/ x ( ph /\\ ps )",
+   "hyps": [
+    "|- F/ x ps",
+    "|- F/ x ph"
+   ],
+   "proof_len": 23
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_34",
+   "uses": 2,
+   "body": "(rbsyl #1 (rblem1 (anmp fn_10 (rblem1 fn_24 fn_10)) #0))",
+   "tree": "(rbsyl #1 (rblem1 (anmp (rbsyl rb-ax4 rb-ax3) (rblem1 (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) (rbsyl rb-ax4 rb-ax3))) #0))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( -. ( -. -. ph \\/ ps ) \\/ ch )",
+   "hyps": [
+    "|- ( -. ps \\/ th )",
+    "|- ( -. ( ph \\/ th ) \\/ ch )"
+   ],
+   "proof_len": 115
+  },
+  {
+   "status": "unify_fail",
+   "err": "occurs",
+   "name": "fn_35",
+   "uses": 7,
+   "body": "(fn_1 (fn_0 #2) #1 #0)",
+   "tree": "(ax-mp (ax-mp #0 #1) (ax-mp #2 #2))",
+   "match": [],
+   "gen": []
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_36",
+   "uses": 6,
+   "body": "(fn_1 #0 #1 #0)",
+   "tree": "(ax-mp (ax-mp #0 #1) #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ph",
+   "hyps": [
+    "|- ( ps -> ph )",
+    "|- ( ( ps -> ph ) -> ps )"
+   ],
+   "proof_len": 11
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_37",
+   "uses": 6,
+   "body": "(ad2antrl id)",
+   "tree": "(ad2antrl id)",
+   "match": [
+    "simprl"
+   ],
+   "gen": [],
+   "goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> ps )",
+   "hyps": [],
+   "proof_len": 7
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_38",
+   "uses": 6,
+   "body": "(nic-bi1 nic-dfim)",
+   "tree": "(nic-bi1 nic-dfim)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -/\\ ( ps -/\\ ps ) ) -/\\ ( ( ph -> ps ) -/\\ ( ph -> ps ) ) )",
+   "hyps": [],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_39",
+   "uses": 2,
+   "body": "(impbii pm2.21 (pm2.43i (ja ax-1 falim)))",
+   "tree": "(impbii pm2.21 (pm2.43i (ja ax-1 falim)))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( -. ph <-> ( ph -> F. ) )",
+   "hyps": [],
+   "proof_len": 37
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_40",
+   "uses": 6,
+   "body": "(ax-mp #0 merco1)",
+   "tree": "(ax-mp #0 merco1)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+   "hyps": [
+    "|- ( ( ( ( ps -> th ) -> ( ch -> F. ) ) -> ta ) -> ph )"
+   ],
+   "proof_len": 26
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_41",
+   "uses": 6,
+   "body": "(nic-mp #0 lukshef-ax1)",
+   "tree": "(nic-mp #0 lukshef-ax1)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ch -/\\ ph ) -/\\ ( ch -/\\ ph ) ) )",
+   "hyps": [
+    "|- ( ch -/\\ ( ps -/\\ th ) )"
+   ],
+   "proof_len": 28
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_42",
+   "uses": 5,
+   "body": "(bibi12i #0 #0)",
+   "tree": "(bibi12i #0 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph <-> ph ) <-> ( ps <-> ps ) )",
+   "hyps": [
+    "|- ( ph <-> ps )"
+   ],
+   "proof_len": 7
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_43",
+   "uses": 2,
+   "body": "(impbid21d #0 #0)",
+   "tree": "(impbid21d #0 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -> ( ph -> ( ps <-> ps ) ) )",
+   "hyps": [
+    "|- ( ph -> ( ps -> ps ) )"
+   ],
+   "proof_len": 7
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_44",
+   "uses": 6,
+   "body": "(3bitr4i #1 #0 df-3an)",
+   "tree": "(3bitr4i #1 #0 df-3an)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph <-> ( ps /\\ ch /\\ th ) )",
+   "hyps": [
+    "|- ( ph <-> ta )",
+    "|- ( ta <-> ( ( ps /\\ ch ) /\\ th ) )"
+   ],
+   "proof_len": 18
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_45",
+   "uses": 2,
+   "body": "(fn_22 merco2 (fn_1 (ax-mp #1 merco2) #0 merco2))",
+   "tree": "(ax-mp merco2 (ax-mp merco2 (ax-mp (ax-mp merco2 #0) (ax-mp #1 merco2))))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ph",
+   "hyps": [
+    "|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> ( si -> ph ) )",
+    "|- ( ( ph -> rh ) -> ( ( F. -> mu ) -> si ) )"
+   ],
+   "proof_len": 251
+  },
+  {
+   "status": "unify_fail",
+   "err": "occurs",
+   "name": "fn_46",
+   "uses": 5,
+   "body": "(fn_8 #0 #1 #0)",
+   "tree": "(ax-mp #0 (ax-mp #1 #0))",
+   "match": [],
+   "gen": []
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_47",
+   "uses": 6,
+   "body": "(bitr4i (xchbinx #2 #1) #0)",
+   "tree": "(bitr4i (xchbinx #2 #1) #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph <-> ps )",
+   "hyps": [
+    "|- ( ps <-> -. ch )",
+    "|- ( th <-> ch )",
+    "|- ( ph <-> -. th )"
+   ],
+   "proof_len": 12
+  },
+  {
+   "status": "unify_fail",
+   "err": "occurs",
+   "name": "fn_48",
+   "uses": 3,
+   "body": "(luklem1 #0 (ax-mp #1 #0))",
+   "tree": "(luklem1 #0 (ax-mp #1 #0))",
+   "match": [],
+   "gen": []
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_49",
+   "uses": 3,
+   "body": "(ax-mp #1 (fn_22 #1 #0))",
+   "tree": "(ax-mp #1 (ax-mp #1 (ax-mp #1 #0)))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ph",
+   "hyps": [
+    "|- ( ps -> ( ps -> ( ps -> ph ) ) )",
+    "|- ps"
+   ],
+   "proof_len": 19
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_50",
+   "uses": 3,
+   "body": "(jaod id idd)",
+   "tree": "(jaod id idd)",
+   "match": [
+    "pm2.621"
+   ],
+   "gen": [],
+   "goal": "|- ( ( ph -> ps ) -> ( ( ph \\/ ps ) -> ps ) )",
+   "hyps": [],
+   "proof_len": 16
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_51",
+   "uses": 3,
+   "body": "(bitri df-xor nbi2)",
+   "tree": "(bitri df-xor nbi2)",
+   "match": [
+    "xor2"
+   ],
+   "gen": [],
+   "goal": "|- ( ( ph \\/_ ps ) <-> ( ( ph \\/ ps ) /\\ -. ( ph /\\ ps ) ) )",
+   "hyps": [],
+   "proof_len": 22
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_52",
+   "uses": 3,
+   "body": "(luklem1 luklem3 fn_7)",
+   "tree": "(luklem1 luklem3 (luklem1 (ax-mp (ax-mp luk-2 (ax-mp luk-2 luklem3)) luk-1) luk-2))",
+   "match": [
+    "luklem5"
+   ],
+   "gen": [],
+   "goal": "|- ( ph -> ( ps -> ph ) )",
+   "hyps": [],
+   "proof_len": 196
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_53",
+   "uses": 3,
+   "body": "(tbwsyl tbw-ax2 tbw-ax1)",
+   "tree": "(tbwsyl tbw-ax2 tbw-ax1)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -> ( ( ph -> ps ) -> ( ch -> ps ) ) )",
+   "hyps": [],
+   "proof_len": 19
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_54",
+   "uses": 5,
+   "body": "(bitrdi #0 ancom)",
+   "tree": "(bitrdi #0 ancom)",
+   "match": [
+    "biancomd"
+   ],
+   "gen": [],
+   "goal": "|- ( ph -> ( ps <-> ( ch /\\ th ) ) )",
+   "hyps": [
+    "|- ( ph -> ( ps <-> ( th /\\ ch ) ) )"
+   ],
+   "proof_len": 13
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_55",
+   "uses": 5,
+   "body": "(imim12d #0 idd)",
+   "tree": "(imim12d #0 idd)",
+   "match": [
+    "imim1d"
+   ],
+   "gen": [],
+   "goal": "|- ( ph -> ( ( ps -> ch ) -> ( th -> ch ) ) )",
+   "hyps": [
+    "|- ( ph -> ( th -> ps ) )"
+   ],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_56",
+   "uses": 5,
+   "body": "(anmp #0 rb-ax1)",
+   "tree": "(anmp #0 rb-ax1)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( -. ( ph \\/ ps ) \\/ ( ph \\/ ch ) )",
+   "hyps": [
+    "|- ( -. ps \\/ ch )"
+   ],
+   "proof_len": 18
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_57",
+   "uses": 3,
+   "body": "(fn_1 merco1 merco1lem11 #0)",
+   "tree": "(ax-mp (ax-mp #0 merco1lem11) merco1)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+   "hyps": [
+    "|- ( ch -> ph )"
+   ],
+   "proof_len": 48
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_58",
+   "uses": 2,
+   "body": "(fn_14 #0 impsingle (fn_36 impsingle fn_2))",
+   "tree": "(ax-mp #0 (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))) impsingle) impsingle) impsingle)))) impsingle) impsingle) impsingle) impsingle))))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( th -> ch ) )",
+   "hyps": [
+    "|- ( ( ta -> ph ) -> ( th -> ch ) )"
+   ],
+   "proof_len": 1763
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_59",
+   "uses": 3,
+   "body": "(fn_1 merco1lem9 merco1 #0)",
+   "tree": "(ax-mp (ax-mp #0 merco1) merco1lem9)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ps ) -> ps )",
+   "hyps": [
+    "|- ( ( ( ( ps -> ch ) -> ( ( ph -> ps ) -> F. ) ) -> th ) -> ph )"
+   ],
+   "proof_len": 52
+  },
+  {
+   "status": "ok",
+   "dv": [
+    [
+     "ch",
+     "x"
+    ]
+   ],
+   "name": "fn_60",
+   "uses": 3,
+   "body": "(bitri (exbii #0) 19.41v)",
+   "tree": "(bitri (exbii #0) 19.41v)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( E. x ph <-> ( E. x ps /\\ ch ) )",
+   "hyps": [
+    "|- ( ph <-> ( ps /\\ ch ) )"
+   ],
+   "proof_len": 25
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_61",
+   "uses": 5,
+   "body": "(nic-mp #1 (nic-imp #0))",
+   "tree": "(nic-mp #1 (nic-imp #0))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -/\\ ps )",
+   "hyps": [
+    "|- ( ph -/\\ ( ch -/\\ th ) )",
+    "|- ( ps -/\\ ch )"
+   ],
+   "proof_len": 17
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_62",
+   "uses": 3,
+   "body": "(impbii (a1i #1) (a1i #0))",
+   "tree": "(impbii (a1i #1) (a1i #0))",
+   "match": [
+    "2th"
+   ],
+   "gen": [],
+   "goal": "|- ( ph <-> ps )",
+   "hyps": [
+    "|- ph",
+    "|- ps"
+   ],
+   "proof_len": 11
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_63",
+   "uses": 3,
+   "body": "(mpbir (bitri hadrot #1) #0)",
+   "tree": "(mpbir (bitri hadrot #1) #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ph",
+   "hyps": [
+    "|- ( ph <-> ( hadd ( ps , ch , th ) <-> ta ) )",
+    "|- ( hadd ( ch , th , ps ) <-> ta )"
+   ],
+   "proof_len": 24
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_64",
+   "uses": 3,
+   "body": "(impd (syld #1 (expd #0)))",
+   "tree": "(impd (syld #1 (expd #0)))",
+   "match": [
+    "syland"
+   ],
+   "gen": [],
+   "goal": "|- ( ph -> ( ( ps /\\ ch ) -> th ) )",
+   "hyps": [
+    "|- ( ph -> ( ( ta /\\ ch ) -> th ) )",
+    "|- ( ph -> ( ps -> ta ) )"
+   ],
+   "proof_len": 19
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_65",
+   "uses": 3,
+   "body": "(bitri (xchbinx df-xor #1) #0)",
+   "tree": "(bitri (xchbinx df-xor #1) #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph \\/_ ps ) <-> ch )",
+   "hyps": [
+    "|- ( -. th <-> ch )",
+    "|- ( ( ph <-> ps ) <-> th )"
+   ],
+   "proof_len": 20
+  },
+  {
+   "status": "unify_fail",
+   "err": "occurs",
+   "name": "fn_66",
+   "uses": 2,
+   "body": "(mp2 #1 #0 #0)",
+   "tree": "(mp2 #1 #0 #0)",
+   "match": [],
+   "gen": []
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_67",
+   "uses": 4,
+   "body": "(fn_0 minimp)",
+   "tree": "(ax-mp minimp minimp)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ps ) -> ( ( ( ch -> ph ) -> ( ps -> th ) ) -> ( ph -> th ) ) )",
+   "hyps": [],
+   "proof_len": 61
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_68",
+   "uses": 4,
+   "body": "(fn_19 minimp)",
+   "tree": "(mp2 minimp minimp minimp)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ( ph -> ps ) -> ( ( ( ch -> th ) -> ( ( ( ta -> ch ) -> ( th -> et ) ) -> ( ch -> et ) ) ) -> ze ) ) -> ( ps -> ze ) )",
+   "hyps": [],
+   "proof_len": 108
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_69",
+   "uses": 4,
+   "body": "(nic-bi2 nic-dfim)",
+   "tree": "(nic-bi2 nic-dfim)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ps ) -/\\ ( ( ph -/\\ ( ps -/\\ ps ) ) -/\\ ( ph -/\\ ( ps -/\\ ps ) ) ) )",
+   "hyps": [],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_70",
+   "uses": 4,
+   "body": "(jaoi id #0)",
+   "tree": "(jaoi id #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph \\/ ps ) -> ph )",
+   "hyps": [
+    "|- ( ps -> ph )"
+   ],
+   "proof_len": 7
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_71",
+   "uses": 4,
+   "body": "(xchbinx df-nan #0)",
+   "tree": "(xchbinx df-nan #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -/\\ ps ) <-> -. ch )",
+   "hyps": [
+    "|- ( ( ph /\\ ps ) <-> ch )"
+   ],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [
+    [
+     "ph",
+     "x"
+    ]
+   ],
+   "name": "fn_72",
+   "uses": 4,
+   "body": "(eximdh ax-5 #0)",
+   "tree": "(eximdh ax-5 #0)",
+   "match": [
+    "eximdv"
+   ],
+   "gen": [],
+   "goal": "|- ( ph -> ( E. x ps -> E. x ch ) )",
+   "hyps": [
+    "|- ( ph -> ( ps -> ch ) )"
+   ],
+   "proof_len": 9
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_73",
+   "uses": 4,
+   "body": "(ax-mp #0 meredith)",
+   "tree": "(ax-mp #0 meredith)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+   "hyps": [
+    "|- ( ( ( ( ps -> th ) -> ( -. ta -> -. ch ) ) -> ta ) -> ph )"
+   ],
+   "proof_len": 28
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_74",
+   "uses": 4,
+   "body": "(tbwsyl tbw-ax1 #0)",
+   "tree": "(tbwsyl tbw-ax1 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ps ) -> ch )",
+   "hyps": [
+    "|- ( ( ( ps -> th ) -> ( ph -> th ) ) -> ch )"
+   ],
+   "proof_len": 17
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_75",
+   "uses": 4,
+   "body": "(fn_27 19.26 #0)",
+   "tree": "(bitri (albii #0) 19.26)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( A. x ph <-> ( A. x ps /\\ A. x ch ) )",
+   "hyps": [
+    "|- ( ph <-> ( ps /\\ ch ) )"
+   ],
+   "proof_len": 27
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_76",
+   "uses": 4,
+   "body": "(com45 (com4l #0))",
+   "tree": "(com45 (com4l #0))",
+   "match": [
+    "com5l"
+   ],
+   "gen": [],
+   "goal": "|- ( ph -> ( ps -> ( ch -> ( th -> ( ta -> et ) ) ) ) )",
+   "hyps": [
+    "|- ( ta -> ( ph -> ( ps -> ( ch -> ( th -> et ) ) ) ) )"
+   ],
+   "proof_len": 16
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_77",
+   "uses": 4,
+   "body": "(nic-iimp1 #0 nic-id)",
+   "tree": "(nic-iimp1 #0 nic-id)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -/\\ ps )",
+   "hyps": [
+    "|- ( ps -/\\ ( ( ph -/\\ ph ) -/\\ ch ) )"
+   ],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_78",
+   "uses": 2,
+   "body": "(3bitr4i (anbi2i con34b) dfbi2 #0)",
+   "tree": "(3bitr4i (anbi2i con34b) dfbi2 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph <-> ps ) <-> ch )",
+   "hyps": [
+    "|- ( ch <-> ( ( ph -> ps ) /\\ ( -. ph -> -. ps ) ) )"
+   ],
+   "proof_len": 40
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_79",
+   "uses": 3,
+   "body": "(bianbi #0 #0)",
+   "tree": "(bianbi #0 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph <-> ( ( ph /\\ ps ) /\\ ps ) )",
+   "hyps": [
+    "|- ( ph <-> ( ph /\\ ps ) )"
+   ],
+   "proof_len": 9
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_80",
+   "uses": 2,
+   "body": "(fn_1 #1 #0 (fn_36 merco1lem5 merco1lem3))",
+   "tree": "(ax-mp (ax-mp (ax-mp (ax-mp merco1lem5 merco1lem3) merco1lem5) #0) #1)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ph",
+   "hyps": [
+    "|- ( ( ps -> ( ( ( ( ps -> F. ) -> ch ) -> F. ) -> th ) ) -> ta )",
+    "|- ( ta -> ph )"
+   ],
+   "proof_len": 116
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_81",
+   "uses": 4,
+   "body": "(impbii (jca #2 #1) #0)",
+   "tree": "(impbii (jca #2 #1) #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph <-> ( ps /\\ ch ) )",
+   "hyps": [
+    "|- ( ( ps /\\ ch ) -> ph )",
+    "|- ( ph -> ch )",
+    "|- ( ph -> ps )"
+   ],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_82",
+   "uses": 3,
+   "body": "(fn_47 #0 #1 #0)",
+   "tree": "(bitr4i (xchbinx #0 #1) #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph <-> ph )",
+   "hyps": [
+    "|- ( ph <-> -. ps )",
+    "|- ( ps <-> ps )"
+   ],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_83",
+   "uses": 4,
+   "body": "(3bitr4i (notbii #2) #1 #0)",
+   "tree": "(3bitr4i (notbii #2) #1 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph <-> ps )",
+   "hyps": [
+    "|- ( ps <-> -. ch )",
+    "|- ( ph <-> -. th )",
+    "|- ( th <-> ch )"
+   ],
+   "proof_len": 13
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_84",
+   "uses": 2,
+   "body": "(3bitr4i #1 #0 (fn_30 #0))",
+   "tree": "(3bitr4i #1 #0 (orbi12i #0 #0))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph <-> ( ph \\/ ph ) )",
+   "hyps": [
+    "|- ( ph <-> ps )",
+    "|- ( ps <-> ( ps \\/ ps ) )"
+   ],
+   "proof_len": 18
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_85",
+   "uses": 2,
+   "body": "(3bitr3i (anbi1i #1) #0 #0)",
+   "tree": "(3bitr3i (anbi1i #1) #0 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph <-> ph )",
+   "hyps": [
+    "|- ( ( ps /\\ ch ) <-> ph )",
+    "|- ( ps <-> ps )"
+   ],
+   "proof_len": 16
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_86",
+   "uses": 2,
+   "body": "(3bitr4i #1 (albii #0) #0)",
+   "tree": "(3bitr4i #1 (albii #0) #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( A. x ph <-> ph )",
+   "hyps": [
+    "|- ( ph <-> ps )",
+    "|- ( A. x ps <-> ps )"
+   ],
+   "proof_len": 16
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_87",
+   "uses": 2,
+   "body": "(3bitr4i #1 #0 (fn_25 #0))",
+   "tree": "(3bitr4i #1 #0 (anbi12i #0 #0))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph <-> ( ph /\\ ph ) )",
+   "hyps": [
+    "|- ( ph <-> ps )",
+    "|- ( ps <-> ( ps /\\ ps ) )"
+   ],
+   "proof_len": 18
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_88",
+   "uses": 3,
+   "body": "(fn_15 simpl)",
+   "tree": "(a2i (a1i simpl))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ( ps /\\ ch ) ) -> ( ph -> ps ) )",
+   "hyps": [],
+   "proof_len": 16
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_89",
+   "uses": 3,
+   "body": "(bicomd ibar)",
+   "tree": "(bicomd ibar)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -> ( ( ph /\\ ps ) <-> ps ) )",
+   "hyps": [],
+   "proof_len": 9
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_90",
+   "uses": 2,
+   "body": "(fn_31 orc orel2)",
+   "tree": "(impbid orel2 (a1i orc))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( -. ph -> ( ( ps \\/ ph ) <-> ps ) )",
+   "hyps": [],
+   "proof_len": 21
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_91",
+   "uses": 2,
+   "body": "(bitr4i df-nan imnan)",
+   "tree": "(bitr4i df-nan imnan)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -/\\ ps ) <-> ( ph -> -. ps ) )",
+   "hyps": [],
+   "proof_len": 18
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_92",
+   "uses": 2,
+   "body": "(luklem1 luklem2 fn_7)",
+   "tree": "(luklem1 luklem2 (luklem1 (ax-mp (ax-mp luk-2 (ax-mp luk-2 luklem3)) luk-1) luk-2))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( -. ph -> -. ps ) -> ( ps -> ph ) )",
+   "hyps": [],
+   "proof_len": 201
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_93",
+   "uses": 3,
+   "body": "(anbi2i df-nan)",
+   "tree": "(anbi2i df-nan)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph /\\ ( ps -/\\ ch ) ) <-> ( ph /\\ -. ( ps /\\ ch ) ) )",
+   "hyps": [],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_94",
+   "uses": 3,
+   "body": "(fn_41 lukshef-ax1)",
+   "tree": "(nic-mp lukshef-ax1 lukshef-ax1)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -/\\ ( ps -/\\ ( ps -/\\ ps ) ) ) -/\\ ( ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) -/\\ ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) ) )",
+   "hyps": [],
+   "proof_len": 80
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_95",
+   "uses": 3,
+   "body": "(rblem7 rb-imdf)",
+   "tree": "(rblem7 rb-imdf)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( -. ( -. ph \\/ ps ) \\/ ( ph -> ps ) )",
+   "hyps": [],
+   "proof_len": 11
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_96",
+   "uses": 3,
+   "body": "(biimpi 19.35)",
+   "tree": "(biimpi 19.35)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( E. x ( ph -> ps ) -> ( A. x ph -> E. x ps ) )",
+   "hyps": [],
+   "proof_len": 17
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_97",
+   "uses": 3,
+   "body": "(ja #0 id)",
+   "tree": "(ja #0 id)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ps ) -> ps )",
+   "hyps": [
+    "|- ( -. ph -> ps )"
+   ],
+   "proof_len": 7
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_98",
+   "uses": 3,
+   "body": "(jaoi #0 id)",
+   "tree": "(jaoi #0 id)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph \\/ ps ) -> ps )",
+   "hyps": [
+    "|- ( ph -> ps )"
+   ],
+   "proof_len": 7
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_99",
+   "uses": 3,
+   "body": "(nic-mp #0 fn_38)",
+   "tree": "(nic-mp #0 (nic-bi1 nic-dfim))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ( ph -/\\ ( ps -/\\ ps ) )"
+   ],
+   "proof_len": 25
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_100",
+   "uses": 3,
+   "body": "(ad3antrrr (fn_9 #0))",
+   "tree": "(ad3antrrr (imp (a1d #0)))",
+   "match": [
+    "ad4antr"
+   ],
+   "gen": [],
+   "goal": "|- ( ( ( ( ( ph /\\ ps ) /\\ ch ) /\\ th ) /\\ ta ) -> et )",
+   "hyps": [
+    "|- ( ph -> et )"
+   ],
+   "proof_len": 17
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_101",
+   "uses": 3,
+   "body": "(imp31 (imp #0))",
+   "tree": "(imp31 (imp #0))",
+   "match": [
+    "imp41"
+   ],
+   "gen": [],
+   "goal": "|- ( ( ( ( ph /\\ ps ) /\\ ch ) /\\ th ) -> ta )",
+   "hyps": [
+    "|- ( ph -> ( ps -> ( ch -> ( th -> ta ) ) ) )"
+   ],
+   "proof_len": 16
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_102",
+   "uses": 3,
+   "body": "(ax-mp meredith #0)",
+   "tree": "(ax-mp meredith #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ph",
+   "hyps": [
+    "|- ( ( ( ( ( ( ps -> ch ) -> ( -. th -> -. ta ) ) -> th ) -> et ) -> ( ( et -> ps ) -> ( ta -> ps ) ) ) -> ph )"
+   ],
+   "proof_len": 30
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_103",
+   "uses": 3,
+   "body": "(ax-mp #0 minimp-syllsimp)",
+   "tree": "(ax-mp #0 minimp-syllsimp)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ( ( ch -> ph ) -> ps )"
+   ],
+   "proof_len": 14
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_104",
+   "uses": 3,
+   "body": "(fn_13 #0 merco1)",
+   "tree": "(ax-mp (ax-mp #0 merco1) merco1)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( th -> ch ) )",
+   "hyps": [
+    "|- ( ( ( ( ps -> ta ) -> ( ph -> F. ) ) -> et ) -> ( ( ch -> ze ) -> ( th -> F. ) ) )"
+   ],
+   "proof_len": 75
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_105",
+   "uses": 3,
+   "body": "(orri (con1i #0))",
+   "tree": "(orri (con1i #0))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph \\/ ps )",
+   "hyps": [
+    "|- ( -. ps -> ph )"
+   ],
+   "proof_len": 7
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_106",
+   "uses": 3,
+   "body": "(ex (imp4b #0))",
+   "tree": "(ex (imp4b #0))",
+   "match": [
+    "imp4a"
+   ],
+   "gen": [],
+   "goal": "|- ( ph -> ( ps -> ( ( ch /\\ th ) -> ta ) ) )",
+   "hyps": [
+    "|- ( ph -> ( ps -> ( ch -> ( th -> ta ) ) ) )"
+   ],
+   "proof_len": 15
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_107",
+   "uses": 3,
+   "body": "(bicomi (con2bii #0))",
+   "tree": "(bicomi (con2bii #0))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( -. ph <-> ps )",
+   "hyps": [
+    "|- ( ph <-> -. ps )"
+   ],
+   "proof_len": 8
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_108",
+   "uses": 2,
+   "body": "(fn_74 (ax-mp #0 tbw-ax1))",
+   "tree": "(tbwsyl tbw-ax1 (ax-mp #0 tbw-ax1))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ps ) -> ( ch -> ( ph -> th ) ) )",
+   "hyps": [
+    "|- ( ch -> ( ps -> th ) )"
+   ],
+   "proof_len": 48
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_109",
+   "uses": 3,
+   "body": "(syl #0 biorf)",
+   "tree": "(syl #0 biorf)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -> ( ps <-> ( ch \\/ ps ) ) )",
+   "hyps": [
+    "|- ( ph -> -. ch )"
+   ],
+   "proof_len": 13
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_110",
+   "uses": 2,
+   "body": "(fn_1 tbw-ax1 #0 tbw-negdf)",
+   "tree": "(ax-mp (ax-mp tbw-negdf #0) tbw-ax1)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+   "hyps": [
+    "|- ( ( ( ( -. th -> ( th -> F. ) ) -> ( ( ( th -> F. ) -> -. th ) -> F. ) ) -> F. ) -> ( ch -> ph ) )"
+   ],
+   "proof_len": 39
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_111",
+   "uses": 3,
+   "body": "(rbsyl rb-ax2 #0)",
+   "tree": "(rbsyl rb-ax2 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph \\/ ( ps \\/ ch ) )",
+   "hyps": [
+    "|- ( ph \\/ ( ch \\/ ps ) )"
+   ],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_112",
+   "uses": 2,
+   "body": "(fn_14 merco2 merco2 #0)",
+   "tree": "(ax-mp merco2 (ax-mp merco2 (ax-mp merco2 (ax-mp (ax-mp (ax-mp #0 merco2) merco2) merco2))))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) )",
+   "hyps": [
+    "|- ( ( ( ch -> ( th -> ps ) ) -> ta ) -> ( ( F. -> et ) -> ( ( F. -> ze ) -> ph ) ) )"
+   ],
+   "proof_len": 475
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_113",
+   "uses": 2,
+   "body": "(syl 19.29r (eximi #0))",
+   "tree": "(syl 19.29r (eximi #0))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( E. x ph /\\ A. x ps ) -> E. x ch )",
+   "hyps": [
+    "|- ( ( ph /\\ ps ) -> ch )"
+   ],
+   "proof_len": 27
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_114",
+   "uses": 2,
+   "body": "(xchbinxr df-ex (albii #0))",
+   "tree": "(xchbinxr df-ex (albii #0))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( E. x ph <-> -. A. x ps )",
+   "hyps": [
+    "|- ( ps <-> -. ph )"
+   ],
+   "proof_len": 20
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_115",
+   "uses": 2,
+   "body": "(fn_15 (ja #0 falim))",
+   "tree": "(a2i (a1i (ja #0 falim)))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ( ps -> F. ) ) -> ( ph -> ch ) )",
+   "hyps": [
+    "|- ( -. ps -> ch )"
+   ],
+   "proof_len": 20
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_116",
+   "uses": 2,
+   "body": "(mpbi (bicomi #0) nanbi)",
+   "tree": "(mpbi (bicomi #0) nanbi)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ph -/\\ ph ) -/\\ ( ps -/\\ ps ) ) )",
+   "hyps": [
+    "|- ( ps <-> ph )"
+   ],
+   "proof_len": 22
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_117",
+   "uses": 2,
+   "body": "(fn_47 df-fal #0 df-nor)",
+   "tree": "(bitr4i (xchbinx df-nor #0) df-fal)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -\\/ ps ) <-> F. )",
+   "hyps": [
+    "|- ( ( ph \\/ ps ) <-> T. )"
+   ],
+   "proof_len": 20
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_118",
+   "uses": 2,
+   "body": "(jca #0 #0)",
+   "tree": "(jca #0 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -> ( ps /\\ ps ) )",
+   "hyps": [
+    "|- ( ph -> ps )"
+   ],
+   "proof_len": 6
+  },
+  {
+   "status": "unify_fail",
+   "err": "occurs",
+   "name": "fn_119",
+   "uses": 3,
+   "body": "(fn_46 #1 (fn_0 #0))",
+   "tree": "(ax-mp #1 (ax-mp (ax-mp #0 #0) #1))",
+   "match": [],
+   "gen": []
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_120",
+   "uses": 2,
+   "body": "(orim12i #0 #0)",
+   "tree": "(orim12i #0 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph \\/ ph ) -> ( ps \\/ ps ) )",
+   "hyps": [
+    "|- ( ph -> ps )"
+   ],
+   "proof_len": 7
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_121",
+   "uses": 3,
+   "body": "(bitri #1 (anbi2i #0))",
+   "tree": "(bitri #1 (anbi2i #0))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph <-> ( ps /\\ ch ) )",
+   "hyps": [
+    "|- ( th <-> ch )",
+    "|- ( ph <-> ( ps /\\ th ) )"
+   ],
+   "proof_len": 14
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_122",
+   "uses": 3,
+   "body": "(bitri #1 (orbi2i #0))",
+   "tree": "(bitri #1 (orbi2i #0))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph <-> ( ps \\/ ch ) )",
+   "hyps": [
+    "|- ( th <-> ch )",
+    "|- ( ph <-> ( ps \\/ th ) )"
+   ],
+   "proof_len": 14
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_123",
+   "uses": 3,
+   "body": "(fn_1 #1 ax-1 #0)",
+   "tree": "(ax-mp (ax-mp #0 ax-1) #1)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ph",
+   "hyps": [
+    "|- ps",
+    "|- ( ( ch -> ps ) -> ph )"
+   ],
+   "proof_len": 15
+  },
+  {
+   "status": "unify_fail",
+   "err": "occurs",
+   "name": "fn_124",
+   "uses": 3,
+   "body": "(fn_13 (fn_0 #1) #0)",
+   "tree": "(ax-mp (ax-mp (ax-mp #1 #1) #0) #0)",
+   "match": [],
+   "gen": []
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_125",
+   "uses": 3,
+   "body": "(bitr4i #1 (imbi2i #0))",
+   "tree": "(bitr4i #1 (imbi2i #0))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph <-> ( ps -> ch ) )",
+   "hyps": [
+    "|- ( ch <-> th )",
+    "|- ( ph <-> ( ps -> th ) )"
+   ],
+   "proof_len": 14
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_126",
+   "uses": 3,
+   "body": "(fn_1 meredith #1 #0)",
+   "tree": "(ax-mp (ax-mp #0 #1) meredith)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+   "hyps": [
+    "|- th",
+    "|- ( th -> ( ( ( ( ps -> ta ) -> ( -. et -> -. ch ) ) -> et ) -> ph ) )"
+   ],
+   "proof_len": 44
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_127",
+   "uses": 2,
+   "body": "(3bitri dfbi1 (notbii #1) #0)",
+   "tree": "(3bitri dfbi1 (notbii #1) #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph <-> ps ) <-> ch )",
+   "hyps": [
+    "|- ( -. th <-> ch )",
+    "|- ( ( ( ph -> ps ) -> -. ( ps -> ph ) ) <-> th )"
+   ],
+   "proof_len": 31
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_128",
+   "uses": 3,
+   "body": "(syl6c #1 #0 imim2)",
+   "tree": "(syl6c #1 #0 imim2)",
+   "match": [
+    "syldd"
+   ],
+   "gen": [],
+   "goal": "|- ( ph -> ( ps -> ( ch -> th ) ) )",
+   "hyps": [
+    "|- ( ph -> ( ps -> ( ch -> ta ) ) )",
+    "|- ( ph -> ( ps -> ( ta -> th ) ) )"
+   ],
+   "proof_len": 18
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_129",
+   "uses": 2,
+   "body": "(pm2.61ian (fn_28 #1) (adantrl #0))",
+   "tree": "(pm2.61ian (sylan2 simpl #1) (adantrl #0))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph /\\ ps ) -> ch )",
+   "hyps": [
+    "|- ( ( -. th /\\ ps ) -> ch )",
+    "|- ( ( th /\\ ph ) -> ch )"
+   ],
+   "proof_len": 24
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_130",
+   "uses": 2,
+   "body": "(impbii #1 (syl #0 19.38))",
+   "tree": "(impbii #1 (syl #0 19.38))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( A. x ( ph -> ps ) <-> ch )",
+   "hyps": [
+    "|- ( ch -> ( E. x ph -> A. x ps ) )",
+    "|- ( A. x ( ph -> ps ) -> ch )"
+   ],
+   "proof_len": 27
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_131",
+   "uses": 2,
+   "body": "(nic-ich (nic-imp #1) (nic-imp #0))",
+   "tree": "(nic-ich (nic-imp #1) (nic-imp #0))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ch -/\\ th ) -/\\ ( ch -/\\ th ) ) )",
+   "hyps": [
+    "|- ( ch -/\\ ( ph -/\\ ta ) )",
+    "|- ( th -/\\ ( ps -/\\ et ) )"
+   ],
+   "proof_len": 22
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_132",
+   "uses": 2,
+   "body": "(fn_17 df-nf (imbi12d #1 #0))",
+   "tree": "(3bitr4g (imbi12d #1 #0) df-nf df-nf)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -> ( F/ x ps <-> F/ y ch ) )",
+   "hyps": [
+    "|- ( ph -> ( A. x ps <-> A. y ch ) )",
+    "|- ( ph -> ( E. x ps <-> E. y ch ) )"
+   ],
+   "proof_len": 44
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_133",
+   "uses": 3,
+   "body": "(3bitri #1 #0 fn_3)",
+   "tree": "(3bitri #1 #0 (impbii pm1.4 pm1.4))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph <-> ( ps \\/ ch ) )",
+   "hyps": [
+    "|- ( th <-> ( ch \\/ ps ) )",
+    "|- ( ph <-> th )"
+   ],
+   "proof_len": 24
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_134",
+   "uses": 2,
+   "body": "(fn_40 (fn_1 merco1lem12 #1 #0))",
+   "tree": "(ax-mp (ax-mp (ax-mp #0 #1) merco1lem12) merco1)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )",
+   "hyps": [
+    "|- th",
+    "|- ( th -> ( ch -> ph ) )"
+   ],
+   "proof_len": 54
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_135",
+   "uses": 2,
+   "body": "(3anbi123i #1 #0 #0)",
+   "tree": "(3anbi123i #1 #0 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph /\\ ps /\\ ps ) <-> ( ch /\\ th /\\ th ) )",
+   "hyps": [
+    "|- ( ps <-> th )",
+    "|- ( ph <-> ch )"
+   ],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_136",
+   "uses": 2,
+   "body": "(3imtr4g #1 #0 #0)",
+   "tree": "(3imtr4g #1 #0 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -> ( ps -> ps ) )",
+   "hyps": [
+    "|- ( ps <-> ch )",
+    "|- ( ph -> ( ch -> ch ) )"
+   ],
+   "proof_len": 9
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_137",
+   "uses": 3,
+   "body": "(syl3anc #2 #1 simp3 #0)",
+   "tree": "(syl3anc #2 #1 simp3 #0)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph /\\ ps /\\ ch ) -> th )",
+   "hyps": [
+    "|- ( ( ta /\\ et /\\ ch ) -> th )",
+    "|- ( ( ph /\\ ps /\\ ch ) -> et )",
+    "|- ( ( ph /\\ ps /\\ ch ) -> ta )"
+   ],
+   "proof_len": 16
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_138",
+   "uses": 2,
+   "body": "(impbid (expcom #2) (jaod #1 #0))",
+   "tree": "(impbid (expcom #2) (jaod #1 #0))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -> ( ps <-> ( ch \\/ th ) ) )",
+   "hyps": [
+    "|- ( ph -> ( th -> ps ) )",
+    "|- ( ph -> ( ch -> ps ) )",
+    "|- ( ( ps /\\ ph ) -> ( ch \\/ th ) )"
+   ],
+   "proof_len": 20
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_139",
+   "uses": 2,
+   "body": "(a1i id)",
+   "tree": "(a1i id)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -> ( ps -> ps ) )",
+   "hyps": [],
+   "proof_len": 7
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_140",
+   "uses": 2,
+   "body": "(fn_29 jarr)",
+   "tree": "(syl jarr ax-2)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ( ps -> ch ) -> ( ps -> th ) ) )",
+   "hyps": [],
+   "proof_len": 30
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_141",
+   "uses": 2,
+   "body": "(notbid id)",
+   "tree": "(notbid id)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph <-> ps ) -> ( -. ph <-> -. ps ) )",
+   "hyps": [],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_142",
+   "uses": 2,
+   "body": "(bibi1i bicom)",
+   "tree": "(bibi1i bicom)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ( ph <-> ps ) <-> ch ) <-> ( ( ps <-> ph ) <-> ch ) )",
+   "hyps": [],
+   "proof_len": 11
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_143",
+   "uses": 2,
+   "body": "(fn_15 simpr)",
+   "tree": "(a2i (a1i simpr))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ( ps /\\ ch ) ) -> ( ph -> ch ) )",
+   "hyps": [],
+   "proof_len": 16
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_144",
+   "uses": 2,
+   "body": "(olcd pm2.46)",
+   "tree": "(olcd pm2.46)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( -. ( ph \\/ ps ) -> ( ch \\/ -. ps ) )",
+   "hyps": [],
+   "proof_len": 11
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_145",
+   "uses": 2,
+   "body": "(bicomd biorf)",
+   "tree": "(bicomd biorf)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( -. ph -> ( ( ph \\/ ps ) <-> ps ) )",
+   "hyps": [],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_146",
+   "uses": 2,
+   "body": "(a1i simpl)",
+   "tree": "(a1i simpl)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ph -> ( ( ps /\\ ch ) -> ps ) )",
+   "hyps": [],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_147",
+   "uses": 2,
+   "body": "(bibi1i xnor)",
+   "tree": "(bibi1i xnor)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ( ph <-> ps ) <-> ch ) <-> ( -. ( ph \\/_ ps ) <-> ch ) )",
+   "hyps": [],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_148",
+   "uses": 2,
+   "body": "(bitru id)",
+   "tree": "(bitru id)",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph -> ph ) <-> T. )",
+   "hyps": [],
+   "proof_len": 6
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "name": "fn_149",
+   "uses": 2,
+   "body": "(bitru fn_11)",
+   "tree": "(bitru (impbii id id))",
+   "match": [],
+   "gen": [],
+   "goal": "|- ( ( ph <-> ph ) <-> T. )",
+   "hyps": [],
+   "proof_len": 11
+  }
+ ],
+ "base": [
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [
+    "impsingle-step8"
+   ],
+   "gen": [],
+   "body": "(ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))) impsingle) impsingle) impsingle)))",
+   "uses": 6,
+   "goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( ps -> ch ) )",
+   "hyps": [],
+   "proof_len": 507
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))) impsingle) impsingle) impsingle))",
+   "uses": 6,
+   "goal": "|- ( ph -> ( ( ( ps -> ch ) -> th ) -> ( ch -> th ) ) )",
+   "hyps": [],
+   "proof_len": 443
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))) impsingle) impsingle) impsingle)",
+   "uses": 6,
+   "goal": "|- ( ( ( ph -> ( ps -> ch ) ) -> ( th -> ( ch -> ta ) ) ) -> ( et -> ( th -> ( ch -> ta ) ) ) )",
+   "hyps": [],
+   "proof_len": 361
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))) impsingle) impsingle)",
+   "uses": 6,
+   "goal": "|- ( ( ( ph -> ( ps -> ch ) ) -> ( th -> ps ) ) -> ( ta -> ( th -> ps ) ) )",
+   "hyps": [],
+   "proof_len": 311
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [
+    "orcom"
+   ],
+   "gen": [],
+   "body": "(impbii pm1.4 pm1.4)",
+   "uses": 30,
+   "goal": "|- ( ( ph \\/ ps ) <-> ( ps \\/ ph ) )",
+   "hyps": [],
+   "proof_len": 13
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [
+    "cadan"
+   ],
+   "gen": [],
+   "body": "(bitr4i (3bitri (3bitr4i df-3or cador (orbi1i andi)) ordir (anbi12i ordi (bitr4i (impbii pm1.4 pm1.4) (mpbi animorl pm4.72)))) df-3an)",
+   "uses": 4,
+   "goal": "|- ( cadd ( ph , ps , ch ) <-> ( ( ph \\/ ps ) /\\ ( ph \\/ ch ) /\\ ( ps \\/ ch ) ) )",
+   "hyps": [],
+   "proof_len": 255
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))) impsingle)",
+   "uses": 6,
+   "goal": "|- ( ( ( ph -> ps ) -> ( ps -> ch ) ) -> ( th -> ( ps -> ch ) ) )",
+   "hyps": [],
+   "proof_len": 269
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [
+    "anass"
+   ],
+   "gen": [],
+   "body": "(impbii (anassrs id) (anasss id))",
+   "uses": 13,
+   "goal": "|- ( ( ( ph /\\ ps ) /\\ ch ) <-> ( ph /\\ ( ps /\\ ch ) ) )",
+   "hyps": [],
+   "proof_len": 41
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle)))",
+   "uses": 7,
+   "goal": "|- ( ( ( ph -> ps ) -> ph ) -> ( ch -> ph ) )",
+   "hyps": [],
+   "proof_len": 237
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(3bitri (3bitr4i df-3or cador (orbi1i andi)) ordir (anbi12i ordi (bitr4i (impbii pm1.4 pm1.4) (mpbi animorl pm4.72))))",
+   "uses": 4,
+   "goal": "|- ( cadd ( ph , ps , ch ) <-> ( ( ( ph \\/ ps ) /\\ ( ph \\/ ch ) ) /\\ ( ps \\/ ch ) ) )",
+   "hyps": [],
+   "proof_len": 219
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp impsingle (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))) impsingle) impsingle) impsingle))))",
+   "uses": 3,
+   "goal": "|- ( ph -> ( ( ph -> ps ) -> ( ch -> ps ) ) )",
+   "hyps": [],
+   "proof_len": 971
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp (ax-mp (ax-mp peirce (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp ax-1 imim1)) (ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1)))",
+   "uses": 3,
+   "goal": "|- ( ( ph -> ( ps -> ch ) ) -> ( ps -> ( ph -> ch ) ) )",
+   "hyps": [],
+   "proof_len": 548
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [
+    "luklem4"
+   ],
+   "gen": [],
+   "body": "(luklem1 (ax-mp (ax-mp luk-2 (ax-mp luk-2 luklem3)) luk-1) luk-2)",
+   "uses": 6,
+   "goal": "|- ( ( ( ( -. ph -> ph ) -> ph ) -> ps ) -> ps )",
+   "hyps": [],
+   "proof_len": 148
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))",
+   "uses": 7,
+   "goal": "|- ( ph -> ( ( ( ps -> ch ) -> ps ) -> ( th -> ps ) ) )",
+   "hyps": [],
+   "proof_len": 173
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(anmp rb-imdf (anmp (anmp (anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) rblem3) rb-ax2) rblem5))",
+   "uses": 4,
+   "goal": "|- ( -. ( ph -> ps ) \\/ ( -. ph \\/ ps ) )",
+   "hyps": [],
+   "proof_len": 463
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp imim1 imim1)",
+   "uses": 18,
+   "goal": "|- ( ( ( ( ph -> ps ) -> ( ch -> ps ) ) -> th ) -> ( ( ch -> ph ) -> th ) )",
+   "hyps": [],
+   "proof_len": 43
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(rbsyl rb-ax4 rb-ax3)",
+   "uses": 18,
+   "goal": "|- ( -. ph \\/ ph )",
+   "hyps": [],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingl",
+   "uses": 2,
+   "goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ( ( ps -> ta ) -> th ) -> ( ch -> th ) ) )",
+   "hyps": [],
+   "proof_len": 1745
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(anmp (rbsyl rb-ax4 rb-ax3) rb-ax2)",
+   "uses": 9,
+   "goal": "|- ( ph \\/ -. ph )",
+   "hyps": [],
+   "proof_len": 25
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))) i",
+   "uses": 2,
+   "goal": "|- ( ph -> ( ( ( ps -> ch ) -> ( th -> ta ) ) -> ( ( ( ch -> et ) -> ta ) -> ( th -> ta ) ) ) )",
+   "hyps": [],
+   "proof_len": 1673
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp luk-2 (ax-mp luk-2 luklem3)) luk-1)",
+   "uses": 6,
+   "goal": "|- ( ( ( ( -. ph -> ph ) -> ph ) -> ps ) -> ( ch -> ps ) )",
+   "hyps": [],
+   "proof_len": 126
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(anmp (anmp (anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) rblem3) rb-ax2) rblem5)",
+   "uses": 4,
+   "goal": "|- ( -. -. ( -. ph \\/ ps ) \\/ ph )",
+   "hyps": [],
+   "proof_len": 108
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))) impsingle) impsing",
+   "uses": 2,
+   "goal": "|- ( ( ( ph -> ( ps -> ch ) ) -> ( th -> ( ( ( ch -> ta ) -> et ) -> ( ze -> et ) ) ) ) -> ( si -> ( th -> ( ( ( ch -> ta ) -> et ) -> ( ze -> et ) ) ) ) )",
+   "hyps": [],
+   "proof_len": 1539
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))) impsingle) impsingle) imp",
+   "uses": 2,
+   "goal": "|- ( ( ( ph -> ( ( ( ps -> ch ) -> th ) -> ( ta -> th ) ) ) -> ( et -> ps ) ) -> ( ze -> ( et -> ps ) ) )",
+   "hyps": [],
+   "proof_len": 1465
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(anbi12i ordi (bitr4i (impbii pm1.4 pm1.4) (mpbi animorl pm4.72)))",
+   "uses": 4,
+   "goal": "|- ( ( ( ph \\/ ( ps /\\ ch ) ) /\\ ( ( th \\/ ta ) \\/ ( th /\\ et ) ) ) <-> ( ( ( ph \\/ ps ) /\\ ( ph \\/ ch ) ) /\\ ( th \\/ ta ) ) )",
+   "hyps": [],
+   "proof_len": 104
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp impsingle impsingle) impsingle)",
+   "uses": 7,
+   "goal": "|- ( ( ( ph -> ( ps -> ch ) ) -> ( ( th -> ps ) -> ( ta -> ps ) ) ) -> ( et -> ( ( th -> ps ) -> ( ta -> ps ) ) ) )",
+   "hyps": [],
+   "proof_len": 107
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))) impsingle) impsingle) impsingle)",
+   "uses": 2,
+   "goal": "|- ( ( ( ph -> ps ) -> ( ( ( ps -> ch ) -> th ) -> ( ta -> th ) ) ) -> ( et -> ( ( ( ps -> ch ) -> th ) -> ( ta -> th ) ) ) )",
+   "hyps": [],
+   "proof_len": 1393
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp (ax-mp peirce (ax-mp imim1 imim1)) (ax-mp imim1 imim1)) (ax-mp ax-1 imim1))",
+   "uses": 3,
+   "goal": "|- ( ph -> ( ( ph -> ps ) -> ps ) )",
+   "hyps": [],
+   "proof_len": 298
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(anmp (anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) rblem3) rb-ax2)",
+   "uses": 4,
+   "goal": "|- ( -. ph \\/ ( ph \\/ ps ) )",
+   "hyps": [],
+   "proof_len": 60
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [
+    "biid"
+   ],
+   "gen": [],
+   "body": "(impbii id id)",
+   "uses": 12,
+   "goal": "|- ( ph <-> ph )",
+   "hyps": [],
+   "proof_len": 7
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp (ax-mp (ax-mp impsingle (ax-mp impsingle (ax-mp (ax-mp impsingle impsingle) impsingle))) impsingle) impsingle) impsingle)))) imp",
+   "uses": 2,
+   "goal": "|- ( ( ( ( ( ph -> ps ) -> ch ) -> ( th -> ch ) ) -> ph ) -> ( ta -> ph ) )",
+   "hyps": [],
+   "proof_len": 1337
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [
+    "luklem5"
+   ],
+   "gen": [],
+   "body": "(luklem1 luklem3 (luklem1 (ax-mp (ax-mp luk-2 (ax-mp luk-2 luklem3)) luk-1) luk-2))",
+   "uses": 3,
+   "goal": "|- ( ph -> ( ps -> ph ) )",
+   "hyps": [],
+   "proof_len": 196
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp luk-2 (ax-mp luk-2 luklem3))",
+   "uses": 6,
+   "goal": "|- ( ph -> ( ( -. ps -> ps ) -> ps ) )",
+   "hyps": [],
+   "proof_len": 96
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(bitr4i (impbii pm1.4 pm1.4) (mpbi animorl pm4.72))",
+   "uses": 4,
+   "goal": "|- ( ( ( ph \\/ ps ) \\/ ( ph /\\ ch ) ) <-> ( ph \\/ ps ) )",
+   "hyps": [],
+   "proof_len": 77
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(anmp (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) rblem3)",
+   "uses": 4,
+   "goal": "|- ( ( ph \\/ ps ) \\/ -. ph )",
+   "hyps": [],
+   "proof_len": 41
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp peirce (ax-mp imim1 imim1)) (ax-mp imim1 imim1))",
+   "uses": 3,
+   "goal": "|- ( ( ( ph -> ps ) -> ph ) -> ( ( ph -> ps ) -> ps ) )",
+   "hyps": [],
+   "proof_len": 235
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [
+    "biimt"
+   ],
+   "gen": [],
+   "body": "(impbid2 ax-1 pm2.27)",
+   "uses": 7,
+   "goal": "|- ( ph -> ( ps <-> ( ph -> ps ) ) )",
+   "hyps": [],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(anassrs id)",
+   "uses": 13,
+   "goal": "|- ( ( ( ph /\\ ps ) /\\ ch ) -> ( ph /\\ ( ps /\\ ch ) ) )",
+   "hyps": [],
+   "proof_len": 15
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(anasss id)",
+   "uses": 13,
+   "goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> ( ( ph /\\ ps ) /\\ ch ) )",
+   "hyps": [],
+   "proof_len": 15
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(3bitr4i df-3or cador (orbi1i andi))",
+   "uses": 4,
+   "goal": "|- ( cadd ( ph , ps , ch ) <-> ( ( ph /\\ ( ps \\/ ch ) ) \\/ ( ps /\\ ch ) ) )",
+   "hyps": [],
+   "proof_len": 69
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp impsingle impsingle)",
+   "uses": 7,
+   "goal": "|- ( ( ( ( ph -> ps ) -> ( ch -> ps ) ) -> ( ps -> th ) ) -> ( ta -> ( ps -> th ) ) )",
+   "hyps": [],
+   "proof_len": 49
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp peirce (ax-mp imim1 imim1))",
+   "uses": 4,
+   "goal": "|- ( ( ph -> ( ph -> ps ) ) -> ( ph -> ps ) )",
+   "hyps": [],
+   "proof_len": 91
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp imim1 imim1) (ax-mp imim1 imim1))",
+   "uses": 3,
+   "goal": "|- ( ( ph -> ( ps -> ch ) ) -> ( ( th -> ps ) -> ( ph -> ( th -> ch ) ) ) )",
+   "hyps": [],
+   "proof_len": 189
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp tbw-ax4 (ax-mp tbw-ax1 tbwlem1)) tbwlem1)",
+   "uses": 3,
+   "goal": "|- ( ph -> ( ( ph -> F. ) -> ps ) )",
+   "hyps": [],
+   "proof_len": 71
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp merco1 merco1) merco1)",
+   "uses": 4,
+   "goal": "|- ( ( ( ph -> ( F. -> ps ) ) -> ch ) -> ( th -> ch ) )",
+   "hyps": [],
+   "proof_len": 104
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(anmp (rbsyl rb-ax4 rb-ax3) (rblem1 (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) (rbsyl rb-ax4 rb-ax3)))",
+   "uses": 2,
+   "goal": "|- ( -. -. -. ph \\/ ph )",
+   "hyps": [],
+   "proof_len": 95
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp luk-2 luklem3)",
+   "uses": 6,
+   "goal": "|- ( ( ( -. ( ( -. ph -> ph ) -> ph ) -> ps ) -> ch ) -> ( th -> ch ) )",
+   "hyps": [],
+   "proof_len": 34
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(luklem1 luklem2 (luklem1 (ax-mp (ax-mp luk-2 (ax-mp luk-2 luklem3)) luk-1) luk-2))",
+   "uses": 2,
+   "goal": "|- ( ( -. ph -> -. ps ) -> ( ps -> ph ) )",
+   "hyps": [],
+   "proof_len": 201
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp (ax-mp merco1 merco1) merco1) (ax-mp (ax-mp merco1 merco1) merco1))",
+   "uses": 2,
+   "goal": "|- ( ph -> ( ps -> ( F. -> ch ) ) )",
+   "hyps": [],
+   "proof_len": 319
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp merco1 merco1)",
+   "uses": 6,
+   "goal": "|- ( ( ( ( ph -> ps ) -> ( ch -> ps ) ) -> ( ps -> th ) ) -> ( ta -> ( ps -> th ) ) )",
+   "hyps": [],
+   "proof_len": 63
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(mp2 minimp minimp minimp)",
+   "uses": 4,
+   "goal": "|- ( ( ( ph -> ps ) -> ( ( ( ch -> th ) -> ( ( ( ta -> ch ) -> ( th -> et ) ) -> ( ch -> et ) ) ) -> ze ) ) -> ( ps -> ze ) )",
+   "hyps": [],
+   "proof_len": 108
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp tbw-ax4 (ax-mp tbw-ax1 tbwlem1))",
+   "uses": 3,
+   "goal": "|- ( ( ph -> F. ) -> ( ph -> ps ) )",
+   "hyps": [],
+   "proof_len": 50
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp merco1lem11 (ax-mp (ax-mp merco1lem7 merco1) merco1lem9)) merco1)",
+   "uses": 2,
+   "goal": "|- ( ( ph -> ps ) -> ( ( ( ph -> ch ) -> ph ) -> ps ) )",
+   "hyps": [],
+   "proof_len": 442
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp merco2 (ax-mp (ax-mp mercolem1 mercolem1) (ax-mp mercolem5 mercolem4)))",
+   "uses": 2,
+   "goal": "|- ( ( ph -> ( ps -> ( ph -> ch ) ) ) -> ( th -> ( ta -> ( ps -> ( ph -> ch ) ) ) ) )",
+   "hyps": [],
+   "proof_len": 264
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp re1tbw3 (ax-mp re1tbw2 re1tbw1))",
+   "uses": 3,
+   "goal": "|- ( ph -> ph )",
+   "hyps": [],
+   "proof_len": 46
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(rblem1 (anmp (rbsyl rb-ax4 rb-ax3) rb-ax2) (rbsyl rb-ax4 rb-ax3))",
+   "uses": 2,
+   "goal": "|- ( -. ( ph \\/ ps ) \\/ ( -. -. ph \\/ ps ) )",
+   "hyps": [],
+   "proof_len": 57
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(mpbi animorl pm4.72)",
+   "uses": 4,
+   "goal": "|- ( ( ph \\/ ps ) <-> ( ( ph /\\ ch ) \\/ ( ph \\/ ps ) ) )",
+   "hyps": [],
+   "proof_len": 30
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp minimp minimp)",
+   "uses": 4,
+   "goal": "|- ( ( ph -> ps ) -> ( ( ( ch -> ph ) -> ( ps -> th ) ) -> ( ph -> th ) ) )",
+   "hyps": [],
+   "proof_len": 61
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(mp2b minimp minimp (mp2 minimp minimp minimp))",
+   "uses": 2,
+   "goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ch -> ( ps -> th ) ) )",
+   "hyps": [],
+   "proof_len": 248
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp tbw-ax1 tbwlem1)",
+   "uses": 4,
+   "goal": "|- ( ( ph -> ps ) -> ( ( ch -> ph ) -> ( ch -> ps ) ) )",
+   "hyps": [],
+   "proof_len": 37
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp merco1lem1 merco1) (ax-mp merco1 merco1))",
+   "uses": 2,
+   "goal": "|- ( ph -> ( ps -> ( ch -> ps ) ) )",
+   "hyps": [],
+   "proof_len": 146
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp merco1lem11 (ax-mp (ax-mp merco1lem7 merco1) merco1lem9))",
+   "uses": 2,
+   "goal": "|- ( ( ( ph -> ( ( ( ps -> ch ) -> ps ) -> th ) ) -> F. ) -> ps )",
+   "hyps": [],
+   "proof_len": 367
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp (ax-mp merco2 merco2) merco2) merco2)",
+   "uses": 2,
+   "goal": "|- ( ( ( ph -> ( ps -> ( ch -> th ) ) ) -> ( ta -> ( th -> et ) ) ) -> ( ze -> ( si -> ( ta -> ( th -> et ) ) ) ) )",
+   "hyps": [],
+   "proof_len": 195
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp mercolem1 mercolem1) (ax-mp mercolem5 mercolem4))",
+   "uses": 2,
+   "goal": "|- ( ph -> ( ( ps -> ( ch -> ( ps -> th ) ) ) -> ( ta -> ( et -> ( ch -> ( ps -> th ) ) ) ) ) )",
+   "hyps": [],
+   "proof_len": 166
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(a1i simpl)",
+   "uses": 6,
+   "goal": "|- ( ph -> ( ( ps /\\ ch ) -> ps ) )",
+   "hyps": [],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [
+    "simprl"
+   ],
+   "gen": [],
+   "body": "(ad2antrl id)",
+   "uses": 6,
+   "goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) -> ps )",
+   "hyps": [],
+   "proof_len": 7
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(3bitr4i (notbii (anbi2i df-nan)) df-nan iman)",
+   "uses": 2,
+   "goal": "|- ( ( ph -/\\ ( ps -/\\ ch ) ) <-> ( ph -> ( ps /\\ ch ) ) )",
+   "hyps": [],
+   "proof_len": 58
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(nic-bi1 nic-dfim)",
+   "uses": 6,
+   "goal": "|- ( ( ph -/\\ ( ps -/\\ ps ) ) -/\\ ( ( ph -> ps ) -/\\ ( ph -> ps ) ) )",
+   "hyps": [],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(impbii pm2.21 (pm2.43i (ja ax-1 falim)))",
+   "uses": 2,
+   "goal": "|- ( -. ph <-> ( ph -> F. ) )",
+   "hyps": [],
+   "proof_len": 37
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(rblem7 rb-imdf)",
+   "uses": 6,
+   "goal": "|- ( -. ( -. ph \\/ ps ) \\/ ( ph -> ps ) )",
+   "hyps": [],
+   "proof_len": 11
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(a2i (a1i simpl))",
+   "uses": 3,
+   "goal": "|- ( ( ph -> ( ps /\\ ch ) ) -> ( ph -> ps ) )",
+   "hyps": [],
+   "proof_len": 16
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(a2i (a1i simpr))",
+   "uses": 3,
+   "goal": "|- ( ( ph -> ( ps /\\ ch ) ) -> ( ph -> ch ) )",
+   "hyps": [],
+   "proof_len": 16
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [
+    "pm2.621"
+   ],
+   "gen": [],
+   "body": "(jaod id idd)",
+   "uses": 3,
+   "goal": "|- ( ( ph -> ps ) -> ( ( ph \\/ ps ) -> ps ) )",
+   "hyps": [],
+   "proof_len": 16
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(sylbi nannan (a2i (a1i simpr)))",
+   "uses": 2,
+   "goal": "|- ( ( ph -/\\ ( ps -/\\ ch ) ) -> ( ph -> ch ) )",
+   "hyps": [],
+   "proof_len": 34
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [
+    "xor2"
+   ],
+   "gen": [],
+   "body": "(bitri df-xor nbi2)",
+   "uses": 3,
+   "goal": "|- ( ( ph \\/_ ps ) <-> ( ( ph \\/ ps ) /\\ -. ( ph /\\ ps ) ) )",
+   "hyps": [],
+   "proof_len": 22
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [
+    "impsingle-step8"
+   ],
+   "gen": [],
+   "body": "(ax-mp ax-1 imim1)",
+   "uses": 3,
+   "goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( ps -> ch ) )",
+   "hyps": [],
+   "proof_len": 24
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(nic-mp lukshef-ax1 lukshef-ax1)",
+   "uses": 3,
+   "goal": "|- ( ( ph -/\\ ( ps -/\\ ( ps -/\\ ps ) ) ) -/\\ ( ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) -/\\ ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) ) )",
+   "hyps": [],
+   "proof_len": 80
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ja ax-1 falim)",
+   "uses": 3,
+   "goal": "|- ( ( ph -> F. ) -> ( ps -> -. ph ) )",
+   "hyps": [],
+   "proof_len": 16
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(tbwsyl tbw-ax2 tbw-ax1)",
+   "uses": 3,
+   "goal": "|- ( ph -> ( ( ph -> ps ) -> ( ch -> ps ) ) )",
+   "hyps": [],
+   "proof_len": 19
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp merco1lem2 (ax-mp retbwax2 merco1lem2))",
+   "uses": 2,
+   "goal": "|- ( ph -> ( ( ( ps -> ch ) -> ( th -> F. ) ) -> ( th -> ps ) ) )",
+   "hyps": [],
+   "proof_len": 127
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp merco1lem5 merco1lem3) merco1lem5)",
+   "uses": 2,
+   "goal": "|- ( ph -> ( ( ( ( ph -> F. ) -> ps ) -> F. ) -> ch ) )",
+   "hyps": [],
+   "proof_len": 98
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp merco1lem5 merco1lem3)",
+   "uses": 3,
+   "goal": "|- ( ph -> ( ( ph -> F. ) -> ps ) )",
+   "hyps": [],
+   "proof_len": 31
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp merco1 merco1lem2)",
+   "uses": 3,
+   "goal": "|- ( ( ( ph -> ps ) -> ( ( ( ( ch -> th ) -> ( ta -> F. ) ) -> et ) -> F. ) ) -> ( ( ph -> ch ) -> ( ta -> ch ) ) )",
+   "hyps": [],
+   "proof_len": 68
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp merco1lem7 merco1) merco1lem9)",
+   "uses": 2,
+   "goal": "|- ( ( ( ( ( ph -> ps ) -> ph ) -> ph ) -> ch ) -> ch )",
+   "hyps": [],
+   "proof_len": 131
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp (ax-mp merco2 merco2) merco2)",
+   "uses": 2,
+   "goal": "|- ( ( ( ph -> ( ps -> ch ) ) -> ( th -> ( ta -> ps ) ) ) -> ( et -> ( ze -> ( th -> ( ta -> ps ) ) ) ) )",
+   "hyps": [],
+   "proof_len": 123
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp mercolem1 mercolem1)",
+   "uses": 3,
+   "goal": "|- ( ph -> ( ps -> ( ch -> ( th -> ph ) ) ) )",
+   "hyps": [],
+   "proof_len": 37
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp mercolem5 mercolem4)",
+   "uses": 3,
+   "goal": "|- ( ( ( ph -> ps ) -> ( ch -> ( th -> ta ) ) ) -> ( et -> ( ( ph -> ta ) -> ( ch -> ( th -> ta ) ) ) ) )",
+   "hyps": [],
+   "proof_len": 50
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [
+    "impsingle-step8"
+   ],
+   "gen": [],
+   "body": "(ax-mp re1tbw2 re1tbw1)",
+   "uses": 3,
+   "goal": "|- ( ( ( ph -> ps ) -> ch ) -> ( ps -> ch ) )",
+   "hyps": [],
+   "proof_len": 24
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(a1i id)",
+   "uses": 4,
+   "goal": "|- ( ph -> ( ps -> ps ) )",
+   "hyps": [],
+   "proof_len": 7
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(orbi2i (impbii pm1.4 pm1.4))",
+   "uses": 2,
+   "goal": "|- ( ( ph \\/ ( ps \\/ ch ) ) <-> ( ph \\/ ( ch \\/ ps ) ) )",
+   "hyps": [],
+   "proof_len": 21
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(impbid orel2 (a1i orc))",
+   "uses": 2,
+   "goal": "|- ( -. ph -> ( ( ps \\/ ph ) <-> ps ) )",
+   "hyps": [],
+   "proof_len": 21
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(bitru (impbii id id))",
+   "uses": 2,
+   "goal": "|- ( ( ph <-> ph ) <-> T. )",
+   "hyps": [],
+   "proof_len": 11
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(orbi1i andi)",
+   "uses": 4,
+   "goal": "|- ( ( ( ph /\\ ( ps \\/ ch ) ) \\/ th ) <-> ( ( ( ph /\\ ps ) \\/ ( ph /\\ ch ) ) \\/ th ) )",
+   "hyps": [],
+   "proof_len": 18
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(nic-bi2 nic-dfim)",
+   "uses": 4,
+   "goal": "|- ( ( ph -> ps ) -/\\ ( ( ph -/\\ ( ps -/\\ ps ) ) -/\\ ( ph -/\\ ( ps -/\\ ps ) ) ) )",
+   "hyps": [],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(pm2.43i (ja ax-1 falim))",
+   "uses": 2,
+   "goal": "|- ( ( ph -> F. ) -> -. ph )",
+   "hyps": [],
+   "proof_len": 28
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(syl jarr ax-2)",
+   "uses": 2,
+   "goal": "|- ( ( ( ph -> ps ) -> ( ch -> th ) ) -> ( ( ps -> ch ) -> ( ps -> th ) ) )",
+   "hyps": [],
+   "proof_len": 30
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(imp (a1d id))",
+   "uses": 2,
+   "goal": "|- ( ( ph /\\ ps ) -> ph )",
+   "hyps": [],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(a1i simpr)",
+   "uses": 3,
+   "goal": "|- ( ph -> ( ( ps /\\ ch ) -> ch ) )",
+   "hyps": [],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(bicomd ibar)",
+   "uses": 3,
+   "goal": "|- ( ph -> ( ( ph /\\ ps ) <-> ps ) )",
+   "hyps": [],
+   "proof_len": 9
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(a1i orc)",
+   "uses": 3,
+   "goal": "|- ( ph -> ( ps -> ( ps \\/ ch ) ) )",
+   "hyps": [],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(orbi12i ancom ancom)",
+   "uses": 2,
+   "goal": "|- ( ( ( ph /\\ ps ) \\/ ( ch /\\ th ) ) <-> ( ( ps /\\ ph ) \\/ ( th /\\ ch ) ) )",
+   "hyps": [],
+   "proof_len": 19
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(bitr4i df-nan imnan)",
+   "uses": 2,
+   "goal": "|- ( ( ph -/\\ ps ) <-> ( ph -> -. ps ) )",
+   "hyps": [],
+   "proof_len": 18
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(sylbir nanan simpl)",
+   "uses": 2,
+   "goal": "|- ( -. ( ph -/\\ ps ) -> ph )",
+   "hyps": [],
+   "proof_len": 15
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(a1i tru)",
+   "uses": 3,
+   "goal": "|- ( ph -> T. )",
+   "hyps": [],
+   "proof_len": 4
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(bitri hadrot hadbi)",
+   "uses": 2,
+   "goal": "|- ( hadd ( ph , ps , ch ) <-> ( ( ps <-> ch ) <-> ph ) )",
+   "hyps": [],
+   "proof_len": 22
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp minimp-ax2c minimp-syllsimp)",
+   "uses": 2,
+   "goal": "|- ( ph -> ( ( ps -> ( ph -> ch ) ) -> ( ps -> ch ) ) )",
+   "hyps": [],
+   "proof_len": 41
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(anbi2i df-nan)",
+   "uses": 3,
+   "goal": "|- ( ( ph /\\ ( ps -/\\ ch ) ) <-> ( ph /\\ -. ( ps /\\ ch ) ) )",
+   "hyps": [],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(notbii (anbi2i df-nan))",
+   "uses": 2,
+   "goal": "|- ( -. ( ph /\\ ( ps -/\\ ch ) ) <-> -. ( ph /\\ -. ( ps /\\ ch ) ) )",
+   "hyps": [],
+   "proof_len": 24
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(tbwsyl tbw-ax1 tbw-ax3)",
+   "uses": 2,
+   "goal": "|- ( ( ph -> ( ph -> ps ) ) -> ( ph -> ps ) )",
+   "hyps": [],
+   "proof_len": 29
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp merco1lem1 merco1)",
+   "uses": 2,
+   "goal": "|- ( ( ( F. -> ph ) -> ps ) -> ( ch -> ps ) )",
+   "hyps": [],
+   "proof_len": 42
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp retbwax2 merco1lem2)",
+   "uses": 2,
+   "goal": "|- ( ( ( ph -> ps ) -> ( ch -> F. ) ) -> ( th -> ( ch -> ph ) ) )",
+   "hyps": [],
+   "proof_len": 37
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp merco1lem3 merco1)",
+   "uses": 2,
+   "goal": "|- ( ( ( ph -> ( ps -> ch ) ) -> ps ) -> ( th -> ps ) )",
+   "hyps": [],
+   "proof_len": 49
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp merco1lem7 merco1)",
+   "uses": 2,
+   "goal": "|- ( ( ( ( ( ph -> ps ) -> ph ) -> ph ) -> ch ) -> ( th -> ch ) )",
+   "hyps": [],
+   "proof_len": 55
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp merco2 merco2)",
+   "uses": 2,
+   "goal": "|- ( ( ( ph -> ( ps -> ch ) ) -> ( ch -> th ) ) -> ( ta -> ( et -> ( ch -> th ) ) ) )",
+   "hyps": [],
+   "proof_len": 61
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp mercolem2 merco2)",
+   "uses": 2,
+   "goal": "|- ( ( ( ph -> ps ) -> ( ps -> ch ) ) -> ( th -> ( ta -> ( ps -> ch ) ) ) )",
+   "hyps": [],
+   "proof_len": 47
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp merco2 mercolem1)",
+   "uses": 2,
+   "goal": "|- ( ( ( F. -> ph ) -> ps ) -> ( ch -> ( ( ps -> th ) -> ( ta -> ( et -> th ) ) ) ) )",
+   "hyps": [],
+   "proof_len": 63
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(ax-mp mercolem8 mercolem6)",
+   "uses": 2,
+   "goal": "|- ( ( ph -> ( ps -> ch ) ) -> ( ( ps -> ph ) -> ( th -> ( ps -> ch ) ) ) )",
+   "hyps": [],
+   "proof_len": 57
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(biimpi 19.35)",
+   "uses": 3,
+   "goal": "|- ( E. x ( ph -> ps ) -> ( A. x ph -> E. x ps ) )",
+   "hyps": [],
+   "proof_len": 17
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(notbid id)",
+   "uses": 2,
+   "goal": "|- ( ( ph <-> ps ) -> ( -. ph <-> -. ps ) )",
+   "hyps": [],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(bibi1i bicom)",
+   "uses": 2,
+   "goal": "|- ( ( ( ph <-> ps ) <-> ch ) <-> ( ( ps <-> ph ) <-> ch ) )",
+   "hyps": [],
+   "proof_len": 11
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [
+    "luklem5"
+   ],
+   "gen": [],
+   "body": "(a1d id)",
+   "uses": 2,
+   "goal": "|- ( ph -> ( ps -> ph ) )",
+   "hyps": [],
+   "proof_len": 6
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(anbi2i ancom)",
+   "uses": 2,
+   "goal": "|- ( ( ph /\\ ( ps /\\ ch ) ) <-> ( ph /\\ ( ch /\\ ps ) ) )",
+   "hyps": [],
+   "proof_len": 11
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(olcd pm2.46)",
+   "uses": 2,
+   "goal": "|- ( -. ( ph \\/ ps ) -> ( ch \\/ -. ps ) )",
+   "hyps": [],
+   "proof_len": 11
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(bicomd biorf)",
+   "uses": 2,
+   "goal": "|- ( -. ph -> ( ( ph \\/ ps ) <-> ps ) )",
+   "hyps": [],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(bicomd iba)",
+   "uses": 2,
+   "goal": "|- ( ph -> ( ( ps /\\ ph ) <-> ps ) )",
+   "hyps": [],
+   "proof_len": 9
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(adantl H2x1021)",
+   "uses": 2,
+   "goal": "|- ( ( ph /\\ ps ) -> ch )",
+   "hyps": [
+    "|- ( ps -> ch )"
+   ],
+   "proof_len": 5
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(imdistani pm2.27)",
+   "uses": 2,
+   "goal": "|- ( ( ph /\\ ( ph -> ps ) ) -> ( ph /\\ ps ) )",
+   "hyps": [],
+   "proof_len": 9
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(anbi2i con34b)",
+   "uses": 2,
+   "goal": "|- ( ( ph /\\ ( ps -> ch ) ) <-> ( ph /\\ ( -. ch -> -. ps ) ) )",
+   "hyps": [],
+   "proof_len": 13
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(bibi1i xnor)",
+   "uses": 2,
+   "goal": "|- ( ( ( ph <-> ps ) <-> ch ) <-> ( -. ( ph \\/_ ps ) <-> ch ) )",
+   "hyps": [],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(bitru id)",
+   "uses": 2,
+   "goal": "|- ( ( ph -> ph ) <-> T. )",
+   "hyps": [],
+   "proof_len": 6
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(imim2d con3)",
+   "uses": 2,
+   "goal": "|- ( ( ph -> ps ) -> ( ( ch -> -. ps ) -> ( ch -> -. ph ) ) )",
+   "hyps": [],
+   "proof_len": 12
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(nic-imp nic-ax)",
+   "uses": 2,
+   "goal": "|- ( ( ph -/\\ ( ps -/\\ ( ps -/\\ ps ) ) ) -/\\ ( ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) -/\\ ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) ) )",
+   "hyps": [],
+   "proof_len": 29
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(nic-imp H0x1658)",
+   "uses": 2,
+   "goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ch -/\\ ph ) -/\\ ( ch -/\\ ph ) ) )",
+   "hyps": [
+    "|- ( ch -/\\ ( ps -/\\ th ) )"
+   ],
+   "proof_len": 6
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(nfrd id)",
+   "uses": 2,
+   "goal": "|- ( F/ x ph -> ( E. x ph -> A. x ph ) )",
+   "hyps": [],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(aleximi pm3.2)",
+   "uses": 2,
+   "goal": "|- ( A. x ph -> ( E. x ps -> E. x ( ph /\\ ps ) ) )",
+   "hyps": [],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(aleximi pm3.21)",
+   "uses": 2,
+   "goal": "|- ( A. x ph -> ( E. x ps -> E. x ( ps /\\ ph ) ) )",
+   "hyps": [],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [],
+   "match": [],
+   "gen": [],
+   "body": "(aleximi pm2.27)",
+   "uses": 2,
+   "goal": "|- ( A. x ph -> ( E. x ( ph -> ps ) -> E. x ps ) )",
+   "hyps": [],
+   "proof_len": 10
+  },
+  {
+   "status": "ok",
+   "dv": [
+    [
+     "ps",
+     "x"
+    ]
+   ],
+   "match": [],
+   "gen": [],
+   "body": "(a1i ax-5)",
+   "uses": 2,
+   "goal": "|- ( ph -> ( ps -> A. x ps ) )",
+   "hyps": [],
+   "proof_len": 10
+  }
+ ]
+}
