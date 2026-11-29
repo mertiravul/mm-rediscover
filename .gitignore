@@ -1,0 +1,12 @@
+data/set.mm
+
+*.pkl
+__pycache__/
+.DS_Store
+final/report/*.aux
+final/report/*.log
+final/report/*.fls
+final/report/*.fdb_latexmk
+final/report/*.out
+final/report/*.bbl
+final/report/*.blg
