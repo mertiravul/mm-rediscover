@@ -16,14 +16,14 @@ sys.path.insert(0, HERE)
 sys.setrecursionlimit(20000)
 
 FIXED = ['syl', 'ex', 'jca']
-CACHE_DIR = os.path.join(HERE, 'demo_cache')
+CACHE_DIR = os.path.join(HERE, 'results/demo_cache')
 
 # =====================================================================================  shared setup
 _CTX = {}
 def ctx():
     """db, essential proof trees, usage counts. Cheap (~0.2 s) thanks to cache_db_2000.pkl."""
     if _CTX: return _CTX
-    from mmdb import load_db, ess_tree
+    from mmr.mmdb import load_db, ess_tree
     if not os.path.exists('cache_db_2000.pkl') and not os.path.exists('data/set.mm'):
         raise SystemExit('missing data/set.mm and cache_db_2000.pkl in ' + HERE)
     db = load_db(limit_p=2000)
@@ -147,7 +147,7 @@ def repair_job(hidden, maxrank=3):
 # =====================================================================================  analysis
 class Analyzer:
     def __init__(s, hidden):
-        from unify import Inferer, canon_keys, canon_min
+        from mmr.unify import Inferer, canon_keys, canon_min
         c = ctx(); s.db = db = c['db']; s.EH = c['EH']; s.use = c['use']
         s.INF = Inferer(db); s.canon_keys = canon_keys
         s.hidden = hidden
@@ -164,8 +164,8 @@ class Analyzer:
         s.stmt = stmt
 
     def analyze(s, tree):
-        from unify import UnifyFail
-        from verify import check, VerifyError
+        from mmr.unify import UnifyFail
+        from mmr.verify import check, VerifyError
         try:
             fin = s.INF.finalize(s.INF.infer(tree))
         except (UnifyFail, ValueError, RecursionError, KeyError, IndexError) as ex:
@@ -182,7 +182,7 @@ class Analyzer:
 
 # ---- Stitch abstraction -> plain pattern tree (same as rediscover.py)
 def stitch_trees(absl):
-    from unify import UnifyFail
+    from mmr.unify import UnifyFail
     def parse_s(x):
         tk = x.replace('(', ' ( ').replace(')', ' ) ').split(); i = 0
         def p():
@@ -243,8 +243,8 @@ def stitch_trees(absl):
 
 # ---- novelty: is a verified statement in full set.mm, a one-step instance, or new?
 def classify_novel(A, items, want=3):
-    from mmdb import load_db
-    from unify import canon_toks, match
+    from mmr.mmdb import load_db
+    from mmr.unify import canon_toks, match
     db = A.db
     full = load_db(limit_p=10**9, decode_proofs=False)      # cache_db_1000000000_nodec.pkl, statements only
     idx = collections.defaultdict(list); n_idx = 0

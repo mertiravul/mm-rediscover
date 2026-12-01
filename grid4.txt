@@ -1,7 +1,0 @@
---split top --seed 0 --iters 60 --fo --hmode unique
---split random --seed 0 --iters 60 --fo --hmode unique
---split random --seed 1 --iters 60 --fo --hmode unique
---split random --seed 2 --iters 60 --fo --hmode unique
---split low --seed 0 --iters 60 --fo --hmode unique
---split low --seed 1 --iters 60 --fo --hmode unique
---split low --seed 2 --iters 60 --fo --hmode unique
