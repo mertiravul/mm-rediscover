@@ -67,7 +67,7 @@ fn = os.path.abspath('tests/lean/Inferred.lean'); open(fn, 'w').write('\n'.join(
 truth_pos = sum(valid(it['c'], it['hs']) for it in items)
 print(f'propositional inferred statements: {len(items)} (hits {sum(it["hit"] for it in items)}), truth-table valid: {truth_pos}; negatives: {len(neg)}')
 t0 = time.time()
-mathlib = os.path.abspath('../lean/mathlib')
+mathlib = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'lean', 'mathlib')
 p = subprocess.run(['lake', 'env', 'tests/lean', fn], cwd=mathlib, capture_output=True, text=True)
 bad = set()
 for m in re.finditer(r'Inferred\.lean:(\d+):\d+: error', p.stdout + p.stderr):
