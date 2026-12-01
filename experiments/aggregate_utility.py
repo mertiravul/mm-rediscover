@@ -1,4 +1,4 @@
-# Aggregate results/utility_runs/*.json -> final/utility.json + printed tables (final/utility_tables.txt).
+# Aggregate results/utility_runs/*.json -> results/utility.json + printed tables (results/utility_tables.txt).
 import json, glob, os, statistics, random, math
 HERE = os.path.dirname(os.path.abspath(__file__)); os.chdir(os.path.dirname(HERE))
 T975 = {5: 2.5706, 11: 2.2010}

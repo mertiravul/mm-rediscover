@@ -28,7 +28,7 @@ experiments/    each script is one step of the study
   utility.py      rewrite 1000 held-out theorems with each library (+ aggregate_utility.py)
 tests/          test_checker.py (corrupted proofs must fail), lean_check.py (Lean cross-check)
 results/        every recorded run: stitch/, baselines/, utility_runs/, logs/, results.json
-paper/          report, slides, figures, tables, and notes on each part (DEMO.md, ...)
+paper/          report, figures, tables, and notes on each part (DEMO.md, RELATED.md, ...)
 notes/          lab notes from the first exploration rounds
 demo.py         the live class demo
 ```
@@ -54,7 +54,7 @@ Every number in the report traces to `results/results.json` (curves, ratios, CIs
 `results/utility.json` (held-out rewriting). `paper/RESULTS_final.md` maps each claim to its source.
 `results/review_rerun/` holds an independent rerun of one seed that reproduces the stored files.
 
-## How the code was checked
+## How the results were checked
 
 A lemma only counts as recovered if our checker
 (`mmr/verify.py`) accepts a proof of its inferred statement. The checker accepts all 2000 real set.mm

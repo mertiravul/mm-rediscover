@@ -46,7 +46,7 @@ Fresh process, `__pycache__` deleted, run under a pseudo-tty so colors and spinn
 |---|---|---|---|---|
 | cold 1 | 19.26 s | 12.8 s | 5.5 s | `results/logs/demo_cold_run1.txt`, `results/logs/demo_cold_run1_time.txt` |
 | cold 2 | 20.80 s | 14.3 s | 6.9 s | `results/logs/demo_cold_run2.txt`, `results/logs/demo_cold_run2_time.txt` |
-| `--cached` | 2.71 s | | | `results/logs/demo_cached_run.txt`, `results/logs/demo_cached_time.txt` |
+| `--cached` | 2.71 s | | | `results/results/logs/demo_cached_run.txt`, `results/logs/demo_cached_time.txt` |
 | `--cached --delay 0` | 0.08 s | | | |
 
 Exact commands used:
@@ -54,7 +54,7 @@ Exact commands used:
 ```
 rm -rf __pycache__; /usr/bin/time -p script -q results/logs/demo_cold_run1.txt ../.venv/bin/python demo.py > /dev/null 2> results/logs/demo_cold_run1_time.txt
 rm -rf __pycache__; /usr/bin/time -p script -q results/logs/demo_cold_run2.txt ../.venv/bin/python demo.py > /dev/null 2> results/logs/demo_cold_run2_time.txt
-rm -rf __pycache__; /usr/bin/time -p script -q results/logs/demo_cached_run.txt ../.venv/bin/python demo.py --cached > /dev/null 2> results/logs/demo_cached_time.txt
+rm -rf __pycache__; /usr/bin/time -p script -q results/results/logs/demo_cached_run.txt ../.venv/bin/python demo.py --cached > /dev/null 2> results/logs/demo_cached_time.txt
 ```
 
 40 iterations take about 13-14 s here, not the 1-2 minutes the Sunday plan guessed. If you want the

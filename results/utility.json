@@ -1,6 +1,6 @@
 {
  "description": "Proof-length reduction on held-out set.mm theorems 2001-3000 (database order) after rewriting with each n=60 library learned on the first 2000 theorems with K=30 hidden lemmas (fo + unique H Stitch runs). reduction = 1 - len(rewritten)/len(inlined), len = essential proof-tree nodes. setmm = set.mm hidden lemmas via the same rewriter; original = set.mm proof as written. CIs are over seeds (t and percentile bootstrap). See UTILITY.md.",
- "script": "final/utility.py, final/aggregate_utility.py",
+ "script": "experiments/utility.py, experiments/aggregate_utility.py",
  "per_run": {
   "low_K30_i60_a3_s0_fo_hu": {
    "split": "low",
