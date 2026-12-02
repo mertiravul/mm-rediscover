@@ -2,10 +2,4 @@
 *.pkl
 __pycache__/
 .DS_Store
-paper/report/*.aux
-paper/report/*.log
-paper/report/*.fls
-paper/report/*.fdb_latexmk
-paper/report/*.out
-paper/report/*.bbl
-paper/report/*.blg
+/local/

@@ -1,41 +1,41 @@
 {
  "verifier": "metamath-knife 0.3.9",
  "setmm_lines": 890996,
- "items": 31250,
- "distinct_proofs": 3057,
+ "items": 28294,
+ "distinct_proofs": 2936,
  "trees_from_reruns": 246,
  "items_by_system": {
-  "stitch": 5280,
-  "closed": 6101,
+  "stitch": 3898,
+  "closed": 4527,
   "repair_g": 8899,
   "repair_p": 5485,
   "frag": 5485
  },
  "hits_by_system": {
-  "stitch": 1333,
-  "closed": 873,
+  "stitch": 1025,
+  "closed": 637,
   "repair_g": 1171,
   "repair_p": 847,
   "frag": 354
  },
  "good_run": {
   "diagnostics": 0,
-  "secs": 2.8,
+  "secs": 2.1,
   "flagged": [],
   "output_tail": "0 diagnostics issued.\n"
  },
  "corrupted": 300,
  "bad_run": {
   "diagnostics": 300,
-  "secs": 2.4,
+  "secs": 2.1,
   "corrupted_flagged": 300,
   "good_flagged": [],
-  "output_tail": "       |  ___^\n909390 | |     wps wth wi wph wps wch wi wi wps wi wth wi wta wps wi wth wi wps wth wi mmrxbad1700.h0 wta wps wth merco1lem4 ax-mp wps wth wph wch simpr1 ax-mp $.\n       | |_______________________________________________________________________________________________________________________________________________________^ Step used for $e hypothesis does not match statement\n       |\nerror: Wrong floating typecode\n      --> data/external_check_bad.mm:909393:3\n       |\n909393 |     mmrxbad770 $p |- ( ( ph /\\ ( ps /\\ ch ) ) <-> ( ( ph /\\ ch ) /\\ ps ) ) $=\n       |  ___^\n909394 | |     wps wch wa wch wps wph wps wch ancom simpl3l $.\n       | |___________________________________________________^ Step used for $f hypothesis does not match typecode\n       |\nerror: Wrong floating typecode\n      --> data/external_check_bad.mm:909398:3\n       |\n909398 |     mmrxbad2246 $p |- ( ph -> ps ) $=\n       |  ___^\n909399 | |     wph wps wch wi wn wps mmrxbad2246.h0 wps wch ax-5 syl $.\n       | |____________________________________________________________^ Step used for $f hypothesis does not match typecode\n       |\nerror: Wrong floating typecode\n      --> data/external_check_bad.mm:909403:3\n       |\n909403 |     mmrxbad2593 $p |- ( ph -> T. ) $=\n       |  ___^\n909404 | |     wph wfal wn wtru mmrxbad2593.h0 notfal speimfwALT $.\n       | |________________________________________________________^ Step used for $f hypothesis does not match typecode\n       |\n300 diagnostics issued.\n"
+  "output_tail": "710.h2 wta wet wth wch wps wph wi wi wi mmrxbad1710.h3 mmrxbad1710.h4 mmrxbad1710.h5 mp2 ax-mp simp2r ax-mp $.\n       | |_____________________________________________________________________________________________________________________________________________________________________________________________________^ Step used for $f hypothesis does not match typecode\n       |\nerror: Wrong floating typecode\n      --> data/external_check_bad.mm:908745:3\n       |\n908745 |     mmrxbad13 $p |- ( ( ph /\\ ps /\\ ch ) -> th ) $=\n       |  ___^\n908746 | |     wph wps wch w3a wph wps wa wch wa wth wph wps wch df-3an mmrxbad13.h0 biimp3a $.\n       | |____________________________________________________________________________________^ Step used for $f hypothesis does not match typecode\n       |\nerror: Wrong floating typecode\n      --> data/external_check_bad.mm:908750:3\n       |\n908750 |     mmrxbad874 $p |- ph $=\n       |  ___^\n908751 | |     wet wze wi wsi wi wsi wet wi wrh wet wi wi wi wph wet wze wsi wrh nexdv wps wch wi wth wi wth wps wi wta wps wi wi wi wet wze wi wsi wi wsi wet wi wrh wet wi wi wi wph wi wps wch wth wta impsingle mmrxbad874.h0 ax-mp ax-mp $.\n       | |_____________________________________________________________________________________________________________________________________________________________________________________________________________________________________^ Step used for $f hypothesis does not match typecode\n       |\n300 diagnostics issued.\n"
  },
  "no_dv_run": {
-  "proofs_needing_dv": 69,
-  "diagnostics": 69,
-  "flagged": 69,
-  "dv_errors": 69
+  "proofs_needing_dv": 67,
+  "diagnostics": 67,
+  "flagged": 67,
+  "dv_errors": 67
  }
 }

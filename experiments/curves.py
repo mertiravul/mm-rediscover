@@ -1,7 +1,7 @@
 # Final curves for the report. Reads results/baselines/*.json written by `baselines.py --allrules` on the i150 Stitch runs
 # (primary config: first-order Stitch, per-theorem hypothesis names), plus the i60 runs2 files for the 2x2 ablation.
 #
-# Outputs: results/results.json (machine-readable) and paper/RESULTS_final.md is written by hand from it.
+# Output: results/results.json.
 #
 # Clean hit (same as summarize2.py): hidden lemma l is matched (statement alpha-equal up to hypothesis
 # permutation) by a verified library item with >= 2 steps, and l has no alpha-twin still visible in the

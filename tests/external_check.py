@@ -9,14 +9,14 @@
 # Every rebuilt item must give the same statement that was stored, or the script stops.
 #
 # usage: python -m tests.external_check [--knife PATH]
-import argparse, collections, glob, json, os, random, re, subprocess, sys, time
+import argparse, collections, glob, json, os, random, re, shutil, subprocess, sys, time
 sys.setrecursionlimit(20000)
 from mmr.mmdb import load_db, ess_tree
 from mmr.unify import Inferer, UnifyFail
 from mmr.verify import check, VerifyError
 
 ap = argparse.ArgumentParser()
-ap.add_argument('--knife', default=os.path.expanduser('~/.cargo/bin/metamath-knife'))
+ap.add_argument('--knife', default=shutil.which('metamath-knife') or 'metamath-knife')
 ap.add_argument('--setmm', default='data/set.mm')
 ap.add_argument('--out', default='results/external_check')
 ap.add_argument('--bad', type=int, default=300, help='number of corrupted proofs in the negative control')

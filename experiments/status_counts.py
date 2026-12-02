@@ -1,5 +1,5 @@
 # Count infer/verify status per system over the 12 primary-config i150 baseline files (random + low).
-# Output: results/logs/final/status_counts.txt. Used for the checker-failure numbers in the report.
+# Output: results/logs/final/status_counts.txt. Checker and unification failure counts.
 import json, glob, collections
 c = collections.defaultdict(collections.Counter)
 files = sorted(f for f in glob.glob('results/baselines/*_K30_i150_a3_s?_fo_hu.json') if '/top_' not in f)
