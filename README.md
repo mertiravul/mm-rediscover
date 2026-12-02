@@ -45,6 +45,11 @@ CS 2520R final project, Harvard, fall 2026.
 
 All numbers come from `results/results.json` and `results/utility.json`.
 
+Forecasting is much harder than rediscovery. Mined from set.mm as of 2016, Stitch's 150 items match only 6
+of the 155 lemmas people added by 2024, although 107 of those were later used to shorten proofs that
+already existed in 2016. See `history/README.md`, which also covers a list of mined candidates posted to the
+Metamath mailing list in 2022 (18 of 113 were later added).
+
 ## Layout
 
 ```
@@ -71,8 +76,10 @@ results/
   external_check/   the theorems given to metamath-knife and its summary
   rerun_check/      a fresh rerun of one seed, compared with the stored files
   logs/             logs the numbers above come from
+  history/          H1 forecast and savask runs
   results.json      curves, ratios and confidence intervals
 figures/          make_figs.py draws every figure and table from results/
+history/          follow-ups on set.mm's real history (H1 forecast, savask candidates)
 demo.py           live demo: hide a few lemmas, run both compressors, compare
 slides/           the class talk (Dec 1, 2026) and its browser demo
 ```
@@ -83,7 +90,8 @@ Python 3.12. Run everything from this folder.
 
 ```
 python -m pip install -r requirements.txt
-./fetch_setmm.sh                       # downloads set.mm into data/
+./fetch_setmm.sh                       # set.mm at the pinned commit, into data/
+./fetch_history.sh                     # only for history/: older snapshots of set.mm
 python demo.py --step                  # live demo, about 20 s
 python demo.py --cached                # replay a recorded demo run
 python -m tests.test_checker
@@ -116,10 +124,8 @@ statement and hit.
 
 ## Slides and demo
 
-`slides/mm-rediscover.pdf` (and `.pptx`) is the talk as given in class on Dec 1, 2026. The talk also
-covers two follow-up questions that are not in this repository yet: whether the same compressor forecasts
-the lemmas set.mm's contributors added between 2016 and 2024, and how many of an automatically mined list
-of candidates posted to the Metamath mailing list in 2022 were later adopted.
+`slides/mm-rediscover.pdf` (and `.pptx`) is the talk as given in class on Dec 1, 2026. Its H1 and savask
+slides come from `history/`.
 
 `slides/race/` is the browser demo from the talk. `python slides/race/race_server.py` serves it on
 http://localhost:8765. Pick a lemma, and the server runs `demo.py --pick` live and animates when Stitch

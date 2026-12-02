@@ -1,0 +1,2392 @@
+[
+ {
+  "seq": [
+   "fvex",
+   "eqeltri"
+  ],
+  "score": 791,
+  "goal": "|- A e. _V",
+  "hyps": [
+   "|- A = ( C ` B )"
+  ],
+  "existed": true,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": "fvexi"
+ },
+ {
+  "seq": [
+   "rspcev",
+   "syl2anc"
+  ],
+  "score": 515,
+  "goal": "|- ( ph -> E. x e. A ps )",
+  "hyps": [
+   "|- ( x = B -> ( ps <-> ch ) )",
+   "|- ( ph -> B e. A )",
+   "|- ( ph -> ch )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": true,
+  "label24": "rspcedvdw"
+ },
+ {
+  "seq": [
+   "syl2anc",
+   "mpbird"
+  ],
+  "score": 363,
+  "goal": "|- ( ph -> ps )",
+  "hyps": [
+   "|- ( ph -> ch )",
+   "|- ( ph -> th )",
+   "|- ( ( ch /\\ th ) -> ( ps <-> ta ) )",
+   "|- ( ph -> ta )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "syl",
+   "mpbird"
+  ],
+  "score": 348,
+  "goal": "|- ( ph -> ps )",
+  "hyps": [
+   "|- ( ph -> ch )",
+   "|- ( ch -> ( ps <-> th ) )",
+   "|- ( ph -> th )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "hllat",
+   "syl"
+  ],
+  "score": 341,
+  "goal": "|- ( ph -> A e. Lat )",
+  "hyps": [
+   "|- ( ph -> A e. HL )"
+  ],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "hllatd"
+ },
+ {
+  "seq": [
+   "anbi12d",
+   "rspcev",
+   "syl12anc"
+  ],
+  "score": 330,
+  "goal": "|- ( ph -> E. x e. A ( ps /\\ ch ) )",
+  "hyps": [
+   "|- ( x = B -> ( ps <-> th ) )",
+   "|- ( x = B -> ( ch <-> ta ) )",
+   "|- ( ph -> B e. A )",
+   "|- ( ph -> th )",
+   "|- ( ph -> ta )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "syl2anc",
+   "mpbid"
+  ],
+  "score": 315,
+  "goal": "|- ( ph -> ps )",
+  "hyps": [
+   "|- ( ph -> ch )",
+   "|- ( ph -> th )",
+   "|- ( ( ch /\\ th ) -> ( ta <-> ps ) )",
+   "|- ( ph -> ta )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "ffn",
+   "syl"
+  ],
+  "score": 306,
+  "goal": "|- ( ph -> A Fn B )",
+  "hyps": [
+   "|- ( ph -> A : B --> C )"
+  ],
+  "existed": true,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": "ffnd"
+ },
+ {
+  "seq": [
+   "frn",
+   "syl"
+  ],
+  "score": 304,
+  "goal": "|- ( ph -> ran A C_ B )",
+  "hyps": [
+   "|- ( ph -> A : C --> B )"
+  ],
+  "existed": true,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": "frnd"
+ },
+ {
+  "seq": [
+   "fdm",
+   "syl"
+  ],
+  "score": 286,
+  "goal": "|- ( ph -> dom A = B )",
+  "hyps": [
+   "|- ( ph -> A : B --> C )"
+  ],
+  "existed": true,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": "fdmd"
+ },
+ {
+  "seq": [
+   "fvex",
+   "eqeltri",
+   "a1i"
+  ],
+  "score": 282,
+  "goal": "|- ( ph -> A e. _V )",
+  "hyps": [
+   "|- A = ( C ` B )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "syl",
+   "mpbid"
+  ],
+  "score": 274,
+  "goal": "|- ( ph -> ps )",
+  "hyps": [
+   "|- ( ph -> ch )",
+   "|- ( ch -> ( th <-> ps ) )",
+   "|- ( ph -> th )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "eqeq2d",
+   "rspcev",
+   "syl2anc"
+  ],
+  "score": 268,
+  "goal": "|- ( ph -> E. x e. C A = B )",
+  "hyps": [
+   "|- ( x = D -> B = .(+) )",
+   "|- ( ph -> D e. C )",
+   "|- ( ph -> A = .(+) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "syl",
+   "adantr"
+  ],
+  "score": 268,
+  "goal": "|- ( ( ph /\\ ps ) -> ch )",
+  "hyps": [
+   "|- ( ph -> th )",
+   "|- ( th -> ch )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "ne0i",
+   "syl"
+  ],
+  "score": 247,
+  "goal": "|- ( ph -> A =/= (/) )",
+  "hyps": [
+   "|- ( ph -> B e. A )"
+  ],
+  "existed": true,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": "ne0d"
+ },
+ {
+  "seq": [
+   "oveq2d",
+   "eqtrd"
+  ],
+  "score": 244,
+  "goal": "|- ( ph -> A = ( B D C ) )",
+  "hyps": [
+   "|- ( ph -> .(+) = C )",
+   "|- ( ph -> A = ( B D .(+) ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "ralbidv",
+   "rspcev",
+   "syl2anc"
+  ],
+  "score": 242,
+  "goal": "|- ( ph -> E. y e. B A. x e. A ps )",
+  "hyps": [
+   "|- ( y = C -> ( ps <-> ch ) )",
+   "|- ( ph -> C e. B )",
+   "|- ( ph -> A. x e. A ch )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "eqeltri",
+   "a1i"
+  ],
+  "score": 234,
+  "goal": "|- ( ph -> A e. B )",
+  "hyps": [
+   "|- A = C",
+   "|- C e. B"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "syl3anc",
+   "mpbid"
+  ],
+  "score": 234,
+  "goal": "|- ( ph -> ps )",
+  "hyps": [
+   "|- ( ph -> ch )",
+   "|- ( ph -> th )",
+   "|- ( ph -> ta )",
+   "|- ( ( ch /\\ th /\\ ta ) -> ( et <-> ps ) )",
+   "|- ( ph -> et )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "anbi12d",
+   "rspcev"
+  ],
+  "score": 230,
+  "goal": "|- ( ( A e. B /\\ ( ph /\\ ps ) ) -> E. x e. B ( ch /\\ th ) )",
+  "hyps": [
+   "|- ( x = A -> ( ch <-> ph ) )",
+   "|- ( x = A -> ( th <-> ps ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "syl",
+   "eqtrd"
+  ],
+  "score": 229,
+  "goal": "|- ( ph -> A = B )",
+  "hyps": [
+   "|- ( ph -> ps )",
+   "|- ( ps -> C = B )",
+   "|- ( ph -> A = C )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "eqid",
+   "fmptd"
+  ],
+  "score": 223,
+  "goal": "|- ( ph -> ( x e. A |-> C ) : A --> B )",
+  "hyps": [
+   "|- ( ( ph /\\ x e. A ) -> C e. B )"
+  ],
+  "existed": true,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": "fmpttd"
+ },
+ {
+  "seq": [
+   "oveq1",
+   "fveq2d"
+  ],
+  "score": 223,
+  "goal": "|- ( A = B -> ( .(+) ` ( A D C ) ) = ( .(+) ` ( B D C ) ) )",
+  "hyps": [],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "fvoveq1"
+ },
+ {
+  "seq": [
+   "jca",
+   "ex"
+  ],
+  "score": 217,
+  "goal": "|- ( ph -> ( ps -> ( ch /\\ th ) ) )",
+  "hyps": [
+   "|- ( ( ph /\\ ps ) -> ch )",
+   "|- ( ( ph /\\ ps ) -> th )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "fvex",
+   "eqeltri",
+   "mptex"
+  ],
+  "score": 172,
+  "goal": "|- ( x e. A |-> B ) e. _V",
+  "hyps": [
+   "|- A = ( D ` C )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "breq2",
+   "ralbidv",
+   "rspcev",
+   "syl2anc"
+  ],
+  "score": 162,
+  "goal": "|- ( ph -> E. x e. D A. y e. C A B x )",
+  "hyps": [
+   "|- ( ph -> .(+) e. D )",
+   "|- ( ph -> A. y e. C A B .(+) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "breq2",
+   "ralbidv",
+   "rspcev"
+  ],
+  "score": 140,
+  "goal": "|- ( ( A e. B /\\ A. x e. .(+) C D A ) -> E. y e. B A. x e. .(+) C D y )",
+  "hyps": [],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "brralrspcev"
+ },
+ {
+  "seq": [
+   "fvex",
+   "eqeltri",
+   "mptex",
+   "fvmpt"
+  ],
+  "score": 138,
+  "goal": "|- ( A e. B -> ( C ` A ) = ( x e. D |-> .(+) ) )",
+  "hyps": [
+   "|- D = ( .* ` .(x) )",
+   "|- ( y = A -> .+ = ( x e. D |-> .(+) ) )",
+   "|- C = ( y e. B |-> .+ )"
+  ],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "mptfvmpt"
+ },
+ {
+  "seq": [
+   "latjle12",
+   "syl13anc",
+   "mpbi2and"
+  ],
+  "score": 136,
+  "goal": "|- ( ph -> ( A C B ) .(+) D )",
+  "hyps": [
+   "|- .(x) = ( Base ` .* )",
+   "|- .(+) = ( le ` .* )",
+   "|- C = ( join ` .* )",
+   "|- ( ph -> .* e. Lat )",
+   "|- ( ph -> A e. .(x) )",
+   "|- ( ph -> B e. .(x) )",
+   "|- ( ph -> D e. .(x) )",
+   "|- ( ph -> A .(+) D )",
+   "|- ( ph -> B .(+) D )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "fdm",
+   "syl",
+   "syl5sseq"
+  ],
+  "score": 130,
+  "goal": "|- ( ph -> A C_ B )",
+  "hyps": [
+   "|- ( ph -> D : B --> C )",
+   "|- A C_ dom D"
+  ],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "fssdm"
+ },
+ {
+  "seq": [
+   "eqeq1d",
+   "rspcev",
+   "syl2anc"
+  ],
+  "score": 124,
+  "goal": "|- ( ph -> E. x e. C A = B )",
+  "hyps": [
+   "|- ( x = D -> A = .(+) )",
+   "|- ( ph -> D e. C )",
+   "|- ( ph -> .(+) = B )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "restid",
+   "ax-mp",
+   "eqcomi"
+  ],
+  "score": 124,
+  "goal": "|- A = ( A |`t B )",
+  "hyps": [
+   "|- B = U. A",
+   "|- A e. C"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "fvex",
+   "eqeltri",
+   "mptex",
+   "fvmpt",
+   "syl"
+  ],
+  "score": 120,
+  "goal": "|- ( ph -> ( B ` A ) = ( x e. C |-> D ) )",
+  "hyps": [
+   "|- C = ( .(x) ` .(+) )",
+   "|- ( y = A -> .* = ( x e. C |-> D ) )",
+   "|- B = ( y e. .+ |-> .* )",
+   "|- ( ph -> A e. .+ )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "2re",
+   "2pos",
+   "pm3.2i"
+  ],
+  "score": 120,
+  "goal": "|- ( 2 e. RR /\\ 0 < 2 )",
+  "hyps": [],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "ex",
+   "reximdva",
+   "mpd"
+  ],
+  "score": 116,
+  "goal": "|- ( ph -> E. x e. A ps )",
+  "hyps": [
+   "|- ( ( ( ph /\\ x e. A ) /\\ ch ) -> ps )",
+   "|- ( ph -> E. x e. A ch )"
+  ],
+  "existed": true,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": "reximddv3"
+ },
+ {
+  "seq": [
+   "rspcev",
+   "syl2anc",
+   "ex"
+  ],
+  "score": 112,
+  "goal": "|- ( ph -> ( ps -> E. x e. A ch ) )",
+  "hyps": [
+   "|- ( x = B -> ( ch <-> th ) )",
+   "|- ( ( ph /\\ ps ) -> B e. A )",
+   "|- ( ( ph /\\ ps ) -> th )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "imbi1d",
+   "ralbidv",
+   "rspcev",
+   "syl2anc"
+  ],
+  "score": 108,
+  "goal": "|- ( ph -> E. y e. B A. x e. A ( ps -> ch ) )",
+  "hyps": [
+   "|- ( y = C -> ( ps <-> th ) )",
+   "|- ( ph -> C e. B )",
+   "|- ( ph -> A. x e. A ( th -> ch ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "ovex",
+   "fvmpt",
+   "syl"
+  ],
+  "score": 106,
+  "goal": "|- ( ph -> ( B ` A ) = ( C .(+) D ) )",
+  "hyps": [
+   "|- ( x = A -> .(x) = ( C .(+) D ) )",
+   "|- B = ( x e. .* |-> .(x) )",
+   "|- ( ph -> A e. .* )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "ex",
+   "ssrdv",
+   "eqssd"
+  ],
+  "score": 104,
+  "goal": "|- ( ph -> A = B )",
+  "hyps": [
+   "|- ( ( ph /\\ x e. B ) -> x e. A )",
+   "|- ( ph -> A C_ B )"
+  ],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "eqelssd"
+ },
+ {
+  "seq": [
+   "imbi1d",
+   "ralbidv",
+   "rspcev"
+  ],
+  "score": 98,
+  "goal": "|- ( ( A e. B /\\ A. x e. C ( ph -> ps ) ) -> E. y e. B A. x e. C ( ch -> ps ) )",
+  "hyps": [
+   "|- ( y = A -> ( ch <-> ph ) )"
+  ],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "rspceaimv"
+ },
+ {
+  "seq": [
+   "eqeq2d",
+   "anbi12d",
+   "rspcev"
+  ],
+  "score": 96,
+  "goal": "|- ( ( A e. B /\\ ( ph /\\ C = D ) ) -> E. x e. B ( ps /\\ C = .(+) ) )",
+  "hyps": [
+   "|- ( x = A -> .(+) = D )",
+   "|- ( x = A -> ( ps <-> ph ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "toponunii",
+   "restid",
+   "ax-mp",
+   "eqcomi"
+  ],
+  "score": 93,
+  "goal": "|- A = ( A |`t B )",
+  "hyps": [
+   "|- A e. ( TopOn ` B )",
+   "|- A e. C"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "eqeltri",
+   "mptex",
+   "fvmpt"
+  ],
+  "score": 92,
+  "goal": "|- ( A e. B -> ( C ` A ) = ( x e. D |-> .(+) ) )",
+  "hyps": [
+   "|- D = .(x)",
+   "|- .(x) e. _V",
+   "|- ( y = A -> .* = ( x e. D |-> .(+) ) )",
+   "|- C = ( y e. B |-> .* )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "eqeltri",
+   "mptex",
+   "fvmpt",
+   "syl"
+  ],
+  "score": 90,
+  "goal": "|- ( ph -> ( B ` A ) = ( x e. C |-> D ) )",
+  "hyps": [
+   "|- C = .(+)",
+   "|- .(+) e. _V",
+   "|- ( y = A -> .(x) = ( x e. C |-> D ) )",
+   "|- B = ( y e. .* |-> .(x) )",
+   "|- ( ph -> A e. .* )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "sseq1",
+   "anbi12d",
+   "rspcev",
+   "syl12anc"
+  ],
+  "score": 90,
+  "goal": "|- ( ph -> E. x e. B ( ps /\\ x C_ A ) )",
+  "hyps": [
+   "|- ( x = C -> ( ps <-> ch ) )",
+   "|- ( ph -> C e. B )",
+   "|- ( ph -> ch )",
+   "|- ( ph -> C C_ A )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "eqtr4d",
+   "pm2.61i",
+   "eqtri"
+  ],
+  "score": 90,
+  "goal": "|- A = B",
+  "hyps": [
+   "|- ( -. ph -> C = D )",
+   "|- ( -. ph -> B = D )",
+   "|- ( ph -> C = B )",
+   "|- A = C"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "0re",
+   "1re",
+   "elicc2i"
+  ],
+  "score": 88,
+  "goal": "|- ( A e. ( 0 [,] 1 ) <-> ( A e. RR /\\ 0 <_ A /\\ A <_ 1 ) )",
+  "hyps": [],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "elicc01"
+ },
+ {
+  "seq": [
+   "2re",
+   "2pos",
+   "pm3.2i",
+   "a1i"
+  ],
+  "score": 87,
+  "goal": "|- ( ph -> ( 2 e. RR /\\ 0 < 2 ) )",
+  "hyps": [],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "eqeq2d",
+   "anbi12d",
+   "rspcev",
+   "syl12anc"
+  ],
+  "score": 84,
+  "goal": "|- ( ph -> E. x e. C ( ps /\\ A = B ) )",
+  "hyps": [
+   "|- ( x = D -> B = .(+) )",
+   "|- ( x = D -> ( ps <-> ch ) )",
+   "|- ( ph -> D e. C )",
+   "|- ( ph -> ch )",
+   "|- ( ph -> A = .(+) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "eqeq12d",
+   "syl5ibr",
+   "expcom",
+   "a2d"
+  ],
+  "score": 75,
+  "goal": "|- ( ph -> ( ( ps -> ch ) -> ( ps -> A = B ) ) )",
+  "hyps": [
+   "|- ( ( ps /\\ ph ) -> A = C )",
+   "|- ( ( ps /\\ ph ) -> B = D )",
+   "|- ( ch -> C = D )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "fveq2",
+   "eqeq2d",
+   "rspcev",
+   "syl2anc"
+  ],
+  "score": 69,
+  "goal": "|- ( ph -> E. x e. C A = ( B ` x ) )",
+  "hyps": [
+   "|- ( ph -> D e. C )",
+   "|- ( ph -> A = ( B ` D ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "breq2",
+   "imbi1d",
+   "ralbidv",
+   "rspcev",
+   "syl2anc"
+  ],
+  "score": 64,
+  "goal": "|- ( ph -> E. x e. D A. y e. C ( A B x -> ps ) )",
+  "hyps": [
+   "|- ( ph -> .(+) e. D )",
+   "|- ( ph -> A. y e. C ( A B .(+) -> ps ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "a2d",
+   "syld",
+   "expcom",
+   "a2d",
+   "uzind4",
+   "mpcom",
+   "mpd"
+  ],
+  "score": 60,
+  "goal": "|- ( ph -> ps )",
+  "hyps": [
+   "|- ( ( ch /\\ x e. ( ZZ>= ` A ) ) -> ( th -> ( ta -> et ) ) )",
+   "|- ( ( ch /\\ x e. ( ZZ>= ` A ) ) -> ( ze -> ( th -> ta ) ) )",
+   "|- ( y = A -> ( si <-> rh ) )",
+   "|- ( y = x -> ( si <-> ( ch -> ze ) ) )",
+   "|- ( y = ( x + 1 ) -> ( si <-> ( ch -> ( th -> et ) ) ) )",
+   "|- ( y = B -> ( si <-> ( ph -> ( mu -> ps ) ) ) )",
+   "|- ( A e. ZZ -> rh )",
+   "|- ( ph -> B e. ( ZZ>= ` A ) )",
+   "|- ( ph -> mu )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "expr",
+   "a2d",
+   "syld",
+   "expcom",
+   "a2d"
+  ],
+  "score": 60,
+  "goal": "|- ( ph -> ( ( ps -> ch ) -> ( ps -> ( th -> ta ) ) ) )",
+  "hyps": [
+   "|- ( ( ps /\\ ( ph /\\ th ) ) -> ( et -> ta ) )",
+   "|- ( ( ps /\\ ph ) -> ( ch -> ( th -> et ) ) )"
+  ],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "animpimp2impd"
+ },
+ {
+  "seq": [
+   "oveq2",
+   "oveq1d",
+   "fveq2d",
+   "oveq1d",
+   "oveq12d"
+  ],
+  "score": 60,
+  "goal": "|- ( A = B -> ( C ., ( ( .+ ` ( ( D .(+) A ) .* .(x) ) ) .+b .+^ ) ) = ( .- ., ( ( .+ ` ( ( D .(+) B ) .* .(x) ) ) .+b .+^ ) ) )",
+  "hyps": [
+   "|- ( A = B -> C = .- )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "imbi12d",
+   "rspcv",
+   "syl",
+   "mpid"
+  ],
+  "score": 60,
+  "goal": "|- ( ph -> ( A. x e. A ( ps -> ch ) -> th ) )",
+  "hyps": [
+   "|- ( x = B -> ( ps <-> ta ) )",
+   "|- ( x = B -> ( ch <-> th ) )",
+   "|- ( ph -> B e. A )",
+   "|- ( ph -> ta )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "oveq1",
+   "eqeq2d",
+   "rspcev",
+   "syl2anc"
+  ],
+  "score": 60,
+  "goal": "|- ( ph -> E. x e. D A = ( x C B ) )",
+  "hyps": [
+   "|- ( ph -> .(+) e. D )",
+   "|- ( ph -> A = ( .(+) C B ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "oveq2",
+   "eqeq1d",
+   "anbi12d",
+   "ralbidv"
+  ],
+  "score": 60,
+  "goal": "|- ( A = B -> ( A. x e. .(x) ( ph /\\ ( C D A ) = .(+) ) <-> A. x e. .(x) ( ps /\\ ( C D B ) = .(+) ) ) )",
+  "hyps": [
+   "|- ( A = B -> ( ph <-> ps ) )"
+  ],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "ovanraleqv"
+ },
+ {
+  "seq": [
+   "elrnmpt",
+   "ax-mp",
+   "biimpi",
+   "adantl"
+  ],
+  "score": 57,
+  "goal": "|- ( ( ph /\\ A e. ran B ) -> E. x e. D A = C )",
+  "hyps": [
+   "|- B = ( x e. D |-> C )",
+   "|- A e. .(+)"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "fveq2",
+   "eqeq1d",
+   "rspcev",
+   "syl2anc"
+  ],
+  "score": 57,
+  "goal": "|- ( ph -> E. x e. C ( A ` x ) = B )",
+  "hyps": [
+   "|- ( ph -> D e. C )",
+   "|- ( ph -> ( A ` D ) = B )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "fvex",
+   "eqeltri",
+   "mptex",
+   "a1i"
+  ],
+  "score": 57,
+  "goal": "|- ( ph -> ( x e. A |-> B ) e. _V )",
+  "hyps": [
+   "|- A = ( D ` C )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "jca",
+   "ex",
+   "reximdv2",
+   "mpd"
+  ],
+  "score": 57,
+  "goal": "|- ( ph -> E. x e. A ps )",
+  "hyps": [
+   "|- ( ( ph /\\ ( x e. B /\\ ch ) ) -> x e. A )",
+   "|- ( ( ph /\\ ( x e. B /\\ ch ) ) -> ps )",
+   "|- ( ph -> E. x e. B ch )"
+  ],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "reximssdv"
+ },
+ {
+  "seq": [
+   "oveq1",
+   "0p1e1",
+   "syl6eq",
+   "fveq2d"
+  ],
+  "score": 57,
+  "goal": "|- ( A = 0 -> ( B ` ( A + 1 ) ) = ( B ` 1 ) )",
+  "hyps": [],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "fv0p1e1"
+ },
+ {
+  "seq": [
+   "restid",
+   "ax-mp",
+   "eqcomi",
+   "cncfcn"
+  ],
+  "score": 57,
+  "goal": "|- ( ( A C_ CC /\\ B C_ CC ) -> ( A -cn-> B ) = ( C Cn D ) )",
+  "hyps": [
+   "|- B = U. D",
+   "|- D e. .(+)",
+   "|- D = ( TopOpen ` CCfld )",
+   "|- C = ( D |`t A )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "sseq1d",
+   "anbi12d",
+   "rspcev",
+   "syl12anc"
+  ],
+  "score": 57,
+  "goal": "|- ( ph -> E. x e. C ( ps /\\ A C_ B ) )",
+  "hyps": [
+   "|- ( x = D -> A = .(+) )",
+   "|- ( x = D -> ( ps <-> ch ) )",
+   "|- ( ph -> D e. C )",
+   "|- ( ph -> ch )",
+   "|- ( ph -> .(+) C_ B )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "toponunii",
+   "restid",
+   "ax-mp",
+   "eqcomi",
+   "cncfcn"
+  ],
+  "score": 56,
+  "goal": "|- ( ( A C_ CC /\\ B C_ CC ) -> ( A -cn-> B ) = ( C Cn D ) )",
+  "hyps": [
+   "|- D e. ( TopOn ` B )",
+   "|- D e. .(+)",
+   "|- D = ( TopOpen ` CCfld )",
+   "|- C = ( D |`t A )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "expr",
+   "a2d",
+   "syld",
+   "expcom",
+   "a2d",
+   "uzind4",
+   "mpcom"
+  ],
+  "score": 54,
+  "goal": "|- ( ph -> ps )",
+  "hyps": [
+   "|- ( ( ch /\\ ( x e. ( ZZ>= ` A ) /\\ th ) ) -> ( ta -> et ) )",
+   "|- ( ( ch /\\ x e. ( ZZ>= ` A ) ) -> ( ze -> ( th -> ta ) ) )",
+   "|- ( y = A -> ( si <-> rh ) )",
+   "|- ( y = x -> ( si <-> ( ch -> ze ) ) )",
+   "|- ( y = ( x + 1 ) -> ( si <-> ( ch -> ( th -> et ) ) ) )",
+   "|- ( y = B -> ( si <-> ( ph -> ps ) ) )",
+   "|- ( A e. ZZ -> rh )",
+   "|- ( ph -> B e. ( ZZ>= ` A ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "a2d",
+   "syld",
+   "expcom",
+   "a2d",
+   "uzind4",
+   "mpcom"
+  ],
+  "score": 50,
+  "goal": "|- ( ph -> ps )",
+  "hyps": [
+   "|- ( ( ch /\\ x e. ( ZZ>= ` A ) ) -> ( th -> ( ta -> et ) ) )",
+   "|- ( ( ch /\\ x e. ( ZZ>= ` A ) ) -> ( ze -> ( th -> ta ) ) )",
+   "|- ( y = A -> ( si <-> rh ) )",
+   "|- ( y = x -> ( si <-> ( ch -> ze ) ) )",
+   "|- ( y = ( x + 1 ) -> ( si <-> ( ch -> ( th -> et ) ) ) )",
+   "|- ( y = B -> ( si <-> ( ph -> ps ) ) )",
+   "|- ( A e. ZZ -> rh )",
+   "|- ( ph -> B e. ( ZZ>= ` A ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "oveq2",
+   "oveq1d",
+   "fveq2d",
+   "oveq1d",
+   "oveq12d",
+   "cbvmptv"
+  ],
+  "score": 50,
+  "goal": "|- ( x e. A |-> ( B .+b ( ( .* ` ( ( C D x ) .(x) .(+) ) ) .+^ .+ ) ) ) = ( y e. A |-> ( ., .+b ( ( .* ` ( ( C D y ) .(x) .(+) ) ) .+^ .+ ) ) )",
+  "hyps": [
+   "|- ( x = y -> B = ., )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "syld",
+   "expcom",
+   "a2d",
+   "uzind4",
+   "mpcom",
+   "mpd"
+  ],
+  "score": 50,
+  "goal": "|- ( ph -> ps )",
+  "hyps": [
+   "|- ( ( ch /\\ x e. ( ZZ>= ` A ) ) -> ( th -> ta ) )",
+   "|- ( ( ch /\\ x e. ( ZZ>= ` A ) ) -> ( ta -> et ) )",
+   "|- ( y = A -> ( ze <-> si ) )",
+   "|- ( y = x -> ( ze <-> ( ch -> th ) ) )",
+   "|- ( y = ( x + 1 ) -> ( ze <-> ( ch -> et ) ) )",
+   "|- ( y = B -> ( ze <-> ( ph -> ( rh -> ps ) ) ) )",
+   "|- ( A e. ZZ -> si )",
+   "|- ( ph -> B e. ( ZZ>= ` A ) )",
+   "|- ( ph -> rh )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "imaeq1d",
+   "xpeq1d",
+   "uneq12d",
+   "oveq12d",
+   "csbeq2dv",
+   "eqtrd",
+   "mpteq2dv"
+  ],
+  "score": 48,
+  "goal": "|- ( ph -> ( x e. A |-> B ) = ( x e. A |-> [_ C / y ]_ ( D .+^ ( .(+) u. ( ( .(x) \" .* ) X. .+ ) ) ) ) )",
+  "hyps": [
+   "|- ( ph -> .+b = .(x) )",
+   "|- ( ph -> ., = .(+) )",
+   "|- ( ph -> .- = D )",
+   "|- ( ph -> B = [_ C / y ]_ ( .- .+^ ( ., u. ( ( .+b \" .* ) X. .+ ) ) ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "xpeq1d",
+   "uneq12d",
+   "oveq12d",
+   "csbeq2dv",
+   "eqtrd",
+   "mpteq2dv",
+   "eqeq2d"
+  ],
+  "score": 48,
+  "goal": "|- ( ph -> ( A = ( x e. B |-> C ) <-> A = ( x e. B |-> [_ D / y ]_ ( .(+) .+^ ( .(x) u. ( .* X. .+ ) ) ) ) ) )",
+  "hyps": [
+   "|- ( ph -> .+b = .* )",
+   "|- ( ph -> ., = .(x) )",
+   "|- ( ph -> .- = .(+) )",
+   "|- ( ph -> C = [_ D / y ]_ ( .- .+^ ( ., u. ( .+b X. .+ ) ) ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "eqeq12d",
+   "syl5ibr",
+   "expcom",
+   "a2d",
+   "nn0ind"
+  ],
+  "score": 48,
+  "goal": "|- ( A e. NN0 -> ph )",
+  "hyps": [
+   "|- ( ( ps /\\ x e. NN0 ) -> B = C )",
+   "|- ( ( ps /\\ x e. NN0 ) -> D = .(+) )",
+   "|- ( ch -> C = .(+) )",
+   "|- ( y = 0 -> ( th <-> ta ) )",
+   "|- ( y = x -> ( th <-> ( ps -> ch ) ) )",
+   "|- ( y = ( x + 1 ) -> ( th <-> ( ps -> B = D ) ) )",
+   "|- ( y = A -> ( th <-> ph ) )",
+   "|- ta"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "breq2",
+   "anbi2d",
+   "imbi1d",
+   "ralbidv",
+   "rspcev",
+   "syl2anc"
+  ],
+  "score": 45,
+  "goal": "|- ( ph -> E. x e. D A. y e. C ( ( ps /\\ A B x ) -> ch ) )",
+  "hyps": [
+   "|- ( ph -> .(+) e. D )",
+   "|- ( ph -> A. y e. C ( ( ps /\\ A B .(+) ) -> ch ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "expr",
+   "a2d",
+   "syld",
+   "expcom",
+   "a2d",
+   "uzind4"
+  ],
+  "score": 45,
+  "goal": "|- ( A e. ( ZZ>= ` B ) -> ph )",
+  "hyps": [
+   "|- ( ( ps /\\ ( x e. ( ZZ>= ` B ) /\\ ch ) ) -> ( th -> ta ) )",
+   "|- ( ( ps /\\ x e. ( ZZ>= ` B ) ) -> ( et -> ( ch -> th ) ) )",
+   "|- ( y = B -> ( ze <-> si ) )",
+   "|- ( y = x -> ( ze <-> ( ps -> et ) ) )",
+   "|- ( y = ( x + 1 ) -> ( ze <-> ( ps -> ( ch -> ta ) ) ) )",
+   "|- ( y = A -> ( ze <-> ph ) )",
+   "|- ( B e. ZZ -> si )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "fvprc",
+   "syl5eq",
+   "fveq2d",
+   "3eqtr4a",
+   "pm2.61i"
+  ],
+  "score": 44,
+  "goal": "|- A = ( C ` B )",
+  "hyps": [
+   "|- B = ( .(+) ` D )",
+   "|- .(x) = ( C ` (/) )",
+   "|- ( -. D e. _V -> A = .(x) )",
+   "|- ( D e. _V -> A = ( C ` B ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "fvprc",
+   "syl5eq",
+   "rneqd",
+   "rn0",
+   "syl6eq"
+  ],
+  "score": 44,
+  "goal": "|- ( -. A e. _V -> ran B = (/) )",
+  "hyps": [
+   "|- B = ( C ` A )"
+  ],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "rnfvprc"
+ },
+ {
+  "seq": [
+   "fzsn",
+   "syl",
+   "eqtrd",
+   "uneq2d",
+   "eqtrd"
+  ],
+  "score": 44,
+  "goal": "|- ( ph -> A = ( B u. { C } ) )",
+  "hyps": [
+   "|- ( ph -> C e. ZZ )",
+   "|- ( ph -> D = ( C ... C ) )",
+   "|- ( ph -> A = ( B u. D ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "ovex",
+   "fvmpt",
+   "oveqan12d",
+   "adantl",
+   "3eqtr4d"
+  ],
+  "score": 44,
+  "goal": "|- ( ( ph /\\ ( ps /\\ A e. B ) ) -> C = ( D .(x) ( .(+) ` A ) ) )",
+  "hyps": [
+   "|- ( x = A -> .* = ( .+ .+b .+^ ) )",
+   "|- .(+) = ( x e. B |-> .* )",
+   "|- ( ps -> D = ., )",
+   "|- ( ( ph /\\ ( ps /\\ A e. B ) ) -> .- = ( ., .(x) ( .+ .+b .+^ ) ) )",
+   "|- ( ( ph /\\ ( ps /\\ A e. B ) ) -> C = .- )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "eqeq12d",
+   "syl5ibr",
+   "expr",
+   "a2d",
+   "syld",
+   "expcom",
+   "a2d"
+  ],
+  "score": 42,
+  "goal": "|- ( ph -> ( ( ps -> ch ) -> ( ps -> ( th -> A = B ) ) ) )",
+  "hyps": [
+   "|- ( ( ps /\\ ( ph /\\ th ) ) -> A = C )",
+   "|- ( ( ps /\\ ( ph /\\ th ) ) -> B = D )",
+   "|- ( ta -> C = D )",
+   "|- ( ( ps /\\ ph ) -> ( ch -> ( th -> ta ) ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "imaeq1d",
+   "xpeq1d",
+   "uneq12d",
+   "oveq12d",
+   "csbeq2dv",
+   "eqtrd"
+  ],
+  "score": 40,
+  "goal": "|- ( ph -> A = [_ B / x ]_ ( C .+ ( D u. ( ( .(+) \" .(x) ) X. .* ) ) ) )",
+  "hyps": [
+   "|- ( ph -> .+^ = .(+) )",
+   "|- ( ph -> .+b = D )",
+   "|- ( ph -> ., = C )",
+   "|- ( ph -> A = [_ B / x ]_ ( ., .+ ( .+b u. ( ( .+^ \" .(x) ) X. .* ) ) ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "toponunii",
+   "restid",
+   "ax-mp",
+   "eqcomi",
+   "cncfcn",
+   "mp2an"
+  ],
+  "score": 40,
+  "goal": "|- ( A -cn-> B ) = ( C Cn D )",
+  "hyps": [
+   "|- D e. ( TopOn ` B )",
+   "|- D e. .(+)",
+   "|- D = ( TopOpen ` CCfld )",
+   "|- C = ( D |`t A )",
+   "|- A C_ CC",
+   "|- B C_ CC"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "uneq12d",
+   "oveq12d",
+   "csbeq2dv",
+   "eqtrd",
+   "mpteq2dv",
+   "eqeq2d"
+  ],
+  "score": 40,
+  "goal": "|- ( ph -> ( A = ( x e. B |-> C ) <-> A = ( x e. B |-> [_ D / y ]_ ( .(+) .+ ( .(x) u. .* ) ) ) ) )",
+  "hyps": [
+   "|- ( ph -> .+^ = .(x) )",
+   "|- ( ph -> .+b = .* )",
+   "|- ( ph -> ., = .(+) )",
+   "|- ( ph -> C = [_ D / y ]_ ( ., .+ ( .+^ u. .+b ) ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "xpeq1d",
+   "uneq12d",
+   "oveq12d",
+   "csbeq2dv",
+   "eqtrd",
+   "mpteq2dv"
+  ],
+  "score": 40,
+  "goal": "|- ( ph -> ( x e. A |-> B ) = ( x e. A |-> [_ C / y ]_ ( D .+ ( .(+) u. ( .(x) X. .* ) ) ) ) )",
+  "hyps": [
+   "|- ( ph -> .+^ = .(x) )",
+   "|- ( ph -> .+b = .(+) )",
+   "|- ( ph -> ., = D )",
+   "|- ( ph -> B = [_ C / y ]_ ( ., .+ ( .+b u. ( .+^ X. .* ) ) ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "a2d",
+   "syld",
+   "expcom",
+   "a2d",
+   "uzind4"
+  ],
+  "score": 40,
+  "goal": "|- ( A e. ( ZZ>= ` B ) -> ph )",
+  "hyps": [
+   "|- ( ( ps /\\ x e. ( ZZ>= ` B ) ) -> ( ch -> ( th -> ta ) ) )",
+   "|- ( ( ps /\\ x e. ( ZZ>= ` B ) ) -> ( et -> ( ch -> th ) ) )",
+   "|- ( y = B -> ( ze <-> si ) )",
+   "|- ( y = x -> ( ze <-> ( ps -> et ) ) )",
+   "|- ( y = ( x + 1 ) -> ( ze <-> ( ps -> ( ch -> ta ) ) ) )",
+   "|- ( y = A -> ( ze <-> ph ) )",
+   "|- ( B e. ZZ -> si )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "breq1",
+   "imbi1d",
+   "ralbidv",
+   "rspcev",
+   "syl2anc"
+  ],
+  "score": 40,
+  "goal": "|- ( ph -> E. x e. D A. y e. C ( x B A -> ps ) )",
+  "hyps": [
+   "|- ( ph -> .(+) e. D )",
+   "|- ( ph -> A. y e. C ( .(+) B A -> ps ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "breq2",
+   "anbi2d",
+   "imbi1d",
+   "ralbidv",
+   "rspcev"
+  ],
+  "score": 40,
+  "goal": "|- ( ( A e. B /\\ A. x e. .(+) ( ( ph /\\ C D A ) -> ps ) ) -> E. y e. B A. x e. .(+) ( ( ph /\\ C D y ) -> ps ) )",
+  "hyps": [],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "brimralrspcev"
+ },
+ {
+  "seq": [
+   "cnfldtopon",
+   "toponunii",
+   "restid",
+   "ax-mp",
+   "eqcomi"
+  ],
+  "score": 40,
+  "goal": "|- A = ( A |`t CC )",
+  "hyps": [
+   "|- A = ( TopOpen ` CCfld )",
+   "|- A e. B"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "expcom",
+   "a2d",
+   "uzind4",
+   "mpcom",
+   "mpd"
+  ],
+  "score": 40,
+  "goal": "|- ( ph -> ps )",
+  "hyps": [
+   "|- ( ( ch /\\ x e. ( ZZ>= ` A ) ) -> ( th -> ta ) )",
+   "|- ( y = A -> ( et <-> ze ) )",
+   "|- ( y = x -> ( et <-> ( ch -> th ) ) )",
+   "|- ( y = ( x + 1 ) -> ( et <-> ( ch -> ta ) ) )",
+   "|- ( y = B -> ( et <-> ( ph -> ( si -> ps ) ) ) )",
+   "|- ( A e. ZZ -> ze )",
+   "|- ( ph -> B e. ( ZZ>= ` A ) )",
+   "|- ( ph -> si )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "fveq2",
+   "oveq1d",
+   "fveq2d",
+   "breq1d",
+   "imbi12d"
+  ],
+  "score": 40,
+  "goal": "|- ( A = B -> ( ( ph -> ( .(x) ` ( ( C ` A ) .(+) D ) ) .+ .* ) <-> ( ps -> ( .(x) ` ( ( C ` B ) .(+) D ) ) .+ .* ) ) )",
+  "hyps": [
+   "|- ( A = B -> ( ph <-> ps ) )"
+  ],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "imbrov2fvoveq"
+ },
+ {
+  "seq": [
+   "oveq1",
+   "eleq1d",
+   "rexbidv",
+   "cbvrabv",
+   "uneq2i"
+  ],
+  "score": 40,
+  "goal": "|- ( A u. { x e. .(x) | E. y e. .(+) ( x C B ) e. D } ) = ( A u. { z e. .(x) | E. y e. .(+) ( z C B ) e. D } )",
+  "hyps": [],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "syld",
+   "expcom",
+   "a2d",
+   "uzind4",
+   "mpcom"
+  ],
+  "score": 40,
+  "goal": "|- ( ph -> ps )",
+  "hyps": [
+   "|- ( ( ch /\\ x e. ( ZZ>= ` A ) ) -> ( th -> ta ) )",
+   "|- ( ( ch /\\ x e. ( ZZ>= ` A ) ) -> ( ta -> et ) )",
+   "|- ( y = A -> ( ze <-> si ) )",
+   "|- ( y = x -> ( ze <-> ( ch -> th ) ) )",
+   "|- ( y = ( x + 1 ) -> ( ze <-> ( ch -> et ) ) )",
+   "|- ( y = B -> ( ze <-> ( ph -> ps ) ) )",
+   "|- ( A e. ZZ -> si )",
+   "|- ( ph -> B e. ( ZZ>= ` A ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "a2d",
+   "syl5",
+   "expcom",
+   "a2d",
+   "adantl",
+   "findcard2s",
+   "mpcom"
+  ],
+  "score": 36,
+  "goal": "|- ( ph -> ps )",
+  "hyps": [
+   "|- ( ( ch /\\ -. x e. y ) -> ( th -> ( ta -> et ) ) )",
+   "|- ( ze -> ( th -> ta ) )",
+   "|- ( z = (/) -> ( si <-> rh ) )",
+   "|- ( z = y -> ( si <-> ( ch -> ze ) ) )",
+   "|- ( z = ( y u. { x } ) -> ( si <-> ( ch -> ( th -> et ) ) ) )",
+   "|- ( z = A -> ( si <-> ( ph -> ps ) ) )",
+   "|- rh",
+   "|- ( ph -> A e. Fin )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "oveq1",
+   "oveq2d",
+   "oveq2d",
+   "eqeq1d",
+   "anbi12d",
+   "rspc2ev",
+   "syl112anc"
+  ],
+  "score": 36,
+  "goal": "|- ( ph -> E. y e. B E. x e. A ps )",
+  "hyps": [
+   "|- ( x = C -> ( ch <-> th ) )",
+   "|- ( y = D -> ( ps <-> ( ch /\\ ( .(+) .+b ( .(x) .+^ ( x .+ .* ) ) ) = ., ) ) )",
+   "|- ( ph -> D e. B )",
+   "|- ( ph -> C e. A )",
+   "|- ( ph -> th )",
+   "|- ( ph -> ( .(+) .+b ( .(x) .+^ ( C .+ .* ) ) ) = ., )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "syl5",
+   "expcom",
+   "a2d",
+   "adantl",
+   "findcard2s",
+   "mpcom",
+   "mpi"
+  ],
+  "score": 36,
+  "goal": "|- ( ph -> ps )",
+  "hyps": [
+   "|- ( ch -> th )",
+   "|- ( ( ta /\\ -. x e. y ) -> ( th -> et ) )",
+   "|- ( z = (/) -> ( ze <-> si ) )",
+   "|- ( z = y -> ( ze <-> ( ta -> ch ) ) )",
+   "|- ( z = ( y u. { x } ) -> ( ze <-> ( ta -> et ) ) )",
+   "|- ( z = A -> ( ze <-> ( ph -> ( rh -> ps ) ) ) )",
+   "|- si",
+   "|- ( ph -> A e. Fin )",
+   "|- rh"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "oveq1d",
+   "fveq2d",
+   "oveq1d",
+   "oveq12d",
+   "cbvmptv"
+  ],
+  "score": 36,
+  "goal": "|- ( x e. A |-> ( B .+^ ( ( .(x) ` ( C .(+) D ) ) .+ .* ) ) ) = ( y e. A |-> ( .+b .+^ ( ( .(x) ` ( ., .(+) D ) ) .+ .* ) ) )",
+  "hyps": [
+   "|- ( x = y -> C = ., )",
+   "|- ( x = y -> B = .+b )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "sylan2",
+   "anassrs",
+   "ralbidva",
+   "rexbidva",
+   "ralbidv"
+  ],
+  "score": 36,
+  "goal": "|- ( ph -> ( A. z e. C E. y e. B A. x e. A ps <-> A. z e. C E. y e. B A. x e. A ch ) )",
+  "hyps": [
+   "|- ( ( y e. B /\\ x e. A ) -> th )",
+   "|- ( ( ph /\\ th ) -> ( ps <-> ch ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "breq2",
+   "anbi12d",
+   "imbi1d",
+   "2ralbidv",
+   "rspcev",
+   "syl2anc"
+  ],
+  "score": 35,
+  "goal": "|- ( ph -> E. x e. .(+) A. z e. D A. y e. C ( ( ps /\\ A B x ) -> ch ) )",
+  "hyps": [
+   "|- ( x = .(x) -> ( ps <-> th ) )",
+   "|- ( ph -> .(x) e. .(+) )",
+   "|- ( ph -> A. z e. D A. y e. C ( ( th /\\ A B .(x) ) -> ch ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "breq2",
+   "imbi1d",
+   "ralbidv",
+   "rspcev",
+   "syl2anc",
+   "ralrimivva"
+  ],
+  "score": 35,
+  "goal": "|- ( ph -> A. w e. .(x) A. z e. .(+) E. x e. D A. y e. C ( A B x -> ps ) )",
+  "hyps": [
+   "|- ( ( ph /\\ ( w e. .(x) /\\ z e. .(+) ) ) -> .* e. D )",
+   "|- ( ( ph /\\ ( w e. .(x) /\\ z e. .(+) ) ) -> A. y e. C ( A B .* -> ps ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "cbvral",
+   "a1i",
+   "bitrd",
+   "cbvrexv",
+   "a1i",
+   "bitrd"
+  ],
+  "score": 35,
+  "goal": "|- ( ph -> ( ps <-> E. y e. B A. x e. A ch ) )",
+  "hyps": [
+   "|- F/ x th",
+   "|- F/ z ch",
+   "|- ( z = x -> ( th <-> ch ) )",
+   "|- ( w = y -> ( ta <-> A. z e. A th ) )",
+   "|- ( ph -> ( ps <-> E. w e. B ta ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "eqeq12d",
+   "syl5ibr",
+   "expr",
+   "a2d",
+   "syld",
+   "expcom"
+  ],
+  "score": 35,
+  "goal": "|- ( ph -> ( ps -> ( ch -> ( th -> A = B ) ) ) )",
+  "hyps": [
+   "|- ( ( ps /\\ ( ph /\\ th ) ) -> A = C )",
+   "|- ( ( ps /\\ ( ph /\\ th ) ) -> B = D )",
+   "|- ( ta -> C = D )",
+   "|- ( ( ps /\\ ph ) -> ( ch -> ( th -> ta ) ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "fvprc",
+   "syl5eq",
+   "rneqd",
+   "rn0",
+   "syl6eq",
+   "nsyl2"
+  ],
+  "score": 35,
+  "goal": "|- ( ph -> A e. _V )",
+  "hyps": [
+   "|- B = ( C ` A )",
+   "|- ( ph -> -. ran B = (/) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "ltle",
+   "syl2anc",
+   "sylbid",
+   "impr",
+   "sylan2b",
+   "ralrimiva"
+  ],
+  "score": 35,
+  "goal": "|- ( ph -> A. x e. C A <_ B )",
+  "hyps": [
+   "|- ( ( ph /\\ ps ) -> A e. RR )",
+   "|- ( ( ph /\\ ps ) -> B e. RR )",
+   "|- ( ( ph /\\ ps ) -> ( ch <-> A < B ) )",
+   "|- ( x e. C <-> ( ps /\\ ch ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "reex",
+   "reex",
+   "xpex",
+   "inex2",
+   "nnex",
+   "elmap"
+  ],
+  "score": 35,
+  "goal": "|- ( A e. ( ( B i^i ( RR X. RR ) ) ^m NN ) <-> A : NN --> ( B i^i ( RR X. RR ) ) )",
+  "hyps": [],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "elovolmlem"
+ },
+ {
+  "seq": [
+   "syl5ibr",
+   "expr",
+   "a2d",
+   "syld",
+   "expcom",
+   "a2d"
+  ],
+  "score": 35,
+  "goal": "|- ( ph -> ( ( ps -> ch ) -> ( ps -> ( th -> ta ) ) ) )",
+  "hyps": [
+   "|- ( et -> ze )",
+   "|- ( ( ps /\\ ( ph /\\ th ) ) -> ( ta <-> ze ) )",
+   "|- ( ( ps /\\ ph ) -> ( ch -> ( th -> et ) ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "cbvrex",
+   "a1i",
+   "bitrd",
+   "cbvralv",
+   "a1i",
+   "bitrd",
+   "cbvrexv"
+  ],
+  "score": 30,
+  "goal": "|- ( E. x e. A ph <-> E. w e. A A. z e. C E. y e. B ps )",
+  "hyps": [
+   "|- F/ y ch",
+   "|- F/ v ps",
+   "|- ( v = y -> ( ch <-> ps ) )",
+   "|- ( u = z -> ( th <-> E. v e. B ch ) )",
+   "|- ( x = w -> ( ph <-> A. u e. C th ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "elequ2",
+   "anbi1d",
+   "exbidv",
+   "bibi2d",
+   "albidv",
+   "imbi2d",
+   "exbidv"
+  ],
+  "score": 30,
+  "goal": "|- ( x = y -> ( E. u ( ph -> A. v ( ps <-> E. w ( z e. x /\\ ch ) ) ) <-> E. u ( ph -> A. v ( ps <-> E. w ( z e. y /\\ ch ) ) ) ) )",
+  "hyps": [],
+  "existed": false,
+  "added_2022": true,
+  "added_2024": true,
+  "label24": "axreplem"
+ },
+ {
+  "seq": [
+   "fveq2",
+   "sseq1d",
+   "anbi12d",
+   "rspcev",
+   "syl12anc",
+   "rexlimddv",
+   "ralrimivva"
+  ],
+  "score": 30,
+  "goal": "|- ( ph -> A. z e. .(+) A. y e. D E. x e. C ( ps /\\ ( A ` x ) C_ B ) )",
+  "hyps": [
+   "|- ( x = .(x) -> ( ps <-> ch ) )",
+   "|- ( ( ( ph /\\ ( z e. .(+) /\\ y e. D ) ) /\\ ( w e. .* /\\ th ) ) -> .(x) e. C )",
+   "|- ( ( ( ph /\\ ( z e. .(+) /\\ y e. D ) ) /\\ ( w e. .* /\\ th ) ) -> ch )",
+   "|- ( ( ( ph /\\ ( z e. .(+) /\\ y e. D ) ) /\\ ( w e. .* /\\ th ) ) -> ( A ` .(x) ) C_ B )",
+   "|- ( ( ph /\\ ( z e. .(+) /\\ y e. D ) ) -> E. w e. .* th )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "nfop",
+   "nfcxfr",
+   "nffv",
+   "nfop",
+   "nfsn",
+   "nfun",
+   "nfcxfr"
+  ],
+  "score": 30,
+  "goal": "|- F/_ x A",
+  "hyps": [
+   "|- F/_ x B",
+   "|- F/_ x C",
+   "|- D = <. B , C >.",
+   "|- F/_ x .(+)",
+   "|- F/_ x .(x)",
+   "|- F/_ x .*",
+   "|- A = ( .* u. { <. .(x) , ( .(+) ` D ) >. } )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "nfres",
+   "nfop",
+   "nfcxfr",
+   "nffv",
+   "nfop",
+   "nfsn",
+   "nfun"
+  ],
+  "score": 30,
+  "goal": "|- F/_ x ( A u. { <. B , ( D ` C ) >. } )",
+  "hyps": [
+   "|- F/_ x .(+)",
+   "|- F/_ x .(x)",
+   "|- F/_ x .*",
+   "|- C = <. .* , ( .(+) |` .(x) ) >.",
+   "|- F/_ x D",
+   "|- F/_ x B",
+   "|- F/_ x A"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "releldm",
+   "ex",
+   "syl",
+   "sylbird",
+   "mpan2i",
+   "impbid",
+   "bitrd"
+  ],
+  "score": 30,
+  "goal": "|- ( ph -> ( ps <-> ch ) )",
+  "hyps": [
+   "|- ( ph -> Rel A )",
+   "|- ( ph -> ( B A C <-> ( ch /\\ th ) ) )",
+   "|- th",
+   "|- ( ph -> ( B e. dom A -> ch ) )",
+   "|- ( ph -> ( ps <-> B e. dom A ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "syl5ibr",
+   "expr",
+   "a2d",
+   "syld",
+   "expcom",
+   "a2d",
+   "uzind4"
+  ],
+  "score": 30,
+  "goal": "|- ( A e. ( ZZ>= ` B ) -> ph )",
+  "hyps": [
+   "|- ( ps -> ch )",
+   "|- ( ( th /\\ ( x e. ( ZZ>= ` B ) /\\ ta ) ) -> ( et <-> ch ) )",
+   "|- ( ( th /\\ x e. ( ZZ>= ` B ) ) -> ( ze -> ( ta -> ps ) ) )",
+   "|- ( y = B -> ( si <-> rh ) )",
+   "|- ( y = x -> ( si <-> ( th -> ze ) ) )",
+   "|- ( y = ( x + 1 ) -> ( si <-> ( th -> ( ta -> et ) ) ) )",
+   "|- ( y = A -> ( si <-> ph ) )",
+   "|- ( B e. ZZ -> rh )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "oveq2d",
+   "oveq2d",
+   "eqeq1d",
+   "anbi12d",
+   "rspc2ev",
+   "syl112anc"
+  ],
+  "score": 30,
+  "goal": "|- ( ph -> E. y e. B E. x e. A ps )",
+  "hyps": [
+   "|- ( x = C -> D = .(+) )",
+   "|- ( x = C -> ( ch <-> th ) )",
+   "|- ( y = .(x) -> ( ps <-> ( ch /\\ ( .* .+b ( .+ .+^ D ) ) = ., ) ) )",
+   "|- ( ph -> .(x) e. B )",
+   "|- ( ph -> C e. A )",
+   "|- ( ph -> th )",
+   "|- ( ph -> ( .* .+b ( .+ .+^ .(+) ) ) = ., )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "ovex",
+   "fvmpt",
+   "oveqan12d",
+   "adantl",
+   "3eqtr4d",
+   "ralrimivva"
+  ],
+  "score": 30,
+  "goal": "|- ( ph -> A. y e. .(x) A. x e. .(+) A = ( B D ( C ` x ) ) )",
+  "hyps": [
+   "|- ( z = x -> .* = ( .+ .+b .+^ ) )",
+   "|- C = ( z e. .(+) |-> .* )",
+   "|- ( y e. .(x) -> B = ., )",
+   "|- ( ( ph /\\ ( y e. .(x) /\\ x e. .(+) ) ) -> .- = ( ., D ( .+ .+b .+^ ) ) )",
+   "|- ( ( ph /\\ ( y e. .(x) /\\ x e. .(+) ) ) -> A = .- )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "syl5",
+   "expcom",
+   "a2d",
+   "adantl",
+   "findcard2s",
+   "mpcom"
+  ],
+  "score": 30,
+  "goal": "|- ( ph -> ps )",
+  "hyps": [
+   "|- ( ch -> th )",
+   "|- ( ( ta /\\ -. x e. y ) -> ( th -> et ) )",
+   "|- ( z = (/) -> ( ze <-> si ) )",
+   "|- ( z = y -> ( ze <-> ( ta -> ch ) ) )",
+   "|- ( z = ( y u. { x } ) -> ( ze <-> ( ta -> et ) ) )",
+   "|- ( z = A -> ( ze <-> ( ph -> ps ) ) )",
+   "|- si",
+   "|- ( ph -> A e. Fin )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "rexeqbidv",
+   "rexeqbidv",
+   "rexeqbidv",
+   "rspcev",
+   "syl2anc",
+   "ex",
+   "impbid"
+  ],
+  "score": 24,
+  "goal": "|- ( ph -> ( E. w e. D E. z e. C E. y e. B E. x e. A ps <-> ch ) )",
+  "hyps": [
+   "|- ( w = .(+) -> A = .(x) )",
+   "|- ( w = .(+) -> ( ps <-> th ) )",
+   "|- ( w = .(+) -> B = .* )",
+   "|- ( w = .(+) -> C = .+ )",
+   "|- ( ( ph /\\ ch ) -> .(+) e. D )",
+   "|- ( ( ph /\\ ch ) -> E. z e. .+ E. y e. .* E. x e. .(x) th )",
+   "|- ( ph -> ( E. w e. D E. z e. C E. y e. B E. x e. A ps -> ch ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "rexeqbidv",
+   "rexeqbidv",
+   "rspcev",
+   "syl2anc",
+   "ex",
+   "impbid",
+   "syl5bb"
+  ],
+  "score": 24,
+  "goal": "|- ( ph -> ( ps <-> ch ) )",
+  "hyps": [
+   "|- ( x = A -> B = C )",
+   "|- ( x = A -> ( th <-> ta ) )",
+   "|- ( x = A -> D = .(+) )",
+   "|- ( ( ph /\\ ch ) -> A e. .(x) )",
+   "|- ( ( ph /\\ ch ) -> E. z e. .(+) E. y e. C ta )",
+   "|- ( ph -> ( E. x e. .(x) E. z e. D E. y e. B th -> ch ) )",
+   "|- ( ps <-> E. x e. .(x) E. z e. D E. y e. B th )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "syl",
+   "eleq2d",
+   "biimpa",
+   "sylbi",
+   "a1i",
+   "rexlimi",
+   "syl"
+  ],
+  "score": 24,
+  "goal": "|- ( ph -> A e. B )",
+  "hyps": [
+   "|- ( ps -> ch )",
+   "|- ( ch -> C = B )",
+   "|- ( th <-> ( ps /\\ A e. C ) )",
+   "|- F/ x A e. B",
+   "|- ( ph -> E. x e. D th )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "syl5",
+   "expcom",
+   "adantl",
+   "a2d",
+   "findcard2s",
+   "mpcom",
+   "mpi"
+  ],
+  "score": 24,
+  "goal": "|- ( ph -> ps )",
+  "hyps": [
+   "|- ( ch -> th )",
+   "|- ( ( ta /\\ -. x e. y ) -> ( th -> et ) )",
+   "|- ( z = (/) -> ( ze <-> si ) )",
+   "|- ( z = y -> ( ze <-> ( ta -> ch ) ) )",
+   "|- ( z = ( y u. { x } ) -> ( ze <-> ( ta -> et ) ) )",
+   "|- ( z = A -> ( ze <-> ( ph -> ( rh -> ps ) ) ) )",
+   "|- si",
+   "|- ( ph -> A e. Fin )",
+   "|- rh"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ },
+ {
+  "seq": [
+   "syl6eq",
+   "eleq1d",
+   "syl5ibrcom",
+   "expimpd",
+   "rexlimdvva",
+   "syl5bi",
+   "ralrimiv"
+  ],
+  "score": 24,
+  "goal": "|- ( ph -> A. x e. C A e. B )",
+  "hyps": [
+   "|- ( ps -> A = D )",
+   "|- D = .(+)",
+   "|- ( ( ( ph /\\ ( y e. .(x) /\\ z e. .* ) ) /\\ ch ) -> .(+) e. B )",
+   "|- ( x e. C <-> E. y e. .(x) E. z e. .* ( ch /\\ ps ) )"
+  ],
+  "existed": false,
+  "added_2022": false,
+  "added_2024": false,
+  "label24": null
+ }
+]

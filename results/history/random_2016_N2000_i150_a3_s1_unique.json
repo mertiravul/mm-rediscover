@@ -1,0 +1,1767 @@
+{
+ "args": {
+  "system": "random",
+  "year": "2016",
+  "N": 2000,
+  "iters": 150,
+  "arity": 3,
+  "threads": 6,
+  "hmode": "unique",
+  "seed": 1,
+  "targets": "data/history/targets.json",
+  "n": null
+ },
+ "summary": [
+  {
+   "n": 25,
+   "verified": 25,
+   "recall_F": 0,
+   "recall_A": 0,
+   "recall_N": 0,
+   "prec_region": 0,
+   "prec_any": 2
+  },
+  {
+   "n": 50,
+   "verified": 50,
+   "recall_F": 0,
+   "recall_A": 0,
+   "recall_N": 0,
+   "prec_region": 0,
+   "prec_any": 2
+  },
+  {
+   "n": 100,
+   "verified": 100,
+   "recall_F": 0,
+   "recall_A": 0,
+   "recall_N": 0,
+   "prec_region": 0,
+   "prec_any": 4
+  },
+  {
+   "n": 150,
+   "verified": 150,
+   "recall_F": 0,
+   "recall_A": 0,
+   "recall_N": 0,
+   "prec_region": 0,
+   "prec_any": 4
+  },
+  {
+   "n": 150,
+   "verified": 150,
+   "recall_F": 0,
+   "recall_A": 0,
+   "recall_N": 0,
+   "prec_region": 0,
+   "prec_any": 4
+  }
+ ],
+ "lib": [
+  {
+   "uses": 1,
+   "body": "(anim1d id)",
+   "status": "ok",
+   "goal": "|- ( ( ph -> ps ) -> ( ( ph /\\ ch ) -> ( ps /\\ ch ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(a1i H0x1818)",
+   "status": "ok",
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ps"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(con3d pm2.521)",
+   "status": "ok",
+   "goal": "|- ( -. ( ph -> ps ) -> ( -. ph -> -. ps ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(alrimivv id)",
+   "status": "ok",
+   "goal": "|- ( ph -> A. u A. t ph )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(syl6 (al2imi (a4s H0x1812)) ax-7)",
+   "status": "ok",
+   "goal": "|- ( A. u A. t ph -> ( A. u ps -> A. v A. u ch ) )",
+   "hyps": [
+    "|- ( ph -> ( ps -> A. v ch ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(sb8 (nfn H0x1949))",
+   "status": "ok",
+   "goal": "|- ( A. t -. ph <-> A. u [ u / t ] -. ph )",
+   "hyps": [
+    "|- F/ u ph"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(syl ax10lem21 (syl (syl ax10lem20 ax10lem21) ax10lem20))",
+   "status": "ok",
+   "goal": "|- ( A. t t = u -> A. v v = w )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 7
+  },
+  {
+   "uses": 1,
+   "body": "(mpid H0x44 (imim2d H1x44))",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ( ps -> ch ) -> th ) )",
+   "hyps": [
+    "|- ( ph -> ps )",
+    "|- ( ph -> ( ch -> th ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(bitr4i (3bitri (imbi2i notbi) pm5.74 notbi) (bibi12i df-an df-an))",
+   "status": "ok",
+   "goal": "|- ( ( ph -> ( ps <-> ch ) ) <-> ( ( ph /\\ ps ) <-> ( ph /\\ ch ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 9
+  },
+  {
+   "uses": 1,
+   "body": "(adantrd (pm2.21d H1x883))",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ( ps /\\ ch ) -> th ) )",
+   "hyps": [
+    "|- ( ph -> -. ps )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(syl5 orc bi2)",
+   "status": "ok",
+   "goal": "|- ( ( ph <-> ( ps \\/ ch ) ) -> ( ps -> ph ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(3bitr4g (anbi12d (anbi12d H0x1202 H1x1202) H2x1202) df-3an df-3an)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ( ps /\\ ch /\\ th ) <-> ( ta /\\ et /\\ ze ) ) )",
+   "hyps": [
+    "|- ( ph -> ( ps <-> ta ) )",
+    "|- ( ph -> ( ch <-> et ) )",
+    "|- ( ph -> ( th <-> ze ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 8
+  },
+  {
+   "uses": 1,
+   "body": "(nfd nfae a16g)",
+   "status": "ok",
+   "goal": "|- ( A. t t = u -> F/ v ph )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 3,
+   "body": "(pm2.43i ax-10o)",
+   "status": "ok",
+   "goal": "|- ( A. t t = u -> A. u t = u )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(19.23 nfa1)",
+   "status": "ok",
+   "goal": "|- ( A. t ( ph -> A. t ps ) <-> ( E. t ph -> A. t ps ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [
+    "bj-biexal1"
+   ],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(pm5.74i H0x299)",
+   "status": "ok",
+   "goal": "|- ( ( ph -> ps ) <-> ( ph -> ch ) )",
+   "hyps": [
+    "|- ( ph -> ( ps <-> ch ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(equcoms sbequi)",
+   "status": "ok",
+   "goal": "|- ( t = u -> ( [ u / v ] ph -> [ t / v ] ph ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [
+    "frege57b"
+   ],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(bitru (olci tru))",
+   "status": "ok",
+   "goal": "|- ( ( ph \\/ T. ) <-> T. )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(albii bi2.04)",
+   "status": "ok",
+   "goal": "|- ( A. t ( ph -> ( ps -> ch ) ) <-> A. t ( ps -> ( ph -> ch ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(imp (imp4b H0x562))",
+   "status": "ok",
+   "goal": "|- ( ( ( ph /\\ ps ) /\\ ( ch /\\ th ) ) -> ta )",
+   "hyps": [
+    "|- ( ph -> ( ps -> ( ch -> ( th -> ta ) ) ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(3bitr4i (19.41 H0x1732) exancom ancom)",
+   "status": "ok",
+   "goal": "|- ( E. t ( ph /\\ ps ) <-> ( ph /\\ E. t ps ) )",
+   "hyps": [
+    "|- F/ t ph"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(3ad2ant3 simprl)",
+   "status": "ok",
+   "goal": "|- ( ( ph /\\ ps /\\ ( ch /\\ ( th /\\ ta ) ) ) -> th )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(3anbi12d H0x1206 biidd)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ( ps /\\ ch /\\ th ) <-> ( ta /\\ ch /\\ th ) ) )",
+   "hyps": [
+    "|- ( ph -> ( ps <-> ta ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(2exbidv (2exbidv H0x1971))",
+   "status": "ok",
+   "goal": "|- ( ph -> ( E. w E. v E. u E. t ps <-> E. w E. v E. u E. t ch ) )",
+   "hyps": [
+    "|- ( ph -> ( ps <-> ch ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(mt2d (a1i H0x102) H1x102)",
+   "status": "ok",
+   "goal": "|- ( ph -> -. ps )",
+   "hyps": [
+    "|- ch",
+    "|- ( ph -> ( ps -> -. ch ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(bitri (albii dfbi2) 19.26)",
+   "status": "ok",
+   "goal": "|- ( A. t ( ph <-> ps ) <-> ( A. t ( ph -> ps ) /\\ A. t ( ps -> ph ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(orbi2i (bitri xor2 ancom))",
+   "status": "ok",
+   "goal": "|- ( ( ph \\/ ( ps \\/_ ch ) ) <-> ( ph \\/ ( -. ( ps /\\ ch ) /\\ ( ps \\/ ch ) ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(3bitr4g (imbi2d H0x666) df-or df-or)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ( ps \\/ ch ) <-> ( ps \\/ th ) ) )",
+   "hyps": [
+    "|- ( ph -> ( ch <-> th ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(syld H1x46 (syl H0x46 H2x46))",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps -> ch ) )",
+   "hyps": [
+    "|- ( ph -> th )",
+    "|- ( ph -> ( ps -> ta ) )",
+    "|- ( th -> ( ta -> ch ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(bitri 19.26 (anbi2i (19.3ENF H0x1707)))",
+   "status": "ok",
+   "goal": "|- ( A. t ( ph /\\ ps ) <-> ( A. t ph /\\ ps ) )",
+   "hyps": [
+    "|- ( ps -> A. t ps )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(pm2.61ii (syl7 ax-4 ax-12o) (alequcoms ax10o) (alequcoms (syl5 (pm2.43i ax10o) ax10o)))",
+   "status": "ok",
+   "goal": "|- ( A. t t = u -> A. v t = u )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 11
+  },
+  {
+   "uses": 1,
+   "body": "(syl6 (al2imi ax-2) sb2)",
+   "status": "ok",
+   "goal": "|- ( A. t ( t = u -> ( ph -> ps ) ) -> ( A. t ( t = u -> ph ) -> [ u / t ] ps ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(com12 (imim1d con1))",
+   "status": "ok",
+   "goal": "|- ( ( ph -> ps ) -> ( ( -. ph -> ch ) -> ( -. ch -> ps ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(jad (adantr (imim2i (alimi pm2.21))) (adantl (imim2i (alimi ax-1))))",
+   "status": "ok",
+   "goal": "|- ( ( ( -. ph -> A. t -. ps ) /\\ ( ch -> A. t th ) ) -> ( ( ph -> ch ) -> A. t ( ps -> th ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 9
+  },
+  {
+   "uses": 1,
+   "body": "(cbv3 H0x1820 H1x1820 (biimpd H2x1820))",
+   "status": "ok",
+   "goal": "|- ( A. t ph -> A. u ps )",
+   "hyps": [
+    "|- F/ u ph",
+    "|- F/ t ps",
+    "|- ( t = u -> ( ph <-> ps ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(bitri (exbii 19.41v) 19.41v)",
+   "status": "ok",
+   "goal": "|- ( E. u E. t ( ph /\\ ps ) <-> ( E. u E. t ph /\\ ps ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(syl (alimi H0x1467) alim)",
+   "status": "ok",
+   "goal": "|- ( A. t ph -> ( A. t ps -> A. t ch ) )",
+   "hyps": [
+    "|- ( ph -> ( ps -> ch ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(expcom orc)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps -> ( ( ps /\\ ph ) \\/ ch ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(3ad2ant3 simpll)",
+   "status": "ok",
+   "goal": "|- ( ( ph /\\ ps /\\ ( ( ch /\\ th ) /\\ ta ) ) -> ch )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(nsyl2 (syl (alimi (a2i (biimpd H0x1582))) (mtoi ax-9v (al2imi con3))) ax-17)",
+   "status": "ok",
+   "goal": "|- ( A. t ( t = u -> ph ) -> ps )",
+   "hyps": [
+    "|- ( t = u -> ( ph <-> ps ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 11
+  },
+  {
+   "uses": 1,
+   "body": "(albii (equsalh H1x1791 H2x1791))",
+   "status": "ok",
+   "goal": "|- ( A. v A. t ( t = u -> ph ) <-> A. v ps )",
+   "hyps": [
+    "|- ( ps -> A. t ps )",
+    "|- ( t = u -> ( ph <-> ps ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(bicomi annim)",
+   "status": "ok",
+   "goal": "|- ( -. ( ph -> ps ) <-> ( ph /\\ -. ps ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(hbsb4ENF hba1)",
+   "status": "ok",
+   "goal": "|- ( -. A. t t = u -> ( [ u / v ] A. t ph -> A. t [ u / v ] A. t ph ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(anassrs H0x747)",
+   "status": "ok",
+   "goal": "|- ( ( ( ph /\\ ps ) /\\ ch ) -> th )",
+   "hyps": [
+    "|- ( ( ph /\\ ( ps /\\ ch ) ) -> th )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(impbii (a1i H1x220) (a1i H0x220))",
+   "status": "ok",
+   "goal": "|- ( ph <-> ps )",
+   "hyps": [
+    "|- ph",
+    "|- ps"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(syl6 equs5 sb2)",
+   "status": "ok",
+   "goal": "|- ( -. A. t t = u -> ( E. t ( t = u /\\ ph ) -> [ u / t ] ph ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(syl6ibr (imim2d con3) (3bitr4ri imnan con2b df-nan))",
+   "status": "ok",
+   "goal": "|- ( ( ph -> ps ) -> ( ( ch -> -. ps ) -> ( ph -/\\ ch ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 7
+  },
+  {
+   "uses": 1,
+   "body": "(biimpd (syl H0x1676 19.9t))",
+   "status": "ok",
+   "goal": "|- ( ph -> ( E. t ps -> ps ) )",
+   "hyps": [
+    "|- ( ph -> F/ t ps )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(imbi2i H1x306)",
+   "status": "ok",
+   "goal": "|- ( ( ph -> ps ) <-> ( ph -> ch ) )",
+   "hyps": [
+    "|- ( ps <-> ch )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(exp31 H0x1097)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps -> ( ch -> th ) ) )",
+   "hyps": [
+    "|- ( ( ( ph /\\ ps ) /\\ ch ) -> th )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(syl6 H0x71 pm2.04)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps -> ( ch -> ( th -> ta ) ) ) )",
+   "hyps": [
+    "|- ( ph -> ( ps -> ( th -> ( ch -> ta ) ) ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(syl6c H0x502 H1x502 pm3.2)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps -> ( ch /\\ th ) ) )",
+   "hyps": [
+    "|- ( ph -> ( ps -> ch ) )",
+    "|- ( ph -> ( ps -> th ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(nfim H1x1646 H0x1646)",
+   "status": "ok",
+   "goal": "|- F/ t ( ph -> ps )",
+   "hyps": [
+    "|- F/ t ps",
+    "|- F/ t ph"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(3bitr4i (orbi2i or12) orass orass)",
+   "status": "ok",
+   "goal": "|- ( ( ( ph \\/ ps ) \\/ ( ch \\/ th ) ) <-> ( ( ph \\/ ch ) \\/ ( ps \\/ th ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(syl31anc H0x1140 H1x1140 H2x1140 (jca H3x1140 H4x1140) H5x1140)",
+   "status": "ok",
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ( ph -> ch )",
+    "|- ( ph -> th )",
+    "|- ( ph -> ta )",
+    "|- ( ph -> et )",
+    "|- ( ph -> ze )",
+    "|- ( ( ( ch /\\ th /\\ ta ) /\\ ( et /\\ ze ) ) -> ps )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 8
+  },
+  {
+   "uses": 1,
+   "body": "(com45 (com4l H0x80))",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps -> ( ch -> ( th -> ( ta -> et ) ) ) ) )",
+   "hyps": [
+    "|- ( ta -> ( ph -> ( ps -> ( ch -> ( th -> et ) ) ) ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(nic-ich (nic-imp H0x1373) (nic-imp H0x1373))",
+   "status": "ok",
+   "goal": "|- ( ( ph -/\\ ph ) -/\\ ( ( ps -/\\ ps ) -/\\ ( ps -/\\ ps ) ) )",
+   "hyps": [
+    "|- ( ps -/\\ ( ph -/\\ ch ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(notbii cador)",
+   "status": "ok",
+   "goal": "|- ( -. cadd ( ph , ps , ch ) <-> -. ( ( ph /\\ ps ) \\/ ( ph /\\ ch ) \\/ ( ps /\\ ch ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(ax12olem17 hbn1)",
+   "status": "ok",
+   "goal": "|- ( A. t ( -. A. t ph -> ps ) <-> ( -. A. t ph -> A. t ps ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(mpbi H1x1457 df-xor)",
+   "status": "ok",
+   "goal": "|- -. ( ph <-> ps )",
+   "hyps": [
+    "|- ( ph \\/_ ps )"
+   ],
+   "region_new": [],
+   "any_new": [
+    "axorbtnotaiffb"
+   ],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(mpdan H2x714 (jaodan H0x714 H1x714))",
+   "status": "ok",
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ( ( ph /\\ ch ) -> ps )",
+    "|- ( ( ph /\\ th ) -> ps )",
+    "|- ( ph -> ( ch \\/ th ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(adantll (adantrr H0x697))",
+   "status": "ok",
+   "goal": "|- ( ( ( ph /\\ ps ) /\\ ( ch /\\ th ) ) -> ta )",
+   "hyps": [
+    "|- ( ( ps /\\ ch ) -> ta )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(pm2.65d H1x160 (a1d H0x160))",
+   "status": "ok",
+   "goal": "|- ( ph -> -. ps )",
+   "hyps": [
+    "|- ( ph -> -. ch )",
+    "|- ( ph -> ( ps -> ch ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(syl6rbb nbn2 bicom)",
+   "status": "ok",
+   "goal": "|- ( -. ph -> ( ( ps <-> ph ) <-> -. ps ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(alimi (mt3 ax-9v (alrimih (ax12o10lem6 (ax12o10lem11 ax12o10lem5 H1x1577)) (con3i (syl5 ax12o10lem3 H2x1577)))))",
+   "status": "ok",
+   "goal": "|- ( A. u A. t ph -> A. u ps )",
+   "hyps": [
+    "|- ( ps -> A. t ps )",
+    "|- ( t = v -> ( ph -> ps ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 12
+  },
+  {
+   "uses": 1,
+   "body": "(ax-mp merco2 (ax-mp (ax-mp merco2 mercolem3) (ax-mp (ax-mp mercolem7 mercolem7) merco2)))",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ( ps -> ch ) -> ( ( ch -> ( ps -> th ) ) -> ( ta -> ( et -> ( ps -> th ) ) ) ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 11
+  },
+  {
+   "uses": 1,
+   "body": "(sylbi df-3an (imp31 H0x1096))",
+   "status": "ok",
+   "goal": "|- ( ( ph /\\ ps /\\ ch ) -> th )",
+   "hyps": [
+    "|- ( ph -> ( ps -> ( ch -> th ) ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(nfim H0x1646 H1x1646)",
+   "status": "ok",
+   "goal": "|- F/ t ( ph -> ps )",
+   "hyps": [
+    "|- F/ t ph",
+    "|- F/ t ps"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(mpbir H1x841 (mpbiran H0x841 H2x841))",
+   "status": "ok",
+   "goal": "|- ph",
+   "hyps": [
+    "|- ps",
+    "|- ch",
+    "|- ( ph <-> ( ps /\\ ch ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(syl5bb (bitri hadbi biass) (sylibr (2thd id biidd) biass))",
+   "status": "ok",
+   "goal": "|- ( ph -> ( hadd ( ph , ps , ch ) <-> ( ps <-> ch ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 9
+  },
+  {
+   "uses": 1,
+   "body": "(3bitr4g (orbi2d H0x667) orcom orcom)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ( ps \\/ ch ) <-> ( th \\/ ch ) ) )",
+   "hyps": [
+    "|- ( ph -> ( ps <-> th ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(syl H0x193 (biimpri H1x193))",
+   "status": "ok",
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ( ph -> ch )",
+    "|- ( ps <-> ch )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(3exp H0x1103)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps -> ( ch -> th ) ) )",
+   "hyps": [
+    "|- ( ( ph /\\ ps /\\ ch ) -> th )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(imim2d (embantd (adantl ax-4) (adantr nfr)))",
+   "status": "ok",
+   "goal": "|- ( ( F/ t ph /\\ A. u ps ) -> ( ( ch -> ( ps -> ph ) ) -> ( ch -> A. t ph ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 6
+  },
+  {
+   "uses": 1,
+   "body": "(nfim nfe1 nfa1)",
+   "status": "ok",
+   "goal": "|- F/ t ( E. t ph -> A. t ps )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(ax12o10lem11 hbe1 H0x1558)",
+   "status": "ok",
+   "goal": "|- ( ( E. t ph -> ps ) -> A. t ( E. t ph -> ps ) )",
+   "hyps": [
+    "|- ( ps -> A. t ps )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(ax-mp tbw-negdf (ax-mp tbw-ax2 tbwlem4))",
+   "status": "ok",
+   "goal": "|- ( ( ph -> F. ) -> -. ph )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(syl6bb (syl5bbr H1x268 H0x268) H2x268)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps <-> ch ) )",
+   "hyps": [
+    "|- ( ph -> ( th <-> ta ) )",
+    "|- ( th <-> ps )",
+    "|- ( ta <-> ch )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(bitri orcom ordir)",
+   "status": "ok",
+   "goal": "|- ( ( ph \\/ ( ps /\\ ch ) ) <-> ( ( ps \\/ ph ) /\\ ( ch \\/ ph ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(3ad2ant1 simp2l)",
+   "status": "ok",
+   "goal": "|- ( ( ( ph /\\ ( ps /\\ ch ) /\\ th ) /\\ ta /\\ et ) -> ps )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(biimprd H1x215)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps -> ch ) )",
+   "hyps": [
+    "|- ( ph -> ( ch <-> ps ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(xchbinx notnot H0x311)",
+   "status": "ok",
+   "goal": "|- ( ph <-> -. ps )",
+   "hyps": [
+    "|- ( -. ph <-> ps )"
+   ],
+   "region_new": [],
+   "any_new": [
+    "con1bii2"
+   ],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(com12 (3imp (com4l H0x1116)))",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ( ps /\\ ch /\\ th ) -> ta ) )",
+   "hyps": [
+    "|- ( ph -> ( ps -> ( ch -> ( th -> ta ) ) ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(nic-idel (nic-iimp1 (nic-isw2 H0x1376) nic-id))",
+   "status": "ok",
+   "goal": "|- ( ph -/\\ ( ps -/\\ ps ) )",
+   "hyps": [
+    "|- ( ( ps -/\\ ch ) -/\\ ( th -/\\ ( ph -/\\ ph ) ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(sylan2 3simpb H0x1066)",
+   "status": "ok",
+   "goal": "|- ( ( ph /\\ ( ps /\\ ch /\\ th ) ) -> ta )",
+   "hyps": [
+    "|- ( ( ph /\\ ( ps /\\ th ) ) -> ta )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(ja (nsyl4 ax-4 (3syl hbn1 (alimi (con1i ax-6o)) ax-7)) ax-4)",
+   "status": "ok",
+   "goal": "|- ( ( A. u A. t -. A. u A. t ph -> A. v ph ) -> ph )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 10
+  },
+  {
+   "uses": 1,
+   "body": "(jca H1x1149 H2x1149)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps /\\ ch ) )",
+   "hyps": [
+    "|- ( ph -> ps )",
+    "|- ( ph -> ch )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(syl (alimi (a2i (biimpd H0x1582))) (mtoi ax-9v (al2imi con3)))",
+   "status": "ok",
+   "goal": "|- ( A. t ( t = u -> ph ) -> -. A. t -. ps )",
+   "hyps": [
+    "|- ( t = u -> ( ph <-> ps ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 9
+  },
+  {
+   "uses": 1,
+   "body": "(ex (syld (adantr (a4s sbequ2)) (sylan9r sbequ1 (biimprd drsb1))))",
+   "status": "ok",
+   "goal": "|- ( A. t t = u -> ( u = v -> ( [ u / t ] ph -> [ v / t ] ph ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 9
+  },
+  {
+   "uses": 1,
+   "body": "(19.3ENF H0x1715)",
+   "status": "ok",
+   "goal": "|- ( A. t ph <-> ph )",
+   "hyps": [
+    "|- ( ph -> A. t ph )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(mto H0x836 simpl)",
+   "status": "ok",
+   "goal": "|- -. ( ph /\\ ps )",
+   "hyps": [
+    "|- -. ph"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(sylan simpl H0x679)",
+   "status": "ok",
+   "goal": "|- ( ( ( ph /\\ ps ) /\\ ch ) -> th )",
+   "hyps": [
+    "|- ( ( ph /\\ ch ) -> th )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(ancomd H0x432)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps /\\ ch ) )",
+   "hyps": [
+    "|- ( ph -> ( ch /\\ ps ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(sylanl2 simpr H0x684)",
+   "status": "ok",
+   "goal": "|- ( ( ( ph /\\ ( ps /\\ ch ) ) /\\ th ) -> ta )",
+   "hyps": [
+    "|- ( ( ( ph /\\ ch ) /\\ th ) -> ta )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(bitr3d (a4s sbequ12) (sbbid nfae (a4s sbequ12)))",
+   "status": "ok",
+   "goal": "|- ( A. t t = u -> ( [ u / t ] [ w / v ] ph <-> [ w / v ] [ u / t ] ph ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 7
+  },
+  {
+   "uses": 1,
+   "body": "(orim1d pm2.621)",
+   "status": "ok",
+   "goal": "|- ( ( ph -> ps ) -> ( ( ( ph \\/ ps ) \\/ ch ) -> ( ps \\/ ch ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(a1d H0x127)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps -> ch ) )",
+   "hyps": [
+    "|- ( ph -> ch )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(syl3an2 (biimpri H0x1172) H1x1172)",
+   "status": "ok",
+   "goal": "|- ( ( ph /\\ ps /\\ ch ) -> th )",
+   "hyps": [
+    "|- ( ta <-> ps )",
+    "|- ( ( ph /\\ ta /\\ ch ) -> th )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(mpbi (ax-mp equsb2 (sbimi sbequ12r)) sbbi)",
+   "status": "ok",
+   "goal": "|- ( [ u / t ] [ u / t ] ph <-> [ u / t ] ph )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 6
+  },
+  {
+   "uses": 1,
+   "body": "(biimprd H2x1820)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps -> ch ) )",
+   "hyps": [
+    "|- ( ph -> ( ch <-> ps ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(syl6bir (drex2 (drex1 biidd)) (sylbi (19.9 nfe1) (eximi (anim2i 19.8a))))",
+   "status": "ok",
+   "goal": "|- ( A. t t = u -> ( E. t E. u ( ph /\\ ps ) -> E. t ( ph /\\ E. v ps ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 10
+  },
+  {
+   "uses": 1,
+   "body": "(notbii (impbii (imim2i pm2.21) (imim2i (ja id falim))))",
+   "status": "ok",
+   "goal": "|- ( -. ( ph -> -. ps ) <-> -. ( ph -> ( ps -> F. ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 8
+  },
+  {
+   "uses": 1,
+   "body": "(syl5 H0x1926 (al2imi sbequ1))",
+   "status": "ok",
+   "goal": "|- ( A. v t = u -> ( ph -> A. v [ u / t ] ps ) )",
+   "hyps": [
+    "|- ( ph -> A. v ps )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(jcad idd H0x519)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps -> ( ps /\\ ch ) ) )",
+   "hyps": [
+    "|- ( ph -> ( ps -> ch ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(jaoa id id)",
+   "status": "ok",
+   "goal": "|- ( ( ( ph -> ps ) \\/ ( ch -> ps ) ) -> ( ( ph /\\ ch ) -> ps ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(19.21bi H0x1695)",
+   "status": "ok",
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ( ph -> A. t ps )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(xchbinx df-an pm4.66)",
+   "status": "ok",
+   "goal": "|- ( ( -. ph /\\ ps ) <-> -. ( ph \\/ -. ps ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(xchbinxr df-nan (anbi12i nannot nannot))",
+   "status": "ok",
+   "goal": "|- ( ( ( ph -/\\ ph ) -/\\ ( ps -/\\ ps ) ) <-> -. ( -. ph /\\ -. ps ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(impbid2 ax-1 pm2.27)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps <-> ( ph -> ps ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(simprd (biimpi H0x433))",
+   "status": "ok",
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ( ph <-> ( ch /\\ ps ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(3bitr3i 19.26 (albii annim) (anbi2i alnex))",
+   "status": "ok",
+   "goal": "|- ( A. t -. ( ph -> ps ) <-> ( A. t ph /\\ -. E. t ps ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 6
+  },
+  {
+   "uses": 1,
+   "body": "(cadbi123d (a1i H0x1309) (a1i H1x1309) (a1i H2x1309))",
+   "status": "ok",
+   "goal": "|- ( ph -> ( cadd ( ps , ch , th ) <-> cadd ( ta , et , ze ) ) )",
+   "hyps": [
+    "|- ( ps <-> ta )",
+    "|- ( ch <-> et )",
+    "|- ( th <-> ze )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 7
+  },
+  {
+   "uses": 1,
+   "body": "(bibi1i df-xor)",
+   "status": "ok",
+   "goal": "|- ( ( ( ph \\/_ ps ) <-> ch ) <-> ( -. ( ph <-> ps ) <-> ch ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(bicomd H1x202)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps <-> ch ) )",
+   "hyps": [
+    "|- ( ph -> ( ch <-> ps ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(adantr simp21)",
+   "status": "ok",
+   "goal": "|- ( ( ( ph /\\ ( ps /\\ ch /\\ th ) /\\ ta ) /\\ et ) -> ps )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(con3i (alimi (con3i hba1)))",
+   "status": "ok",
+   "goal": "|- ( -. A. u -. A. t ph -> -. A. u -. A. t A. t ph )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(3bitr4i (bitri 19.26 (anbi1i 19.26)) (albii df-3an) df-3an)",
+   "status": "ok",
+   "goal": "|- ( A. t ( ph /\\ ps /\\ ch ) <-> ( A. t ph /\\ A. t ps /\\ A. t ch ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 8
+  },
+  {
+   "uses": 1,
+   "body": "(a1i nfv)",
+   "status": "ok",
+   "goal": "|- ( ph -> F/ t ps )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(adantl simp21)",
+   "status": "ok",
+   "goal": "|- ( ( ph /\\ ( ps /\\ ( ch /\\ th /\\ ta ) /\\ et ) ) -> ch )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(3ad2ant2 simp32)",
+   "status": "ok",
+   "goal": "|- ( ( ph /\\ ( ps /\\ ch /\\ ( th /\\ ta /\\ et ) ) /\\ ze ) -> ta )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(sbh H0x1906)",
+   "status": "ok",
+   "goal": "|- ( [ u / t ] ph <-> ph )",
+   "hyps": [
+    "|- ( ph -> A. t ph )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(3ad2ant1 simprr)",
+   "status": "ok",
+   "goal": "|- ( ( ( ph /\\ ( ps /\\ ch ) ) /\\ th /\\ ta ) -> ch )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(eximi H0x1493)",
+   "status": "ok",
+   "goal": "|- ( E. t ph -> E. t ps )",
+   "hyps": [
+    "|- ( ph -> ps )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(con2bii (equsal (nfn H0x1788) (notbid H1x1788)))",
+   "status": "ok",
+   "goal": "|- ( ph <-> -. A. t ( t = u -> -. ps ) )",
+   "hyps": [
+    "|- F/ t ph",
+    "|- ( t = u -> ( ps <-> ph ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 6
+  },
+  {
+   "uses": 1,
+   "body": "(ex (nfald (nfan H0x1802 nfnae) H1x1802))",
+   "status": "ok",
+   "goal": "|- ( ph -> ( -. A. t t = u -> F/ w A. v ps ) )",
+   "hyps": [
+    "|- F/ v ph",
+    "|- ( ( ph /\\ -. A. t t = u ) -> F/ w ps )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 6
+  },
+  {
+   "uses": 1,
+   "body": "(alimi H0x1577)",
+   "status": "ok",
+   "goal": "|- ( A. t ph -> A. t ps )",
+   "hyps": [
+    "|- ( ph -> ps )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(bicomi H1x1176)",
+   "status": "ok",
+   "goal": "|- ( ph <-> ps )",
+   "hyps": [
+    "|- ( ps <-> ph )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 3,
+   "body": "(ja ax-1 falim)",
+   "status": "ok",
+   "goal": "|- ( ( ph -> F. ) -> ( ps -> -. ph ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(hbal (ax12o10lem6 H0x1563))",
+   "status": "ok",
+   "goal": "|- ( A. t -. ph -> A. u A. t -. ph )",
+   "hyps": [
+    "|- ( ph -> A. u ph )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(a1i H2x823)",
+   "status": "ok",
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ps"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(ax-mp merlem6 merlem8)",
+   "status": "ok",
+   "goal": "|- ( ( ( ph -> ps ) -> ( -. ( ( ( ch -> ( th -> ph ) ) -> ta ) -> ( et -> ta ) ) -> -. th ) ) -> ( ( ( ch -> ( th -> ph ) ) -> ta ) -> ( et -> ta ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(ax-mp id (sbiedENF (hbth id) (a1i H0x1857) (a1i H1x1857)))",
+   "status": "ok",
+   "goal": "|- ( [ u / t ] ph <-> ps )",
+   "hyps": [
+    "|- ( ps -> A. t ps )",
+    "|- ( t = u -> ( ph <-> ps ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 9
+  },
+  {
+   "uses": 1,
+   "body": "(con3i (alimi (con3i ax-7)))",
+   "status": "ok",
+   "goal": "|- ( -. A. v -. A. u A. t ph -> -. A. v -. A. t A. u ph )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(syld H0x450 (exp3a H1x450))",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps -> ( ch -> th ) ) )",
+   "hyps": [
+    "|- ( ph -> ( ps -> ta ) )",
+    "|- ( ph -> ( ( ta /\\ ch ) -> th ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 4,
+   "body": "(ax-mp tbw-ax1 tbwlem1)",
+   "status": "ok",
+   "goal": "|- ( ( ph -> ps ) -> ( ( ch -> ph ) -> ( ch -> ps ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 1,
+   "body": "(ex H0x763)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( ps -> ch ) )",
+   "hyps": [
+    "|- ( ( ph /\\ ps ) -> ch )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(hbn H0x1789)",
+   "status": "ok",
+   "goal": "|- ( -. ph -> A. t -. ph )",
+   "hyps": [
+    "|- ( ph -> A. t ph )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 2,
+   "body": "(sbiedENF H1x1930 H3x1930 H4x1930)",
+   "status": "ok",
+   "goal": "|- ( ph -> ( [ u / t ] ps <-> ch ) )",
+   "hyps": [
+    "|- ( ph -> A. t ph )",
+    "|- ( ph -> ( ch -> A. t ch ) )",
+    "|- ( ph -> ( t = u -> ( ps <-> ch ) ) )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 1,
+   "body": "(imp pm3.21)",
+   "status": "ok",
+   "goal": "|- ( ( ph /\\ ps ) -> ( ps /\\ ph ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(syl6 (anc2ri (a1ii (ax-mp a9e (eximi equcomi)))) 19.29r)",
+   "status": "ok",
+   "goal": "|- ( A. t ph -> ( ps -> E. t ( u = t /\\ ph ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 8
+  },
+  {
+   "uses": 1,
+   "body": "(syl hbnt (ex (jad (adantr (imim2i (alimi pm2.21))) (adantl (imim2i (alimi ax-1))))))",
+   "status": "ok",
+   "goal": "|- ( A. t ( ph -> A. t ph ) -> ( ( ps -> A. t ch ) -> ( ( ph -> ps ) -> A. t ( ph -> ch ) ) ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 12
+  },
+  {
+   "uses": 1,
+   "body": "(alrimih (ax12olem19 ax12o10lem5) (eximi ax12o10lem3))",
+   "status": "ok",
+   "goal": "|- ( E. u A. t ph -> A. t E. u ph )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 5
+  },
+  {
+   "uses": 1,
+   "body": "(3adantl2 (adantlr H0x1068))",
+   "status": "ok",
+   "goal": "|- ( ( ( ph /\\ ps /\\ ch ) /\\ th ) -> ta )",
+   "hyps": [
+    "|- ( ( ph /\\ th ) -> ta )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 3
+  },
+  {
+   "uses": 3,
+   "body": "(imim2i simpl)",
+   "status": "ok",
+   "goal": "|- ( ( ph -> ( ps /\\ ch ) ) -> ( ph -> ps ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(nfal nfa1)",
+   "status": "ok",
+   "goal": "|- F/ t A. u A. t ph",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(ja (alrimih (hbn H0x1628) pm2.21) (alrimih H1x1628 ax-1))",
+   "status": "ok",
+   "goal": "|- ( ( ph -> ps ) -> A. t ( ph -> ps ) )",
+   "hyps": [
+    "|- ( ph -> A. t ph )",
+    "|- ( ps -> A. t ps )"
+   ],
+   "region_new": [],
+   "any_new": [],
+   "steps": 8
+  },
+  {
+   "uses": 1,
+   "body": "(orbi1i ianor)",
+   "status": "ok",
+   "goal": "|- ( ( -. ( ph /\\ ps ) \\/ ch ) <-> ( ( -. ph \\/ -. ps ) \\/ ch ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(bifal (mpbi nottru nbbn))",
+   "status": "ok",
+   "goal": "|- ( ( T. <-> F. ) <-> F. )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  },
+  {
+   "uses": 2,
+   "body": "(con3i simpr)",
+   "status": "ok",
+   "goal": "|- ( -. ph -> -. ( ps /\\ ph ) )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 2
+  },
+  {
+   "uses": 1,
+   "body": "(alimi (syl pm2.21 ax467))",
+   "status": "ok",
+   "goal": "|- ( A. v -. A. u A. t -. A. u A. t ph -> A. v ph )",
+   "hyps": [],
+   "region_new": [],
+   "any_new": [],
+   "steps": 4
+  }
+ ]
+}
