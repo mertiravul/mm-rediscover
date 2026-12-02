@@ -1,6 +1,6 @@
 """Build slides/race/race.html: a visual replay of demo runs (the race) and of H1 (the time machine).
 
-Reads every saved demo run in results/demo_cache/ and the H1 Stitch library in h1_library.json.
+Reads every saved demo run in results/demo_cache/ and the H1 Stitch library in results/history/.
 Writes one self-contained page (no network). Rerun after a live demo run to include it.
 Run from the repository root: python slides/race/make_race.py
 """
@@ -87,7 +87,7 @@ def load_runs():
 def load_h1():
     """H1 (time split): Stitch's 150 items on set.mm as of 2016, and which lemmas added by 2024 they match."""
     try:
-        lib = json.load(open(HERE / 'h1_library.json'))['lib']
+        lib = json.load(open(REPO / 'results/history/stitch_2016_N2000_i150_a3_s0_unique.json'))['lib']
     except Exception as e:
         print('H1 data not available:', e)
         return None
