@@ -1,0 +1,1367 @@
+{
+"source": "Stitch, 150 items, on the first 2000 proofs of set.mm as of end of 2016; region_new/any_new: lemmas added by 2024 that the item matches",
+"lib": [
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ps -> ph )",
+"|- ( ch -> ps )",
+"|- ch"
+],
+"goal": "|- ph"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( -. ph \\/ ph )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph <-> ps )",
+"|- ( ps <-> ps )"
+],
+"goal": "|- ( ph <-> ph )"
+},
+{
+"status": "unify_fail",
+"region_new": null,
+"any_new": null,
+"hyps": null,
+"goal": null
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ps -> ( ch -> ph ) )",
+"|- ps",
+"|- ch"
+],
+"goal": "|- ph"
+},
+{
+"status": "unify_fail",
+"region_new": null,
+"any_new": null,
+"hyps": null,
+"goal": null
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph -> A. t ph )",
+"|- ( -. A. t t = u -> A. t -. A. t t = u )",
+"|- ( A. t t = u -> ( A. t A. t ( u = u -> ph ) -> A. t A. t ( u = u -> ph ) ) )"
+],
+"goal": "|- ( -. A. t t = u -> ( A. t ( u = u -> ph ) -> A. t A. t ( u = u -> ph ) ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph -> ( y = u -> A. x z = w ) )",
+"|- ( t = y -> ( ps -> A. x ( v = z -> ch ) ) )"
+],
+"goal": "|- ( ph -> ( t = u -> ( ps -> A. x ( v = w -> ch ) ) ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ps <-> ch )",
+"|- ( ph -> ( ch <-> ch ) )"
+],
+"goal": "|- ( ph -> ( ps <-> ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph -> ph )"
+],
+"goal": "|- ( ph <-> ph )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ch <-> ps )",
+"|- ( ph -> ( ch -> A. t ch ) )"
+],
+"goal": "|- ( ph -> ( ps -> A. t ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> ( ( ( ( si -> rh ) -> ( ( F. -> mu ) -> la ) ) -> ( ( la -> si ) -> ( ka -> ( ph -> si ) ) ) ) -> ph ) )"
+],
+"goal": "|- ph"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t ch <-> ps )",
+"|- ( ph <-> ch )"
+],
+"goal": "|- ( A. t ph <-> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t ps -> A. w w = v )",
+"|- ( A. t ph -> A. t ps )",
+"|- ( A. t ps -> ph )"
+],
+"goal": "|- ( A. t ph -> u = v )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t ch -> ps )",
+"|- ( ph -> ch )"
+],
+"goal": "|- ( A. t ph -> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ph -> ( ( ph -> F. ) -> ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ph \\/ -. ph )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t -. ps -> -. ph )"
+],
+"goal": "|- ( ph -> E. t ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph <-> ps )"
+],
+"goal": "|- ( ( ph /\\ ph ) <-> ( ps /\\ ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( -. ( ps \\/ ph ) \\/ ( th \\/ ch ) )"
+],
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( ch \\/ th ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( t = u -> ph )",
+"|- ( -. ph -> A. t -. ph )"
+],
+"goal": "|- ph"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ph",
+"|- ( ph -> ph )"
+],
+"goal": "|- ph"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph <-> ps )",
+"|- ( A. t ps <-> ps )"
+],
+"goal": "|- ( A. t ph <-> ph )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( t = u -> u = t )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- F/ x ( -. A. t t = u /\\ -. A. v v = w )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( -. A. x x = t -> ( E. u E. t ph -> E. w ( ps /\\ E. v ch ) ) )",
+"|- ( E. u E. x ph <-> E. w ( ps /\\ ch ) )"
+],
+"goal": "|- ( E. u E. t ph -> E. w ( ps /\\ E. v ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ps -> A. t ps )",
+"|- ( -. ph -> A. t -. ph )"
+],
+"goal": "|- ( ( ph -> ps ) -> A. t ( ph -> ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( A. t ( ph -> ps ) -> ( A. t -. ps -> A. t -. ph ) )"
+},
+{
+"status": "ok",
+"region_new": [
+"sylg"
+],
+"any_new": [
+"sylg"
+],
+"hyps": [
+"|- ( ch -> ps )",
+"|- ( ph -> A. t ch )"
+],
+"goal": "|- ( ph -> A. t ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( t = t -> ( ph -> ph ) )"
+],
+"goal": "|- ( t = t -> ( ph <-> ph ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t ( ph -> A. t ch ) -> ch )",
+"|- ( ch -> A. t ch )",
+"|- ( ph -> ( ps <-> A. t ch ) )"
+],
+"goal": "|- ( A. t ( ph -> ps ) <-> ch )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( th <-> ( ph -> ch ) )",
+"|- ( [ u / t ] ( ph -> ch ) <-> ( ph -> ps ) )",
+"|- ( [ u / t ] th <-> th )"
+],
+"goal": "|- ( ph -> ( ps <-> ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph -> t = u )"
+],
+"goal": "|- ( ph -> ( ps -> A. t ( t = u -> ps ) ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) ) -> ta ) -> ( ( F. -> et ) -> ( ( ps -> ze ) -> ( ( F. -> si ) -> ph ) ) ) )"
+],
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ( th -> ps ) ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. w w = u -> ( A. v t = u -> A. w t = u ) )",
+"|- ( A. w w = t -> ( A. v t = u -> A. w t = u ) )"
+],
+"goal": "|- ( A. v t = u -> A. w A. v t = u )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( -. ph \\/ ch )",
+"|- ( -. ch \\/ ps )"
+],
+"goal": "|- ( ph -> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ps <-> ps )",
+"|- ( ph <-> -. ps )"
+],
+"goal": "|- ( ph <-> ph )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( E. t ch <-> ps )",
+"|- ( ph <-> ch )"
+],
+"goal": "|- ( E. t ph <-> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( -. A. w v = u -> ( [ u / v ] ps <-> [ u / t ] ph ) )",
+"|- ( [ v / t ] ph <-> ps )"
+],
+"goal": "|- ( [ u / t ] ph <-> [ u / v ] ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( -. ps \\/ th )",
+"|- ( -. ( ph \\/ th ) \\/ ch )"
+],
+"goal": "|- ( -. ( -. -. ph \\/ ps ) \\/ ch )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. u u = t -> ( t = t -> A. u t = t ) )"
+],
+"goal": "|- ( t = t -> A. u t = t )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( ps -> ( ( ps -> F. ) -> ch ) ) -> th )",
+"|- ( th -> ta )",
+"|- ( ta -> ph )"
+],
+"goal": "|- ph"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ps ) ) -/\\ ( ( ph -> ps ) -/\\ ( ph -> ps ) ) )"
+},
+{
+"status": "ok",
+"region_new": [
+"dfnot"
+],
+"any_new": [
+"dfnot"
+],
+"hyps": [],
+"goal": "|- ( -. ph <-> ( ph -> F. ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ch -/\\ ( ps -/\\ th ) )"
+],
+"goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ch -/\\ ph ) -/\\ ( ch -/\\ ph ) ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( ph /\\ ps ) <-> ch )"
+],
+"goal": "|- ( ( ph -/\\ ps ) <-> -. ch )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( [ u / t ] ph -> [ u / t ] ps ) <-> ch )"
+],
+"goal": "|- ( [ u / t ] ( ph -> ps ) <-> ch )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph -> A. u ph )"
+],
+"goal": "|- ( E. t ( t = u /\\ ph ) <-> A. t ( t = u -> ph ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t -. A. t ps -> -. ph )"
+],
+"goal": "|- ( ph -> A. t A. t ps )"
+},
+{
+"status": "unify_fail",
+"region_new": null,
+"any_new": null,
+"hyps": null,
+"goal": null
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t ps -> ph )",
+"|- ps"
+],
+"goal": "|- ph"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph <-> ( ph /\\ ps ) )"
+],
+"goal": "|- ( ph <-> ( ( ph /\\ ps ) /\\ ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( t = u -> ( th -> ch ) )",
+"|- F/ u th",
+"|- ( ph -> ( ps <-> th ) )"
+],
+"goal": "|- ( A. t ph -> ( ps -> A. u ch ) )"
+},
+{
+"status": "unify_fail",
+"region_new": null,
+"any_new": null,
+"hyps": null,
+"goal": null
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph <-> ps )",
+"|- ( ps <-> ( ps /\\ ps ) )"
+],
+"goal": "|- ( ph <-> ( ph /\\ ph ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph <-> ps )",
+"|- ( ps <-> ( ps \\/ ps ) )"
+],
+"goal": "|- ( ph <-> ( ph \\/ ph ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ph -> ( ( ph -> ps ) -> ( ch -> ps ) ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ( ( ph -> ps ) -> ( ch -> ( th -> ta ) ) ) -> ( et -> ( ( ph -> ta ) -> ( ch -> ( th -> ta ) ) ) ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( t = u -> u = u )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( A. v t = u -> ( ph <-> [ u / t ] ph ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [
+"bj-jaoi1"
+],
+"hyps": [
+"|- ( ph -> ps )"
+],
+"goal": "|- ( ( ph \\/ ps ) -> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( ( ( ps -> th ) -> ( ch -> F. ) ) -> ta ) -> ph )"
+],
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )"
+},
+{
+"status": "ok",
+"region_new": [
+"biancomi"
+],
+"any_new": [
+"biancomi"
+],
+"hyps": [
+"|- ( ph <-> ( ch /\\ ps ) )"
+],
+"goal": "|- ( ph <-> ( ps /\\ ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t ( ph -> -. ps ) <-> -. ch )"
+],
+"goal": "|- ( E. t ( ph /\\ ps ) <-> ch )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t -. ph <-> A. w [ v / u ] -. ps )"
+],
+"goal": "|- ( E. t ph <-> E. w [ v / u ] ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( -. ps \\/ ch )"
+],
+"goal": "|- ( -. ( ph \\/ ps ) \\/ ( ph \\/ ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph -> ( -. ch -> A. t -. ps ) )"
+],
+"goal": "|- ( ph -> ( E. t ps -> ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph -> A. u ph )"
+],
+"goal": "|- ( [ u / t ] ph <-> A. t ( t = u -> ph ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( u = t -> ( ph <-> ps ) )"
+],
+"goal": "|- ( [ u / t ] ph <-> [ u / t ] ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ps -> A. t ph )"
+],
+"goal": "|- ( -. A. t ph -> A. t -. ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( ph -> ps ) -> F. ) ) -> th ) -> ph )"
+],
+"goal": "|- ( ( ph -> ps ) -> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( th -> ch )",
+"|- ( ph -> ( ps -> A. t th ) )"
+],
+"goal": "|- ( ph -> ( ps -> A. t ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> si )",
+"|- ( si -> ( ( ( ( rh -> mu ) -> ( ( F. -> la ) -> ka ) ) -> ( ( ka -> rh ) -> ( ph -> ( ph -> rh ) ) ) ) -> ( ( ( ( ph -> ph ) -> ( ( F. -> ph ) -> ph ) ) -> ( ( ph -> ph ) -> ( ph -> ( ph -> ph ) ) ) ) -> ph ) ) )"
+],
+"goal": "|- ph"
+},
+{
+"status": "ok",
+"region_new": [
+"nsyl5"
+],
+"any_new": [
+"nsyl5"
+],
+"hyps": [
+"|- ( -. ch -> ps )",
+"|- ( ch -> ph )"
+],
+"goal": "|- ( -. ph -> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph -/\\ ( ch -/\\ th ) )",
+"|- ( ps -/\\ ch )"
+],
+"goal": "|- ( ph -/\\ ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t th -> ch )",
+"|- ( ph -> ( ps -> th ) )"
+],
+"goal": "|- ( A. t ph -> ( A. t ps -> ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ch -> ( E. t ph -> E. t ( ph /\\ ps ) ) )",
+"|- ( E. t ps -> ch )"
+],
+"goal": "|- ( E. t ( ph /\\ ps ) <-> ( E. t ph /\\ ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( -. th <-> ch )",
+"|- ( ( ph <-> ps ) <-> th )"
+],
+"goal": "|- ( ( ph \\/_ ps ) <-> ch )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ps",
+"|- ( ps -> ( ps -> ph ) )"
+],
+"goal": "|- ph"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( ps /\\ ch ) -> ph )",
+"|- ( ph -> ch )",
+"|- ( ph -> ps )"
+],
+"goal": "|- ( ph <-> ( ps /\\ ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t ch -> ps )",
+"|- ( ph -> ch )",
+"|- ( ph -> A. t ph )"
+],
+"goal": "|- ( ph -> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ps <-> -. ch )",
+"|- ( ph <-> -. th )",
+"|- ( th <-> ch )"
+],
+"goal": "|- ( ph <-> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t ps -> ps )",
+"|- ( ( ph -> A. t ps ) -> A. t ( ph -> A. t ps ) )",
+"|- ( ph -> A. t ph )"
+],
+"goal": "|- ( A. t ( ph -> ps ) <-> ( ph -> A. t ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ( ph /\\ ( ps -/\\ ch ) ) <-> ( ph /\\ -. ( ps /\\ ch ) ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ( ph -> ps ) -/\\ ( ( ph -/\\ ( ps -/\\ ps ) ) -/\\ ( ph -/\\ ( ps -/\\ ps ) ) ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( -. ( ph -> ps ) \\/ ( -. ph \\/ ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( A. t t = u -> ( A. u ph -> A. t ph ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( A. t t = u -> u = v )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( -. ph -> ps )"
+],
+"goal": "|- ( ( ph -> ps ) -> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( ( ( ps -> th ) -> ( -. ta -> -. ch ) ) -> ta ) -> ph )"
+],
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ps -> ph )"
+],
+"goal": "|- ( A. t -. ph -> A. t -. ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( ch -> ph ) -> ps )"
+],
+"goal": "|- ( ph -> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t ( t = u -> ph ) -> ps )"
+],
+"goal": "|- ( -. A. t t = u -> ( [ u / t ] ph -> ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( ( ( ps -> ch ) -> ( ( F. -> th ) -> ta ) ) -> ( ( ta -> ps ) -> ( et -> ( ze -> ps ) ) ) ) -> ph )"
+],
+"goal": "|- ph"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( A. t ph /\\ A. t ps ) <-> ch )"
+],
+"goal": "|- ( A. t ( ph /\\ ps ) <-> ch )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph -> ( E. t ( t = u /\\ ps ) -> ch ) )"
+],
+"goal": "|- ( ph -> ( [ u / t ] ps -> ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( ( ( ( ( ps -> ch ) -> ( -. th -> -. ta ) ) -> th ) -> et ) -> ( ( et -> ps ) -> ( ta -> ps ) ) ) -> ph )"
+],
+"goal": "|- ph"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( A. t ph -> E. t ps ) <-> ch )"
+],
+"goal": "|- ( E. t ( ph -> ps ) <-> ch )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( -. ps -> ph )"
+],
+"goal": "|- ( ph \\/ ps )"
+},
+{
+"status": "ok",
+"region_new": [
+"aleximi"
+],
+"any_new": [
+"bj-aleximiALT"
+],
+"hyps": [
+"|- ( ph -> ( ps -> ch ) )"
+],
+"goal": "|- ( A. t ph -> ( E. t ps -> E. t ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( E. t ph \\/ E. t ps ) <-> ch )"
+],
+"goal": "|- ( E. t ( ph \\/ ps ) <-> ch )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [
+"con2bii2"
+],
+"hyps": [
+"|- ( ph <-> -. ps )"
+],
+"goal": "|- ( -. ph <-> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t ph -> ps )"
+],
+"goal": "|- ( -. A. t -. A. t ph -> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ps -/\\ ( ( ph -/\\ ph ) -/\\ ch ) )"
+],
+"goal": "|- ( ph -/\\ ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. x x = u -> A. y y = w )"
+],
+"goal": "|- ( A. t t = u -> A. v v = w )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph -> ( ps -> ch ) )"
+],
+"goal": "|- ( ph -> ( -. -. ps -> ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph <-> ta )",
+"|- ( ta <-> ( ( ps /\\ ch ) /\\ th ) )"
+],
+"goal": "|- ( ph <-> ( ps /\\ ch /\\ th ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- F/ t ch",
+"|- ( ph -> F/ t ps )"
+],
+"goal": "|- ( ph -> F/ t ( ps -> ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph -> F/ t ch )",
+"|- ( ps <-> -. ch )"
+],
+"goal": "|- ( ph -> F/ t ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph <-> ps )"
+],
+"goal": "|- ( ( ph <-> ph ) <-> ( ps <-> ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t ph <-> ph )"
+],
+"goal": "|- ( A. t A. t ph <-> ph )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ch -> ps )",
+"|- ( ph -> E. t ch )"
+],
+"goal": "|- ( ph -> E. t ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( -. ch -> ( ph -> ps ) )",
+"|- ( ch -> ps )"
+],
+"goal": "|- ( ph -> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( th <-> ch )",
+"|- ( ph <-> ( ps <-> th ) )"
+],
+"goal": "|- ( ph <-> ( ps <-> ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph -> ( th -> A. t ( ps -> A. u ch ) ) )",
+"|- ( ph -> ( A. t ( ps -> ch ) -> th ) )"
+],
+"goal": "|- ( ph -> ( A. t ( ps -> ch ) <-> th ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- th",
+"|- ( th -> ( ( ( ( ps -> ta ) -> ( ch -> F. ) ) -> et ) -> ph ) )"
+],
+"goal": "|- ( ( ph -> ps ) -> ( ch -> ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( u = t -> A. t u = t )"
+],
+"goal": "|- ( -. A. t t = t -> ( u = t -> A. t u = t ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph -> ( ph -> ph ) )"
+],
+"goal": "|- ( ph -> ( ph -> ph ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph -> ( th -> ps ) )",
+"|- ( ph -> ( ch -> th ) )",
+"|- ( ph -> ( ps -> ch ) )"
+],
+"goal": "|- ( ph -> ( ps <-> ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( -. ch <-> ps )",
+"|- ( th <-> ch )",
+"|- ( ph <-> -. th )"
+],
+"goal": "|- ( ph <-> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph <-> ps )",
+"|- ( ps <-> ph )"
+],
+"goal": "|- ( ph <-> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t ( t = u -> -. ch ) -> ( ps -> th ) )",
+"|- -. th",
+"|- ( ph -> t = u )"
+],
+"goal": "|- ( ph -> ( ps -> ch ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph <-> ps )",
+"|- ( [ u / t ] ps <-> ps )"
+],
+"goal": "|- ( [ u / t ] ph <-> ph )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( A. t ps -> ( ph -> A. t ps ) )",
+"|- ps"
+],
+"goal": "|- ( ph -> ( ph -> A. t ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ( ph <-> ps ) -> -. ( ( ph -> ps ) -> -. ( ps -> ph ) ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ( ph <-> ps ) -> ( ( ch -> ph ) <-> ( ch -> ps ) ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ( ph \\/ ( ps \\/ ch ) ) <-> ( ph \\/ ( ch \\/ ps ) ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ( ( ph -> ps ) /\\ ( ch -> th ) ) -> ( ( ph /\\ ch ) -> ( ps /\\ th ) ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ph -> ( ( ph /\\ ps ) <-> ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ( ph -> ( ps /\\ ch ) ) -> ( ph -> ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ph -> ( ( ps /\\ ph ) <-> ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- T."
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ( -. ph -> -. ps ) -> ( ps -> ph ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ( ph -/\\ ( ps -/\\ ( ps -/\\ ps ) ) ) -/\\ ( ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) -/\\ ( ( ch -/\\ ( th -/\\ ta ) ) -/\\ ph ) ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ( ph -> ( ph -> ps ) ) -> ( ph -> ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( -. ( -. ph \\/ ps ) \\/ ( ph -> ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( A. t ( t = u -> ph ) -> -. A. t -. ph )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( A. t ph -> ( A. t ( ph -> ps ) -> A. t ps ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( A. v t = u -> ( w = t <-> w = u ) )"
+},
+{
+"status": "ok",
+"region_new": [
+"ala1"
+],
+"any_new": [
+"ala1"
+],
+"hyps": [],
+"goal": "|- ( A. t ph -> A. t ( ps -> ph ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( A. t t = u -> ( A. u ph -> A. t ph ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( A. v t = u -> ( t = w <-> u = w ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( A. t ( t = u -> ph ) -> A. t [ u / t ] ph )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( A. t t = u -> v = u )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( A. v t = u -> ( [ u / t ] ph -> ph ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [],
+"goal": "|- ( ph -> ( t = u -> [ t / u ] ph ) )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [
+"wl-nfalv"
+],
+"hyps": [],
+"goal": "|- F/ u A. t ph"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ph -/\\ ( ps -/\\ ps ) )"
+],
+"goal": "|- ( ph -> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- ( ( ph -> ps ) -> ps )"
+],
+"goal": "|- ( ( ph -> ps ) <-> ps )"
+},
+{
+"status": "ok",
+"region_new": [],
+"any_new": [],
+"hyps": [
+"|- t = v"
+],
+"goal": "|- ( t = u -> u = v )"
+}
+]
+}

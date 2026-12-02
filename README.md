@@ -74,6 +74,7 @@ results/
   results.json      curves, ratios and confidence intervals
 figures/          make_figs.py draws every figure and table from results/
 demo.py           live demo: hide a few lemmas, run both compressors, compare
+slides/           the class talk (Dec 1, 2026) and its browser demo
 ```
 
 ## Run
@@ -112,3 +113,15 @@ distinct-variable condition all fail without their `$d` lines. Install knife wit
 Some long RePair trees were first saved truncated. `baselines.py` now saves full trees, and
 `results/external_check/regen/` holds a rerun of the 18 affected runs; it reproduces every stored RePair
 statement and hit.
+
+## Slides and demo
+
+`slides/mm-rediscover.pdf` (and `.pptx`) is the talk as given in class on Dec 1, 2026. The talk also
+covers two follow-up questions that are not in this repository yet: whether the same compressor forecasts
+the lemmas set.mm's contributors added between 2016 and 2024, and how many of an automatically mined list
+of candidates posted to the Metamath mailing list in 2022 were later adopted.
+
+`slides/race/` is the browser demo from the talk. `python slides/race/race_server.py` serves it on
+http://localhost:8765. Pick a lemma, and the server runs `demo.py --pick` live and animates when Stitch
+and RePair each find it. `slides/race/race.html` is a static copy that replays the recorded runs.
+

@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lemma Race</title>
+<style>
+/* Demo page: cream ground like the deck, plain Helvetica, as little text as possible. */
+:root {
+  --bg: #FBFBF8; --ink: #111111; --gray: #4A4A4A; --src: #6A6A6A; --codebg: #F1F1EC; --rule: #C8C8C0;
+  --red: #D62828; --blue: #1F5FBF; --green: #138A36; --gold: #9A6B00;
+  --stitch: #0072B2; --repair: #E69F00; --empty: #E4E4DC;
+  --serif: "Helvetica Neue", Helvetica, Arial, sans-serif; --mono: Menlo, Monaco, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); font-family: var(--serif); }
+body { display: flex; flex-direction: column; padding: 18px 36px 14px; }
+header { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+h1 { font-size: 40px; margin: 0; flex: 1; text-align: center; }
+.tabs button, select, .ctl button {
+  font: 600 16px var(--serif); border: 1.5px solid var(--ink); background: var(--bg); color: var(--ink);
+  padding: 6px 12px; cursor: pointer;
+}
+.tabs button.on { background: var(--ink); color: var(--bg); }
+select { font-weight: 400; max-width: 360px; }
+.hint { font-size: 13px; color: var(--src); }
+.view { flex: 1; display: none; flex-direction: column; gap: 14px; min-height: 0; padding-top: 10px; }
+.view.on { display: flex; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.card { border: 1.5px solid var(--ink); padding: 10px 12px; background: var(--bg); display: grid; gap: 4px; transition: background .3s; }
+.card .nm { font: 700 24px var(--mono); }
+.card .pl { font-size: 14px; color: var(--gray); min-height: 17px; }
+.card .st { font-size: 21px; }
+.card .us { font-size: 13px; color: var(--src); }
+.card .badges { display: flex; gap: 6px; margin-top: 4px; }
+.badge { font: 600 13px var(--mono); padding: 2px 7px; border: 1.5px solid var(--rule); color: var(--src); }
+.badge.s.got { border-color: var(--stitch); background: var(--stitch); color: #fff; }
+.badge.r.got { border-color: var(--repair); background: var(--repair); color: #111; }
+.lane { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: 14px; align-items: center; }
+.lane .who { font-size: 24px; font-weight: 700; }
+.lane .who small { display: block; font-size: 30px; font-variant-numeric: tabular-nums; }
+.lane.stitch .who { color: var(--stitch); } .lane.repair .who { color: var(--gold); }
+.lane.done { opacity: .45; }
+.grid { display: grid; grid-template-columns: repeat(20, minmax(0, 1fr)); gap: 4px; }
+.cell { aspect-ratio: 1.05; background: transparent; border: 1px dashed var(--rule); font: 600 13px var(--mono);
+        display: flex; align-items: center; justify-content: center; overflow: hidden; white-space: nowrap; color: var(--src); }
+.cell.add { background: var(--empty); border: 1px solid var(--empty); }
+.cell.over { border-style: dotted; }
+.cell.hit.s { background: var(--stitch); border-color: var(--stitch); color: #fff; }
+.cell.hit.r { background: var(--repair); border-color: var(--repair); color: #111; }
+.status { display: flex; align-items: baseline; gap: 24px; flex-wrap: wrap; }
+.status .n { font-size: 46px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.status .msg { font-size: 24px; flex: 1; }
+.msg b.s { color: var(--stitch); } .msg b.r { color: var(--gold); } .msg b.red { color: var(--red); }
+.foot { font-size: 13px; color: var(--src); }
+/* time machine */
+.tm { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 26px; flex: 1; min-height: 0; }
+.tmgrid { display: grid; grid-template-columns: repeat(15, minmax(0, 1fr)); gap: 4px; align-content: start; }
+.tmgrid .cell { aspect-ratio: 1.5; }
+.cell.fut { background: var(--red); border-color: var(--red); color: #fff; }
+.cell.else { background: #E9D7A8; border-color: #E9D7A8; color: #5a4300; }
+.cell.nostmt { background: transparent; border: 1px solid var(--empty); }
+.side { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.big { font-size: 58px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.hits { display: grid; gap: 6px; }
+.hit-row { font-size: 17px; opacity: 0; transform: translateY(4px); transition: opacity .4s, transform .4s; }
+.hit-row.on { opacity: 1; transform: none; }
+.hit-row b { font-family: var(--mono); color: var(--red); }
+.reveal { opacity: 0; transition: opacity .5s; }
+.reveal.on { opacity: 1; }
+.lead { font-size: 21px; }
+.lead b { color: var(--red); }
+.lead b.g { color: var(--green); } .lead b.bl { color: var(--blue); }
+.ctl { display: flex; gap: 8px; align-items: center; }
+.ctl button.go { background: var(--ink); color: var(--bg); }
+.ctl button.live { border-color: var(--red); color: var(--red); }
+#overlay { position: fixed; inset: 0; background: rgba(251,251,248,.97); display: none; flex-direction: column;
+           padding: 30px 48px; gap: 16px; z-index: 5; }
+#overlay.on { display: flex; }
+#overlay h2 { font-size: 36px; margin: 0; text-align: center; }
+.menu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.menu button { text-align: left; font: 26px var(--serif); border: 1.5px solid var(--ink); background: var(--bg);
+               padding: 18px 20px; cursor: pointer; display: grid; grid-template-columns: 44px 140px minmax(0,1fr); gap: 10px; align-items: baseline; }
+.menu button:hover, .menu button:focus-visible { background: var(--codebg); }
+.menu .k { font-weight: 700; color: var(--red); } .menu .l { font: 700 22px var(--mono); }
+.menu .d { color: var(--gray); } .menu .d i { display: block; font-style: normal; color: var(--ink); font-size: 18px; }
+#term { flex: 1; min-height: 0; overflow: auto; background: #1b1d1f; color: #e8e6df; font: 15px/1.45 var(--mono);
+        padding: 14px 18px; white-space: pre; display: none; border: 1.5px solid var(--ink); }
+#term.on { display: block; }
+#timer { text-align: center; font-size: 26px; }
+#timer b { font-variant-numeric: tabular-nums; color: var(--red); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="tabs"><button id="t-race" class="on">Race</button> <button id="t-tm">Time machine</button></div>
+  <h1 id="title">The Lemma Race</h1>
+  <div class="ctl"><button class="live" id="b-live" hidden>Run live</button><select id="run" aria-label="Run"></select>
+    <button class="go" id="b-go">Start / next</button><button id="b-reset">Reset</button></div>
+</header>
+
+<section class="view on" id="v-race">
+  <div class="cards" id="cards"></div>
+  <div class="lane stitch" id="lane-s"><div class="who">Stitch<small id="score-s">0 / 0</small></div><div class="grid" id="grid-s"></div></div>
+  <div class="lane repair" id="lane-r"><div class="who">Tree RePair<small id="score-r">0 / 0</small></div><div class="grid" id="grid-r"></div></div>
+  <div class="status"><div class="n" id="n">n = 0</div><div class="msg" id="msg">Space to start</div></div>
+  <div class="foot" id="foot"></div>
+</section>
+
+<section class="view" id="v-tm">
+  <div class="lead">Stitch's library from <b class="bl">2016</b> vs. lemmas people added by <b>2024</b></div>
+  <div class="tm">
+    <div class="tmgrid" id="tmgrid"></div>
+    <div class="side">
+      <div><div class="big" id="tm-count" style="color:var(--red)">0 / 155</div>
+        <div class="lead">future lemmas found</div></div>
+      <div class="hits" id="tm-hits"></div>
+      <div class="reveal lead" id="tm-r1"><b class="g">107 / 155</b> later rewrote old proofs</div>
+      <div class="reveal lead" id="tm-r2"><b class="bl">85%</b> on hidden lemmas, same library size</div>
+    </div>
+  </div>
+</section>
+
+<div id="overlay" role="dialog" aria-label="Live run">
+  <h2 id="ov-title">Pick a lemma to hide</h2>
+  <div id="timer"></div>
+  <div class="menu" id="menu"></div>
+  <pre id="term"></pre>
+</div>
+<script>
+const DATA = /*DATA*/null;
+const $ = id => document.getElementById(id);
+const STEP_MS = 170;
+
+// ---------------------------------------------------------------- tabs
+let tab = 'race';
+function setTab(t) {
+  tab = t;
+  $('t-race').classList.toggle('on', t === 'race'); $('t-tm').classList.toggle('on', t === 'tm');
+  $('v-race').classList.toggle('on', t === 'race'); $('v-tm').classList.toggle('on', t === 'tm');
+  $('title').textContent = t === 'race' ? 'The Lemma Race' : 'The Time Machine';
+  $('run').style.visibility = t === 'race' ? 'visible' : 'hidden';
+}
+$('t-race').onclick = () => setTab('race');
+$('t-tm').onclick = () => setTab('tm');
+
+// ---------------------------------------------------------------- race
+let R = null, phase = 'idle', n = 0, timer = null, maxR = 0;
+DATA.runs.forEach((r, i) => { const o = document.createElement('option'); o.value = i; o.textContent = r.label; $('run').appendChild(o); });
+$('run').onchange = () => { loadRun(+$('run').value); $('run').blur(); };
+$('b-go').onclick = () => { tab === 'race' ? step() : tmStep(); $('b-go').blur(); };
+$('b-reset').onclick = () => { tab === 'race' ? loadRun(+$('run').value) : tmLoad(); $('b-reset').blur(); };
+
+// ---------------------------------------------------------------- live runs (only when served by race_server.py)
+let running = false;
+if (DATA.live) {
+  $('b-live').hidden = false;
+  $('b-live').onclick = () => { openMenu(); $('b-live').blur(); };
+  $('menu').innerHTML = DATA.menu.map((m, i) => `<button data-pick="${m.label}"><span class="k">${i + 1}</span>` +
+    `<span class="l">${m.label}</span><span class="d">${m.name}</span></button>`).join('');
+  $('menu').querySelectorAll('button').forEach(b => b.onclick = () => runLive(b.dataset.pick));
+}
+const DOWN = 'The race server is not running. In a terminal, run: python slides/race/race_server.py  (then reload this page)';
+async function serverUp() {
+  try { const r = await fetch('/ping', {cache: 'no-store'}); return r.ok; } catch (e) { return false; }
+}
+async function openMenu() {
+  if (running) return;
+  $('overlay').classList.add('on'); $('menu').style.display = ''; $('term').classList.remove('on');
+  $('ov-title').textContent = 'Pick a lemma to hide'; $('timer').textContent = '';
+  if (!(await serverUp())) { $('menu').style.display = 'none'; $('ov-title').textContent = DOWN; }
+}
+function closeMenu() { if (!running) $('overlay').classList.remove('on'); }
+async function runLive(pick) {
+  if (running) return;
+  if (!(await serverUp())) { $('menu').style.display = 'none'; $('ov-title').textContent = DOWN; return; }
+  running = true;
+  const name = (DATA.menu.find(m => m.label === pick) || {}).name || '';
+  $('menu').style.display = 'none'; $('term').classList.add('on'); $('term').textContent = '';
+  $('ov-title').textContent = `Hiding ${pick}: running live`;
+  const t0 = performance.now();
+  const tick = setInterval(() => { $('timer').innerHTML = `<b>${((performance.now() - t0) / 1000).toFixed(1)} s</b>`; }, 100);
+  let buf = '', result = null;
+  try {
+    const res = await fetch('/run?pick=' + encodeURIComponent(pick));
+    if (!res.ok) throw new Error('server answered ' + res.status);
+    const rd = res.body.getReader(), dec = new TextDecoder();
+    for (;;) {
+      const {value, done} = await rd.read(); if (done) break;
+      buf += dec.decode(value, {stream: true});
+      const shown = buf.split('\n').filter(l => !l.startsWith('@@')).slice(-400).join('\n');
+      $('term').textContent = shown; $('term').scrollTop = $('term').scrollHeight;
+    }
+    const m = buf.match(/@@RESULT (.*)/); if (m) result = JSON.parse(m[1]);
+  } catch (e) { buf += '\n' + e; }
+  clearInterval(tick); running = false;
+  const secs = ((performance.now() - t0) / 1000).toFixed(1);
+  if (!result) {
+    const up = await serverUp();
+    $('ov-title').textContent = up ? 'Live run failed (output below). Esc, then use the recorded run of this pick in the dropdown.' : DOWN;
+    return;
+  }
+  DATA.runs.unshift(result);
+  $('run').innerHTML = DATA.runs.map((r, i) => `<option value="${i}">${r.label}</option>`).join('');
+  $('run').value = 0;
+  $('ov-title').textContent = `Done in ${secs} s`;
+  setTimeout(() => { $('overlay').classList.remove('on'); setTab('race'); loadRun(0);
+    $('msg').innerHTML = 'Space to race'; }, 1200);
+}
+
+function loadRun(i) {
+  stop(); R = DATA.runs[i]; phase = 'idle'; n = 0;
+  const K = R.lemmas.length;
+  maxR = Math.max(R.n, ...R.lemmas.map(l => l.r || 0));
+  const total = Math.ceil(maxR / 20) * 20;
+  $('cards').innerHTML = R.lemmas.map((l, j) => `
+    <div class="card" id="card-${j}">
+      <div class="nm">${l.name}</div>
+      <div class="st">${l.stmt}</div>
+      <div class="badges"><span class="badge s" id="bs-${j}">Stitch –</span><span class="badge r" id="br-${j}">RePair –</span></div>
+    </div>`).join('');
+  for (const k of ['s', 'r']) {
+    $('grid-' + k).innerHTML = Array.from({length: total}, (_, j) =>
+      `<div class="cell${j >= R.n ? ' over' : ''}" id="c${k}${j + 1}">${j + 1 === R.n ? R.n : ''}</div>`).join('');
+  }
+  $('lane-s').classList.remove('done'); $('lane-r').classList.remove('done');
+  $('score-s').textContent = `0 / ${K}`; $('score-r').textContent = `0 / ${K}`;
+  $('n').textContent = 'n = 0';
+  $('msg').innerHTML = 'Space to start';
+  $('foot').textContent = R.label.startsWith('LIVE') ? '' : 'Recorded run';
+}
+
+function score(k, upTo) { return R.lemmas.filter(l => l[k] && l[k] <= upTo).length; }
+
+function tick() {
+  n += 1;
+  const doS = phase === 'run', K = R.lemmas.length;
+  for (const k of doS ? ['s', 'r'] : ['r']) {
+    const c = $('c' + k + n); if (!c) continue;
+    c.classList.add('add');
+    R.lemmas.forEach((l, j) => {
+      if (l[k] === n) {
+        c.classList.add('hit', k); c.textContent = l.name;
+        const b = $('b' + k + '-' + j); b.classList.add('got'); b.textContent = (k === 's' ? 'Stitch #' : 'RePair #') + n;
+      }
+    });
+  }
+  $('n').textContent = (phase === 'run' ? 'n = ' : 'RePair n = ') + n;
+  $('score-s').textContent = `${score('s', Math.min(n, R.n))} / ${K}`;
+  $('score-r').textContent = `${score('r', n)} / ${K}`;
+  if (phase === 'run' && n >= R.n) {
+    stop(); phase = 'budget';
+    const ss = score('s', R.n), rr = score('r', R.n);
+    const miss = R.lemmas.filter(l => !(l.r && l.r <= R.n)).map(l => l.name);
+    $('msg').innerHTML = `${R.n} items each: <b class="s">Stitch ${ss}/${K}</b> · <b class="r">RePair ${rr}/${K}</b>` +
+      (miss.length ? '' : ' · tie');
+    $('lane-s').classList.add('done');
+    if (!miss.length) phase = 'end';
+  } else if (phase === 'more' && score('r', n) === K) {
+    stop(); phase = 'end';
+    const late = R.lemmas.filter(l => l.r > R.n).map(l => `${l.name} at rule ${l.r}`).join(', ');
+    $('msg').innerHTML = `RePair gets there too: <b class="r">${late}</b>`;
+  } else if (phase === 'more' && n >= maxR) {
+    stop(); phase = 'end';
+  }
+}
+function stop() { if (timer) clearInterval(timer); timer = null; }
+function step() {
+  if (phase === 'idle') { phase = 'run'; $('msg').textContent = ''; timer = setInterval(tick, STEP_MS); }
+  else if (phase === 'run' || phase === 'more') { if (timer) { stop(); } else { timer = setInterval(tick, STEP_MS); } }
+  else if (phase === 'budget') { phase = 'more'; $('msg').innerHTML = '<b class="r">RePair</b> keeps going…'; timer = setInterval(tick, STEP_MS); }
+}
+
+// ---------------------------------------------------------------- time machine
+let tmPhase = 0, tmI = 0, tmTimer = null, tmCount = 0;
+function tmLoad() {
+  if (tmTimer) clearInterval(tmTimer); tmTimer = null; tmPhase = 0; tmI = 0; tmCount = 0;
+  const H = DATA.h1;
+  if (!H) { $('tmgrid').innerHTML = '<p>H1 data not found.</p>'; return; }
+  $('tmgrid').innerHTML = H.items.map(x => `<div class="cell" id="tm${x.i}"></div>`).join('');
+  $('tm-count').textContent = `0 / ${H.targets}`;
+  $('tm-hits').innerHTML = H.items.filter(x => x.hit).map(x =>
+    `<div class="hit-row" id="tmh${x.i}"><b>${x.hit}</b> &nbsp; ${x.stmt}</div>`).join('');
+  ['tm-r1', 'tm-r2'].forEach(id => $(id).classList.remove('on'));
+}
+function tmTick() {
+  const H = DATA.h1; tmI += 1;
+  const x = H.items[tmI - 1], c = $('tm' + tmI);
+  if (x) {
+    c.classList.add(x.ok ? 'add' : 'nostmt');
+    if (x.hit) { c.classList.add('fut'); c.textContent = x.hit; tmCount += 1; $('tm-count').textContent = `${tmCount} / ${H.targets}`; $('tmh' + tmI).classList.add('on'); }
+    else if (x.elsewhere) { c.classList.add('else'); }
+  }
+  if (tmI >= H.items.length) { clearInterval(tmTimer); tmTimer = null; tmPhase = 2; }
+}
+function tmStep() {
+  if (tmPhase === 0) { tmPhase = 1; tmTimer = setInterval(tmTick, 60); }
+  else if (tmPhase === 1) { if (tmTimer) { clearInterval(tmTimer); tmTimer = null; } else { tmTimer = setInterval(tmTick, 60); } }
+  else if (tmPhase === 2) { $('tm-r1').classList.add('on'); tmPhase = 3; }
+  else if (tmPhase === 3) { $('tm-r2').classList.add('on'); tmPhase = 4; }
+}
+
+// ---------------------------------------------------------------- keys
+document.addEventListener('keydown', e => {
+  if ($('overlay').classList.contains('on')) {
+    if (e.key === 'Escape') closeMenu();
+    else if (!running && /^[0-9]$/.test(e.key)) { const i = e.key === '0' ? 9 : +e.key - 1; if (DATA.menu[i]) runLive(DATA.menu[i].label); }
+    return;
+  }
+  if (e.key === 'l' || e.key === 'L') { if (DATA.live) openMenu(); return; }
+  if (e.target.tagName === 'SELECT') return;
+  if (e.key === ' ' || e.key === 'ArrowRight' || e.key === 'PageDown') { e.preventDefault(); tab === 'race' ? step() : tmStep(); }
+  else if (e.key === 'r' || e.key === 'R') { tab === 'race' ? loadRun(+$('run').value) : tmLoad(); }
+  else if (e.key === 't' || e.key === 'T') { setTab(tab === 'race' ? 'tm' : 'race'); }
+});
+loadRun(0); tmLoad();
+</script>
+</body>
+</html>
