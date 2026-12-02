@@ -1,5 +1,6 @@
 # Rerun check: compare a fresh random/seed-1 i150 run against the stored files and results.json.
 import json, sys
+sys.path.insert(0, ".")  # run from the repository root: python results/rerun_check/compare.py
 sys.argv = ['curves']
 exec(open('experiments/curves.py').read().split("NS = list")[0])  # load scoring helpers only
 a = json.load(open('results/stitch/random_K30_i150_a3_s1_fo_hu.stitch.json'))['abstractions']
