@@ -16,6 +16,17 @@ sys.path.insert(0, HERE)
 sys.setrecursionlimit(20000)
 
 FIXED = ['syl', 'ex', 'jca']
+# Audience menu for --pick: lemmas with a plain-English name. Each one was pre-run so --cached --pick works.
+MENU = [('id', 'everything implies itself'),
+        ('simpl', 'from "A and B", get A'),
+        ('pm2.21', 'from a false statement, anything follows'),
+        ('notnotb', 'double negation'),
+        ('exmid', 'excluded middle: A or not A'),
+        ('con34b', 'contrapositive'),
+        ('anor', "De Morgan's law"),
+        ('impbi', 'two implications make an iff'),
+        ('alex', 'for all = not exists not'),
+        ('bicom1', 'iff is symmetric')]
 CACHE_DIR = os.path.join(HERE, 'results/demo_cache')
 
 # =====================================================================================  shared setup
@@ -41,6 +52,26 @@ def size(t): return 1 + sum(size(a) for a in t[1])
 def sexpr(t): return t[0] if not t[1] else '(' + t[0] + ' ' + ' '.join(sexpr(a) for a in t[1]) + ')'
 ishole = lambda l: re.fullmatch(r'#\d+|H\d+(x\d+)?', l) is not None
 def nsteps(t): return (0 if ishole(t[0]) else 1) + sum(nsteps(k) for k in t[1])
+
+def hideable():
+    c = ctx(); ESS, use = c['ESS'], c['use']
+    return [l for l, _ in use.most_common() if size(ESS[l]) >= 2 and len(ESS[l][1]) > 0 and use[l] >= 2]
+
+def resolve_pick(spec, ui):
+    """'menu' -> ask; '3' or '3,7' -> menu entries; labels are taken as-is. Returns a list of labels."""
+    if spec == 'menu':
+        ui.menu()
+        spec = input('  Pick a number (or a set.mm label): ').strip()
+    out = []
+    for x in [t for t in spec.replace(' ', ',').split(',') if t]:
+        if x.isdigit() and 1 <= int(x) <= len(MENU): out.append(MENU[int(x) - 1][0])
+        else: out.append(x)
+    ok = set(hideable())
+    bad = [l for l in out if l not in ok or l in FIXED]
+    if bad or not out:
+        raise SystemExit(f'Cannot hide {", ".join(bad) or "nothing"}: pick from the menu, or a lemma used 2+ times '
+                         f'in the first 2000 theorems (not syl, ex or jca, which are always hidden).')
+    return list(dict.fromkeys(out))
 
 def pick_hidden(seed, n_random):
     c = ctx(); ESS, use = c['ESS'], c['use']
@@ -290,7 +321,7 @@ def classify_novel(A, items, want=3):
 
 # =====================================================================================  live run
 def live(args, ui):
-    hidden = pick_hidden(args.seed, args.random)
+    hidden = FIXED + args.picked if args.picked else pick_hidden(args.seed, args.random)
     A = Analyzer(hidden)
     # A lemma whose exact statement also exists under another name (e.g. syl = luklem1 = tbwsyl, from
     # alternative axiom systems) would stay visible through that copy. Hide the copies too.
@@ -298,7 +329,7 @@ def live(args, ui):
     hidden_all = hidden + sorted(set(x for v in twins.values() for x in v) - set(hidden))
     A.twin = {l: [] for l in hidden}; A.hidden_all = hidden_all
     c = ctx(); db = c['db']
-    res = dict(version=1, seed=args.seed, iters=args.iters, hidden=hidden, hidden_all=hidden_all,
+    res = dict(version=1, seed=args.seed, iters=args.iters, hidden=hidden, hidden_all=hidden_all, picked=args.picked,
                recorded=time.strftime('%Y-%m-%d %H:%M:%S'), host_threads=args.threads)
     res['lemmas'] = [dict(name=l, uses=c['use'][l], goal=' '.join(A.stmt(l)[0]),
                           hyps=[' '.join(h) for h in A.stmt(l)[1]], copies=twins[l]) for l in hidden]
@@ -426,12 +457,22 @@ class UI:
         bar = f'  {title}  '
         s.out(); s.out(s.col('1;97;44', bar.ljust(s.W)))
         s.out(s.B('  ' + sub)); s.out()
+    def menu(s):
+        s.out(); s.out(s.col('1;97;45', '  YOUR PICK: WHICH LEMMA SHOULD WE HIDE?  '.ljust(s.W)))
+        s.out(s.D('  syl, ex and jca are always hidden. Your lemma gets hidden with them.')); s.out()
+        c = ctx(); A = Analyzer(['syl'])
+        for i, (l, name) in enumerate(MENU, 1):
+            g, hs = A.stmt(l)
+            s.out(f'  {s.B(str(i).rjust(2))}  {s.B(l.ljust(8))} {s.D(name.ljust(42))} '
+                  f'{s.rule([" ".join(h) for h in hs], " ".join(g))}  {s.D("(used %d×)" % c["use"][l])}')
+        s.out()
     def intro(s, res):
         s.out(); s.out(s.col('1;97;45', '  CAN COMPRESSION REDISCOVER THE LEMMAS HUMANS WROTE?  '.ljust(s.W)))
-        s.out(s.D(f'  set.mm, first 2000 theorems · Stitch (POPL\'23) vs tree RePair · seed {res["seed"]}'))
+        how = 'audience pick' if res.get('picked') else f'seed {res["seed"]}'
+        s.out(s.D(f'  set.mm, first 2000 theorems · Stitch (POPL\'23) vs tree RePair · {how}'))
         s.out(); s.out(s.B('  Hidden lemmas:'))
         for L in res['lemmas']:
-            tag = s.Y('fixed ') if L['name'] in FIXED else s.C('random')
+            tag = s.Y('fixed ') if L['name'] in FIXED else (s.M('picked') if res.get('picked') else s.C('random'))
             s.out(f'   {tag}  {s.B(L["name"].ljust(10))} {s.rule(L["hyps"], L["goal"])}')
         s.pause()
     def erase(s, res):
@@ -518,7 +559,7 @@ class UI:
         s.out(s.col('1;97;42', f'  RESULT  Stitch@{st["n"]}: {ns}/{len(res["hidden"])}   '
                                f'RePair@{rp["n"]}: {nr}/{len(res["hidden"])}   novel verified lemmas: {res.get("n_novel", len(res["novel"]))}  '.ljust(s.W)))
         s.out(s.D(f'  Stitch {st["secs"]:.1f} s · RePair {rp["secs"]:.1f} s (in parallel) · wall {res["wall_secs"]:.1f} s'))
-        s.out(s.D('  One run with 6 hidden lemmas is an illustration.'))
+        s.out(s.D(f'  One run with {len(res["hidden"])} hidden lemmas is an illustration.'))
         s.out(s.D('  The evidence is K=30 hidden lemmas, 6 seeds, recall@n up to n=150.'))
         s.out()
 
@@ -545,7 +586,9 @@ def replay(res, ui):
     ui.summary(res)
     ui.out(ui.D(f'  (cached replay; the live run took {res["wall_secs"]:.1f} s)'))
 
-def cache_path(seed, iters, nrand):
+def cache_path(seed, iters, nrand, picked=None):
+    if picked:
+        return os.path.join(CACHE_DIR, f'run_pick_{"+".join(picked)}_i{iters}.json')
     return os.path.join(CACHE_DIR, f'run_seed{seed}_i{iters}_r{nrand}.json')
 
 def main():
@@ -561,12 +604,15 @@ def main():
     ap.add_argument('--ascii', action='store_true', help='set.mm ASCII instead of logic symbols')
     ap.add_argument('--no-color', action='store_true')
     ap.add_argument('--no-save', action='store_true', help='do not overwrite the cache after a live run')
+    ap.add_argument('--pick', nargs='?', const='menu', default=None, metavar='N|LABEL',
+                    help='hide syl, ex, jca plus a lemma the audience picks: no value shows the menu')
     args = ap.parse_args()
     color = not args.no_color and 'NO_COLOR' not in os.environ and sys.stdout.isatty()
     ui = UI(color=color, ascii=args.ascii, step=args.step, delay=args.delay)
+    args.picked = resolve_pick(args.pick, ui) if args.pick is not None else None
 
     if args.cached is not None:
-        p = args.cached or cache_path(args.seed, args.iters, args.random)
+        p = args.cached or cache_path(args.seed, args.iters, args.random, args.picked)
         if not os.path.exists(p):
             have = sorted(os.listdir(CACHE_DIR)) if os.path.isdir(CACHE_DIR) else []
             sys.exit(f'No cached run at {p}.\nAvailable: {", ".join(have) or "none"}.\n'
@@ -593,7 +639,7 @@ def main():
         sys.exit('\n   Demo crashed (trace above). Fallback: ../.venv/bin/python demo.py --cached')
     if not args.no_save:
         os.makedirs(CACHE_DIR, exist_ok=True)
-        p = cache_path(args.seed, args.iters, args.random)
+        p = cache_path(args.seed, args.iters, args.random, args.picked)
         json.dump(res, open(p, 'w'), indent=1)
         ui.out(ui.D(f'  saved replay cache: {os.path.relpath(p, HERE)}'))
 

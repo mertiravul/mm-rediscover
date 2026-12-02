@@ -1,0 +1,218 @@
+{
+ "version": 1,
+ "seed": 1,
+ "iters": 40,
+ "hidden": [
+  "syl",
+  "ex",
+  "jca",
+  "id"
+ ],
+ "hidden_all": [
+  "syl",
+  "ex",
+  "jca",
+  "id",
+  "idALT",
+  "impsingle-step22",
+  "luklem1",
+  "tbwsyl"
+ ],
+ "picked": [
+  "id"
+ ],
+ "recorded": "2026-12-01 11:18:04",
+ "host_threads": 6,
+ "lemmas": [
+  {
+   "name": "syl",
+   "uses": 71,
+   "goal": "|- ( ph -> ch )",
+   "hyps": [
+    "|- ( ph -> ps )",
+    "|- ( ps -> ch )"
+   ],
+   "copies": [
+    "luklem1",
+    "tbwsyl"
+   ]
+  },
+  {
+   "name": "ex",
+   "uses": 72,
+   "goal": "|- ( ph -> ( ps -> ch ) )",
+   "hyps": [
+    "|- ( ( ph /\\ ps ) -> ch )"
+   ],
+   "copies": []
+  },
+  {
+   "name": "jca",
+   "uses": 48,
+   "goal": "|- ( ph -> ( ps /\\ ch ) )",
+   "hyps": [
+    "|- ( ph -> ps )",
+    "|- ( ph -> ch )"
+   ],
+   "copies": []
+  },
+  {
+   "name": "id",
+   "uses": 151,
+   "goal": "|- ( ph -> ph )",
+   "hyps": [],
+   "copies": [
+    "idALT",
+    "impsingle-step22"
+   ]
+  }
+ ],
+ "corpus": 1992,
+ "copies_uses": 29,
+ "stitch": {
+  "secs": 9.883239030838013,
+  "ratio": 1.141629200108193,
+  "n": 40,
+  "verified": 34,
+  "verify_fail": 0,
+  "no_statement": 6
+ },
+ "stitch_hits": {
+  "syl": {
+   "idx": 4,
+   "uses": 71,
+   "tree": "(mpd #1 (a1i #0))",
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ( ch -> ps )",
+    "|- ( ph -> ch )"
+   ],
+   "proof_len": 11,
+   "steps": 2
+  },
+  "ex": {
+   "idx": 2,
+   "uses": 72,
+   "tree": "(expi (sylbir df-an #0))",
+   "goal": "|- ( ph -> ( ps -> ch ) )",
+   "hyps": [
+    "|- ( ( ph /\\ ps ) -> ch )"
+   ],
+   "proof_len": 18,
+   "steps": 3
+  },
+  "jca": {
+   "idx": 5,
+   "uses": 48,
+   "tree": "(sylc #1 #0 pm3.2)",
+   "goal": "|- ( ph -> ( ps /\\ ch ) )",
+   "hyps": [
+    "|- ( ph -> ch )",
+    "|- ( ph -> ps )"
+   ],
+   "proof_len": 12,
+   "steps": 2
+  },
+  "id": {
+   "idx": 1,
+   "uses": 151,
+   "tree": "(mpd ax-1 ax-1)",
+   "goal": "|- ( ph -> ph )",
+   "hyps": [],
+   "proof_len": 14,
+   "steps": 3
+  }
+ },
+ "repair": {
+  "secs": 4.073458909988403,
+  "rules": 340,
+  "n": 40,
+  "verified_at_n": 40,
+  "first": {
+   "id": 2,
+   "ex": 5,
+   "syl": 6,
+   "jca": 7
+  }
+ },
+ "n_novel": 13,
+ "novel": [
+  {
+   "idx": 25,
+   "uses": 3,
+   "tree": "(ax-mp (ax-mp tbw-ax4 (ax-mp tbw-ax1 tbwlem1)) tbwlem1)",
+   "goal": "|- ( ph -> ( ( ph -> F. ) -> ps ) )",
+   "hyps": [],
+   "proof_len": 71,
+   "steps": 7,
+   "names": []
+  },
+  {
+   "idx": 26,
+   "uses": 3,
+   "tree": "(anmp (rbsyl #1 #0) (rblem7 rb-imdf))",
+   "goal": "|- ( ph -> ps )",
+   "hyps": [
+    "|- ( -. ph \\/ ch )",
+    "|- ( -. ch \\/ ps )"
+   ],
+   "proof_len": 26,
+   "steps": 4,
+   "names": []
+  },
+  {
+   "idx": 40,
+   "uses": 5,
+   "tree": "(anmp #0 rb-ax1)",
+   "goal": "|- ( -. ( ph \\/ ps ) \\/ ( ph \\/ ch ) )",
+   "hyps": [
+    "|- ( -. ps \\/ ch )"
+   ],
+   "proof_len": 18,
+   "steps": 2,
+   "names": []
+  }
+ ],
+ "rederived": [
+  {
+   "idx": 9,
+   "uses": 15,
+   "tree": "(rbsyl rb-ax4 rb-ax3)",
+   "goal": "|- ( -. ph \\/ ph )",
+   "hyps": [],
+   "proof_len": 12,
+   "steps": 3,
+   "names": [
+    "pm2.1"
+   ]
+  },
+  {
+   "idx": 17,
+   "uses": 6,
+   "tree": "(anmp (rbsyl rb-ax4 rb-ax3) rb-ax2)",
+   "goal": "|- ( ph \\/ -. ph )",
+   "hyps": [],
+   "proof_len": 25,
+   "steps": 5,
+   "names": [
+    "exmid"
+   ]
+  },
+  {
+   "idx": 34,
+   "uses": 6,
+   "tree": "(nic-mp #0 lukshef-ax1)",
+   "goal": "|- ( ( ph -/\\ ps ) -/\\ ( ( ch -/\\ ph ) -/\\ ( ch -/\\ ph ) ) )",
+   "hyps": [
+    "|- ( ch -/\\ ( ps -/\\ th ) )"
+   ],
+   "proof_len": 28,
+   "steps": 2,
+   "names": [
+    "nic-imp"
+   ]
+  }
+ ],
+ "n_indexed": 50042,
+ "wall_secs": 12.476198196411133
+}
