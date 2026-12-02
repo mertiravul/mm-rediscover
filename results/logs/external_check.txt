@@ -1,0 +1,36 @@
+items: 31250 (trees from reruns: 246)
+rebuilt 31250 items in 62s, all match their stored statements; 3057 distinct proofs
+{
+ "verifier": "metamath-knife 0.3.9",
+ "setmm_lines": 890996,
+ "items": 31250,
+ "distinct_proofs": 3057,
+ "trees_from_reruns": 246,
+ "items_by_system": {
+  "stitch": 5280,
+  "closed": 6101,
+  "repair_g": 8899,
+  "repair_p": 5485,
+  "frag": 5485
+ },
+ "hits_by_system": {
+  "stitch": 1333,
+  "closed": 873,
+  "repair_g": 1171,
+  "repair_p": 847,
+  "frag": 354
+ },
+ "corrupted": 300,
+ "no_dv_run": {
+  "proofs_needing_dv": 69,
+  "diagnostics": 69,
+  "flagged": 69,
+  "dv_errors": 69
+ }
+}
+clean file: 0 diagnostics, 0 of our theorems flagged, 2.8s
+with corruptions: 300 diagnostics, 300/300 corrupted flagged, 0 good flagged
+without $d lines: 69 diagnostics (69 distinct-variable violations), 69 proofs need a $d condition
+--- knife output (clean file) ---
+0 diagnostics issued.
+

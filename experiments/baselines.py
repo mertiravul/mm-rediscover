@@ -15,6 +15,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument('run')
 ap.add_argument('--maxrank', type=int, default=3)
 ap.add_argument('--frag', type=int, default=4)
+ap.add_argument('--outdir', default='results/baselines')
 ap.add_argument('--allrules', action='store_true', help='keep every RePair rule in repair_g (creation order), so the full grammar can be scored')
 args = ap.parse_args()
 D = json.load(open(args.run)); S = D['summary']
@@ -53,7 +54,7 @@ def analyze(tree):
 
 def sexpr(t): return t[0] if not t[1] else '(' + t[0] + ' ' + ' '.join(sexpr(a) for a in t[1]) + ')'
 def record(tree, **kw):
-    r = analyze(tree); r['steps'] = nsteps(tree); r['tree'] = sexpr(tree)[:300]; r.update(kw); return r
+    r = analyze(tree); r['steps'] = nsteps(tree); r['tree'] = sexpr(tree); r.update(kw); return r
 
 # ------------------------------------------------------------------ tree RePair with parameters
 t0 = time.time()
@@ -187,14 +188,14 @@ frag_time = time.time() - t1
 def slim(r, src):
     return dict(status=r.get('status'), match=r.get('match', []), steps=r.get('steps') if 'steps' in r else
                 sum(1 for x in (r.get('tree') or r.get('body') or '').replace('(', ' ').replace(')', ' ').split()
-                    if not ishole(x)), goal=r.get('goal'), hyps=r.get('hyps'), tree=(r.get('tree') or r.get('body') or '')[:300])
+                    if not ishole(x)), goal=r.get('goal'), hyps=r.get('hyps'), tree=r.get('tree') or r.get('body') or '')
 out = dict(run=args.run, summary={k: S.get(k, 'shared' if k == 'hmode' else None) for k in ('split', 'seed', 'K', 'iters', 'fo', 'hmode', 'hidden')},
            maxrank=args.maxrank, allrules=args.allrules, repair=dict(rules=len(rules), secs=round(rep_time, 1)), frag_secs=round(frag_time, 1),
            systems=dict(stitch=[slim(r, 's') for r in D['lib']], nohole=[slim(r, 'b') for r in D['base']],
                         repair_g=[slim(r, 'g') for r in rep_g], repair_p=[slim(r, 'p') for r in rep_p],
                         frag=[slim(r, 'f') for r in frag]))
-os.makedirs('results/baselines', exist_ok=True)
+os.makedirs(args.outdir, exist_ok=True)
 tag = os.path.basename(args.run)[:-5] + ('_r%d' % args.maxrank if args.maxrank != 3 else '')
-json.dump(out, open('results/baselines/%s.json' % tag, 'w'), indent=0)
+json.dump(out, open(os.path.join(args.outdir, '%s.json' % tag), 'w'), indent=0)
 hits = {k: len(set(l for r in v for l in r['match'])) for k, v in out['systems'].items()}
 print(tag, 'rules=%d repair_s=%.0f frag_s=%.0f' % (len(rules), rep_time, frag_time), hits, flush=True)
